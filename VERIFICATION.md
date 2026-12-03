@@ -165,6 +165,10 @@ Chaque lot de questions a été rédigé par un agent, puis contrôlé question 
 - bases-c-12 : ok
 - bases-c-13 : ok
 - bases-c-14 : ok
+- bases-c-15 : corrigée (question "peut-elle aller jusqu'à prendre" -> "peut-elle aller jusqu'à demander", explication précisée : art. 32 §5 b) l'autorité demande aux organes ou juridictions compétents l'interdiction temporaire, visant les personnes au niveau de directeur général ou de représentant légal de l'EE ; ajout de l'art. 32 §6 (responsabilité des personnes physiques) dans l'explication et dans l'explication de l'option 3. Réponse [1] inchangée et confirmée ; mesure propre aux EE, l'art. 33 pour les EI ne la prévoit pas.)
+- bases-c-16 : ok (DORA art. 5 §2 a) "bear the ultimate responsibility for managing the financial entity's ICT risk", art. 5 §4 formation régulière, art. 28 §1 a) entité pleinement responsable en cas d'externalisation, confirmés.)
+- bases-c-17 : ok (bonnes pratiques de communication à la direction, réponses [0,1] défendables, distracteurs clairement faux, pas de source requise.)
+- bases-c-18 : corrigée (explication : "art. 50 et 51" -> "art. 50" et astreinte des prestataires tiers critiques précisée "jusqu'à 1 % du chiffre d'affaires quotidien moyen mondial, art. 35" ; source : DORA "art. 50" -> "art. 35 et 50". Réponses [0,1,2] confirmées : RGPD art. 83 §5 20 M€/4 % ; CRA art. 64 §2 15 M€/2,5 % (annexe I et art. 13-14) ; NIS2 art. 34 §4 EE au moins 10 M€/2 %, §5 EI 7 M€/1,4 % ; DORA art. 50 sans plafond chiffré, fixé par les États membres.)
 
 ## questions/aller-plus-loin-3-cybercriminalite.json
 
