@@ -16,11 +16,11 @@
     "explanation": "L'ANSSI a traité 1 366 incidents confirmés en 2025, un niveau proche de 2024 (1 361) et nettement supérieur à 2022 (831). Le chiffre de 3 586 correspond à l'ensemble des événements de sécurité traités, pas aux seuls incidents confirmés.",
     "options_explanations": [
       "Faux : 3 586 est le nombre d'événements de sécurité traités (en baisse de 18 % par rapport à 2024, effet JO 2024), qui englobe plus que les incidents confirmés.",
-      "Juste : c'est le nombre d'incidents confirmés en 2025 indiqué dans le tableau des chiffres clés.",
+      "Juste : c'est le nombre d'incidents confirmés en 2025 parmi les chiffres clés du panorama.",
       "Faux : 831 est le nombre d'incidents confirmés en 2022, cité pour montrer la hausse sur quatre ans.",
       "Faux : 8 257 est le nombre d'incidents analysés par l'ENISA dans toute l'UE pour 2025, pas un chiffre de l'ANSSI."
     ],
-    "source": "Fiche Module 1 aller plus loin, section 1 « Panorama de la cybermenace 2025 (ANSSI) », chiffres clés 2025"
+    "source": "ANSSI, Panorama de la cybermenace 2025"
   },
   {
     "id": "apl-m1-02",
@@ -43,7 +43,7 @@
       "Juste : l'administration publique concentre 31,8 % des incidents, principalement des DDoS hacktivistes.",
       "Faux : l'éducation et la recherche est le secteur n°1 en France selon l'ANSSI (34 %), pas en Europe selon l'ENISA. C'est une confusion classique entre les deux rapports."
     ],
-    "source": "Fiche Module 1 aller plus loin, section 2 « ENISA Threat Landscape 2026 », points Secteurs ; L'essentiel, point 5"
+    "source": "ENISA Threat Landscape 2026"
   },
   {
     "id": "apl-m1-03",
@@ -64,9 +64,9 @@
       "Faux : la première place à 2 ans revient à la confrontation géoéconomique, pas à la cyber-insécurité.",
       "Faux : la désinformation est n°2 et non n°1, et la 4e place est occupée par les phénomènes météo extrêmes.",
       "Faux : ces rangs (n°5 et n°30) concernent les effets négatifs de l'IA, n°5 à 10 ans et n°30 à 2 ans.",
-      "Juste : c'est le classement à 2 ans indiqué dans la fiche."
+      "Juste : c'est le classement à 2 ans du rapport."
     ],
-    "source": "Fiche Module 1 aller plus loin, section 3 « Global Risks Report 2026 (WEF) » ; L'essentiel, point 8"
+    "source": "World Economic Forum, Global Risks Report 2026"
   },
   {
     "id": "apl-m1-04",
@@ -74,7 +74,7 @@
     "theme": "Aller plus loin : panorama de la menace",
     "question": "Pour adhérer à InterCERT France, une équipe doit notamment fournir une RFC 2350. De quoi s'agit-il ?",
     "options": [
-      "De la fiche d'identité d'un CERT",
+      "De la carte d'identité normalisée d'un CERT",
       "De la grille d'auto-évaluation de maturité d'un CERT",
       "Des règles de partage de l'information entre membres",
       "De la plateforme de partage d'indicateurs de compromission"
@@ -82,14 +82,14 @@
     "answers": [
       0
     ],
-    "explanation": "La RFC 2350 est la fiche d'identité d'un CERT, demandée lors de l'adhésion à InterCERT France. Les autres conditions d'adhésion et outils de l'association portent d'autres noms : SIM3, TLP et MISP.",
+    "explanation": "La RFC 2350 est le document qui décrit de façon normalisée l'identité d'un CERT, demandée lors de l'adhésion à InterCERT France. Les autres conditions d'adhésion et outils de l'association portent d'autres noms : SIM3, TLP et MISP.",
     "options_explanations": [
-      "Juste : la fiche présente la RFC 2350 comme la fiche d'identité d'un CERT.",
+      "Juste : la RFC 2350 décrit l'identité d'un CERT (périmètre, contacts, services).",
       "Faux : l'auto-évaluation de maturité se fait avec SIM3, une autre condition d'adhésion.",
       "Faux : les règles de partage sont les règles TLP.",
       "Faux : le partage d'indicateurs passe par l'instance MISP, qui est un outil et non une condition d'adhésion."
     ],
-    "source": "Fiche Module 1 aller plus loin, section 4 « InterCERT France », points Adhésion et Outils"
+    "source": "InterCERT France, conditions d'adhésion"
   },
   {
     "id": "apl-m1-05",
@@ -108,11 +108,11 @@
     "explanation": "L'ANSSI recommande de ne pas débrancher brutalement un système compromis : il faut isoler et révoquer les accès, sur décision de la cellule de crise. Cette recommandation s'ajoute à l'existence d'un PCA et d'un PRA, jugés indispensables.",
     "options_explanations": [
       "Faux : c'est précisément le réflexe que l'ANSSI déconseille ; un débranchement brutal n'est pas la méthode recommandée.",
-      "Faux : la fiche ne recommande pas l'attente, elle prévoit d'isoler et de révoquer les accès.",
-      "Juste : c'est la recommandation de gouvernance reprise dans la fiche, avec l'arbitrage de la cellule de crise.",
-      "Faux : la fiche ne mentionne pas le paiement de rançon parmi les recommandations ; elle insiste sur le PCA, le PRA et la coopération avec les forces de l'ordre et les CERT."
+      "Faux : l'ANSSI ne recommande pas l'attente, elle prévoit d'isoler et de révoquer les accès.",
+      "Juste : c'est la recommandation de gouvernance de l'ANSSI, avec l'arbitrage de la cellule de crise.",
+      "Faux : le paiement de rançon ne figure pas parmi les recommandations ; l'ANSSI insiste sur le PCA, le PRA et la coopération avec les forces de l'ordre et les CERT."
     ],
-    "source": "Fiche Module 1 aller plus loin, section 1, « Recommandations utiles en gouvernance »"
+    "source": "ANSSI, Panorama de la cybermenace 2025"
   },
   {
     "id": "apl-m1-06",
@@ -130,14 +130,14 @@
       1,
       2
     ],
-    "explanation": "Le rapport attribue les attaques au CGRI via le C4, décrit une façade hacktiviste destinée à masquer l'origine étatique et détaille la recherche d'automates exposés (Modbus). En revanche, la fiche précise que le rapport ne donne pas de recommandations.",
+    "explanation": "Le rapport attribue les attaques au CGRI via le C4, décrit une façade hacktiviste destinée à masquer l'origine étatique et détaille la recherche d'automates exposés (Modbus). En revanche, le rapport ne formule pas de recommandations.",
     "options_explanations": [
       "Juste : le C4 (ANSSI, COMCYBER, DGA, DGSE, DGSI) est l'auteur de l'attribution.",
-      "Juste : c'est la définition de la façade hacktiviste donnée dans la fiche.",
+      "Juste : ces revendications hacktivistes servent de façade pour masquer l'origine étatique.",
       "Juste : la recherche d'automates exposés via Modbus, avec des scripts pour Schneider, Siemens et Rockwell, fait partie des techniques décrites.",
-      "Faux : la fiche indique explicitement que le rapport ne donne pas de recommandations."
+      "Faux : le rapport ne donne pas de recommandations."
     ],
-    "source": "Fiche Module 1 aller plus loin, section 8 « Acteurs iraniens liés au CGRI ciblant la France (CERT-FR) »"
+    "source": "CERT-FR, rapport du 9 novembre 2026 sur les acteurs iraniens liés au CGRI"
   },
   {
     "id": "apl-m1-07",
@@ -160,7 +160,7 @@
       "Faux : Akira arrive en deuxième position avec 9 %.",
       "Faux : NoName057(16) est un groupe hacktiviste pro-russe connu pour ses DDoS, cité par l'ENISA, pas une souche de rançongiciel."
     ],
-    "source": "Fiche Module 1 aller plus loin, section 1, chiffres clés 2025 (Rançongiciels, Souches) ; L'essentiel, point 3"
+    "source": "ANSSI, Panorama de la cybermenace 2025"
   },
   {
     "id": "apl-m1-08",
@@ -180,10 +180,10 @@
     "options_explanations": [
       "Faux : au contraire, la grande majorité des incidents concerne des entités relevant de NIS2.",
       "Faux : 31,8 % est la part du secteur de l'administration publique, pas la part des entités NIS2.",
-      "Faux : la fiche ne fait pas ce lien ; le lien NIS2 porte sur l'ensemble des incidents.",
-      "Juste : c'est le chiffre donné dans la fiche (point Lien NIS2 et point 6 de L'essentiel)."
+      "Faux : l'ENISA ne fait pas ce lien ; le lien avec NIS2 porte sur l'ensemble des incidents.",
+      "Juste : environ 73 % des incidents touchent des entités essentielles ou importantes au sens de NIS2."
     ],
-    "source": "Fiche Module 1 aller plus loin, section 2 « ENISA Threat Landscape 2026 », point Lien NIS2 ; L'essentiel, point 6"
+    "source": "ENISA Threat Landscape 2026"
   },
   {
     "id": "apl-m2-01",
@@ -203,10 +203,10 @@
     "options_explanations": [
       "Faux : l'ANSSI ne propose pas 3 piliers, et ces termes ne sont pas les siens.",
       "Faux : ce sont les 6 fonctions du NIST CSF 2.0, un autre référentiel. Confusion classique entre les deux cadres.",
-      "Juste : ce sont les 4 piliers de l'ANSSI repris dans la fiche.",
+      "Juste : ce sont les 4 piliers de l'ANSSI.",
       "Faux : le nombre est bon mais les noms sont faux ; l'audit n'est pas un pilier, il figure parmi les thèmes du pilier gouvernance."
     ],
-    "source": "Fiche Module 2 aller plus loin, section « ANSSI : structurer ses mesures de sécurité »"
+    "source": "ANSSI, « Structurer ses mesures de sécurité »"
   },
   {
     "id": "apl-m2-02",
@@ -224,12 +224,12 @@
     ],
     "explanation": "Les mesures des 4 piliers sont décrites dans la PSSI (politique de sécurité) et suivies dans le PACS (plan d'amélioration continue de la sécurité). L'une fixe le contenu, l'autre organise le suivi dans le temps.",
     "options_explanations": [
-      "Juste : c'est la répartition indiquée dans la fiche.",
+      "Juste : la PSSI décrit, le PACS suit et planifie l'amélioration.",
       "Faux : ce cadre est recommandé à tous et obligatoire pour les opérateurs régulés par la LPM et NIS, sans distinction de ce type entre PSSI et PACS.",
-      "Faux : la fiche ne fait pas cette répartition ; les fournisseurs relèvent du pilier gouvernance.",
-      "Faux : la fiche distingue clairement les deux, la politique et le plan de suivi."
+      "Faux : l'ANSSI ne fait pas cette répartition ; les fournisseurs relèvent du pilier gouvernance.",
+      "Faux : ce sont deux documents distincts, la politique et le plan de suivi."
     ],
-    "source": "Fiche Module 2 aller plus loin, section « ANSSI : structurer ses mesures de sécurité »"
+    "source": "ANSSI, « Structurer ses mesures de sécurité »"
   },
   {
     "id": "apl-m2-03",
@@ -250,9 +250,9 @@
       "Faux : Detect et Respond coexistent toutes les deux dans les 6 fonctions de la version 2.0.",
       "Faux : le CSF reste un cadre volontaire, pas une réglementation.",
       "Faux : le CSF garde ses 3 niveaux (fonctions, catégories, sous-catégories).",
-      "Juste : c'est la nouveauté décrite dans la fiche."
+      "Juste : c'est la principale nouveauté de la version 2.0."
     ],
-    "source": "Fiche Module 2 aller plus loin, section « NIST Cybersecurity Framework 2.0 »"
+    "source": "NIST CSF 2.0"
   },
   {
     "id": "apl-m2-04",
@@ -275,7 +275,7 @@
       "Faux : GV.OC n'en compte que 5.",
       "Faux : GV.OV, catégorie nouvelle, n'en compte que 3."
     ],
-    "source": "Fiche Module 2 aller plus loin, section « NIST Cybersecurity Framework 2.0 », tableau des catégories GV"
+    "source": "NIST CSF 2.0, fonction Govern"
   },
   {
     "id": "apl-m2-05",
@@ -295,10 +295,10 @@
     "options_explanations": [
       "Faux : la direction opérationnelle correspond à la 1re ligne ; l'audit doit rester indépendant d'elle.",
       "Faux : les fonctions risques, conformité et sécurité forment la 2e ligne.",
-      "Juste : c'est le rattachement décrit par l'IIA et repris dans la fiche.",
+      "Juste : c'est le rattachement décrit par l'IIA.",
       "Faux : les prestataires externes apportent une assurance complémentaire, ils ne sont pas la hiérarchie de l'audit interne."
     ],
-    "source": "Fiche Module 2 aller plus loin, section « IIA : le modèle des trois lignes (2020) »"
+    "source": "IIA, modèle des trois lignes (2020)"
   },
   {
     "id": "apl-m2-06",
@@ -318,12 +318,12 @@
     ],
     "explanation": "Le modèle 2020 décrit des rôles et non plus une séquence, fait de la gouvernance un acteur à part entière et vise la création de valeur. Il conserve en revanche une 3e ligne indépendante, rattachée à l'organe de gouvernance, avec la formule « indépendance ne signifie pas isolement ».",
     "options_explanations": [
-      "Juste : la fiche indique que les lignes ne sont pas une séquence.",
+      "Juste : le modèle 2020 décrit des rôles et non une séquence de lignes.",
       "Faux : l'audit interne reste une 3e ligne indépendante, rattachée à l'organe de gouvernance.",
       "Juste : la gouvernance devient un acteur à part entière.",
       "Juste : l'objectif affiché est la création de valeur, pas seulement la défense."
     ],
-    "source": "Fiche Module 2 aller plus loin, section « IIA : le modèle des trois lignes (2020) », paragraphe « Ce qui change »"
+    "source": "IIA, modèle des trois lignes (2020)"
   },
   {
     "id": "apl-m2-07",
@@ -339,14 +339,14 @@
     "answers": [
       3
     ],
-    "explanation": "L'atelier 3, scénarios stratégiques, étudie les chemins d'attaque via l'écosystème et leur gravité. La fiche le relie à GV.SC du NIST et aux exigences de NIS2 et DORA sur la chaîne d'approvisionnement.",
+    "explanation": "L'atelier 3, scénarios stratégiques, étudie les chemins d'attaque via l'écosystème et leur gravité. Il rejoint la catégorie GV.SC du NIST CSF et les exigences de NIS2 et DORA sur la chaîne d'approvisionnement.",
     "options_explanations": [
       "Faux : l'atelier 1 fixe le périmètre, les événements redoutés et la conformité au socle.",
       "Faux : l'atelier 2 identifie qui attaque et pour quel objectif (couples SR/OV).",
       "Faux : l'atelier 4 détaille les modes opératoires techniques et leur vraisemblance, pas l'écosystème.",
       "Juste : ce sont les scénarios stratégiques qui passent par l'écosystème."
     ],
-    "source": "Fiche Module 2 aller plus loin, section « ANSSI : la méthode EBIOS Risk Manager » et « Faire le lien avec le cours »"
+    "source": "ANSSI, méthode EBIOS Risk Manager"
   },
   {
     "id": "apl-m2-08",
@@ -364,11 +364,11 @@
     ],
     "explanation": "Le CSF est un cadre volontaire et non une réglementation. Il est né de l'Executive Order 13636 et du Cybersecurity Enhancement Act pour les infrastructures critiques américaines, mais il vise toute organisation.",
     "options_explanations": [
-      "Juste : c'est le statut et l'origine décrits dans la fiche.",
+      "Juste : cadre volontaire, né de l'EO 13636 et du Cybersecurity Enhancement Act, qui vise toute organisation.",
       "Faux : le CSF est américain (NIST) et volontaire, ce n'est pas un texte européen.",
       "Faux : c'est le cadre ANSSI des 4 piliers qui est obligatoire pour les opérateurs régulés par la LPM et NIS, pas le CSF.",
-      "Faux : le CSF est publié par le NIST, pas par l'ISO, et la fiche ne le présente pas comme certifiable."
+      "Faux : le CSF est publié par le NIST, pas par l'ISO, et ce n'est pas une norme certifiable."
     ],
-    "source": "Fiche Module 2 aller plus loin, section « NIST Cybersecurity Framework 2.0 »"
+    "source": "NIST CSF 2.0"
   }
 ]

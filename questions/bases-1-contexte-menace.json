@@ -1,9 +1,9 @@
 [
   {
     "id": "m1-01",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
-    "question": "Selon la frise d'évolution du paysage réglementaire, combien d'entreprises sont concernées directement par NIS2 en Europe ?",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
+    "question": "Quel ordre de grandeur est couramment avancé pour le nombre d'entreprises concernées directement par NIS2 en Europe ?",
     "options": [
       "Environ 40 000 entreprises",
       "Près de 1,8 million d'entreprises",
@@ -13,20 +13,20 @@
     "answers": [
       2
     ],
-    "explanation": "La diapo indique que plus de 400 000 entreprises sont concernées directement par NIS2 en Europe. Elle ajoute que près de 1,8 million d'entreprises le sont de manière indirecte, en tant que fournisseurs. Ce chiffre illustre l'élargissement considérable du périmètre par rapport à la première directive NIS.",
+    "explanation": "Le chiffre couramment avancé est de plus de 400 000 entreprises concernées directement par NIS2 en Europe, et près de 1,8 million de manière indirecte, en tant que fournisseurs. Les estimations varient selon la méthode de décompte (l'analyse d'impact de la Commission parlait d'environ 160 000 entités), mais toutes illustrent l'élargissement considérable du périmètre par rapport à la première directive NIS.",
     "options_explanations": [
-      "Faux : ce chiffre est dix fois inférieur à celui de la diapo (plus de 400 000).",
+      "Faux : ce chiffre est très inférieur aux estimations couramment avancées (plus de 400 000).",
       "Faux, mais piège classique : 1,8 million correspond aux entreprises concernées de manière indirecte (fournisseurs), pas directement.",
-      "Juste : la diapo indique « +400 000 entreprises concernées directement par NIS2 en Europe ».",
-      "Faux : NIS2 dépasse très largement le cercle des seuls opérateurs d'importance vitale, comme le montrent les volumes cités."
+      "Juste : plus de 400 000 entreprises seraient concernées directement par NIS2 en Europe.",
+      "Faux : NIS2 dépasse très largement le cercle des seuls opérateurs d'importance vitale, comme le montrent ces volumes."
     ],
-    "source": "Module 1, diapo 8"
+    "source": ""
   },
   {
     "id": "m1-02",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
-    "question": "Sur la frise d'évolution du paysage réglementaire présentée en cours, quelle association texte et année est correcte ?",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
+    "question": "Dans l'évolution du paysage réglementaire, quelle association texte et année d'entrée en application est correcte ?",
     "options": [
       "Loi « Godfrain » : 1993",
       "RGPD : 2016",
@@ -36,19 +36,19 @@
     "answers": [
       3
     ],
-    "explanation": "La frise place la directive NIS en 2018, la même année que le RGPD et l'Appel de Paris (novembre 2018). La loi Godfrain y est datée de 1988, la loi Sapin 2 de 2016 et le Cybersecurity Act de 2019. La diapo souligne aussi que plus de 4 nouvelles réglementations européennes sont apparues en seulement 2 années.",
+    "explanation": "La directive NIS (2016/1148) devait être transposée au plus tard le 9 mai 2018 et s'applique depuis mai 2018, la même année que l'entrée en application du RGPD (25 mai 2018) et que l'Appel de Paris (novembre 2018). La loi Godfrain date de 1988, la loi Sapin 2 de 2016 et le Cybersecurity Act de 2019.",
     "options_explanations": [
-      "Faux : la loi Godfrain est datée de 1988 ; 1993 est l'année de la loi Sapin (la première).",
-      "Faux : la frise situe le RGPD en 2018 ; c'est la loi Sapin 2 qui y figure en 2016.",
-      "Faux : la frise date le Cybersecurity Act de 2019 ; 2022 correspond à NIS 2, DORA et la directive REC.",
-      "Juste : la frise indique « NIS Directive – 2018 »."
+      "Faux : la loi Godfrain date de 1988 ; 1993 est l'année de la loi Sapin (la première).",
+      "Faux : le RGPD, adopté en 2016, est entré en application en mai 2018 ; c'est la loi Sapin 2 qui date de 2016.",
+      "Faux : le Cybersecurity Act date de 2019 ; 2022 correspond à NIS2, DORA et la directive REC.",
+      "Juste : la directive NIS s'applique depuis mai 2018, date limite de sa transposition."
     ],
-    "source": "Module 1, diapo 8"
+    "source": "Directive (UE) 2016/1148 (NIS) ; Règlement (UE) 2016/679 (RGPD) ; Règlement (UE) 2019/881 (Cybersecurity Act)"
   },
   {
     "id": "m1-03",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
     "question": "D'après les observations de l'ANSSI pour 2025, quelle affirmation sur les attaques DDoS est correcte ?",
     "options": [
       "Elles restent l'action malveillante la plus fréquente à des fins de déstabilisation, et sont de plus en plus menées par des cybercriminels.",
@@ -61,17 +61,17 @@
     ],
     "explanation": "L'ANSSI décrit le DDoS comme l'action malveillante la plus fréquente à des fins de déstabilisation en 2025, malgré une baisse notable par rapport à 2024. Traditionnellement le fait d'hacktivistes, ces attaques sont de plus en plus menées par des cybercriminels. Elles sont d'envergure croissante et réalisées sur des temps courts, ce qui complique leur qualification.",
     "options_explanations": [
-      "Juste : c'est exactement le constat de la diapo, qui cite l'exemple de NoName057 contre des sites danois en novembre 2025.",
-      "Faux : la diapo parle d'une baisse notable par rapport à 2024, et précise qu'elles ne sont plus le seul fait des hacktivistes.",
+      "Juste : c'est exactement le constat de l'ANSSI, qui cite l'exemple de NoName057 contre des sites danois en novembre 2025.",
+      "Faux : l'ANSSI relève une baisse notable par rapport à 2024, et précise qu'elles ne sont plus le seul fait des hacktivistes.",
       "Faux : cette définition est celle du rançongiciel ; le DDoS vise à saturer les machines de requêtes superflues.",
       "Faux : c'est l'inverse, les attaques sont réalisées sur des temps courts, ce qui rend complexes leur qualification et leur limitation."
     ],
-    "source": "Module 1, diapos 9 et 10"
+    "source": "ANSSI, Panorama de la cybermenace 2025"
   },
   {
     "id": "m1-04",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
     "question": "Selon le Panorama de la cybermenace 2025 de l'ANSSI, quelle souche de rançongiciel est la plus représentée parmi les compromissions portées à sa connaissance ?",
     "options": [
       "LockBit 3.0",
@@ -82,20 +82,20 @@
     "answers": [
       3
     ],
-    "explanation": "La diapo classe les souches les plus représentées : Qilin (21 %), Akira (9 %) et LockBit 3.0 (5 %). L'ANSSI a eu connaissance de 128 compromissions par rançongiciel en 2025, en légère baisse par rapport à 2024. Plus d'une dizaine de souches ont été observées pour la première fois.",
+    "explanation": "Les souches les plus représentées sont Qilin (21 %), Akira (9 %) et LockBit 3.0 (5 %). L'ANSSI a eu connaissance de 128 compromissions par rançongiciel en 2025, en légère baisse par rapport à 2024. Plus d'une dizaine de souches ont été observées pour la première fois.",
     "options_explanations": [
       "Faux : LockBit 3.0 figure dans le classement, mais en troisième position avec 5 %.",
       "Faux : Akira est deuxième avec 9 %.",
       "Faux : Pegasus est un logiciel espion ciblant les mobiles, cité dans la partie smart device, pas un rançongiciel.",
-      "Juste : Qilin arrive en tête avec 21 % ; la diapo note même qu'un acteur étatique (Moonstone Sleet) l'a utilisée."
+      "Juste : Qilin arrive en tête avec 21 % ; l'ANSSI note même qu'un acteur étatique (Moonstone Sleet) l'a utilisée."
     ],
-    "source": "Module 1, diapo 12"
+    "source": "ANSSI, Panorama de la cybermenace 2025"
   },
   {
     "id": "m1-05",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
-    "question": "Parmi ces constats de l'ANSSI sur les vulnérabilités en 2025, lesquels figurent dans le cours ? Plusieurs réponses possibles.",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
+    "question": "Parmi ces constats de l'ANSSI sur les vulnérabilités en 2025, lesquels sont exacts ? Plusieurs réponses possibles.",
     "options": [
       "La publication de vulnérabilités est en hausse de 18 % par an depuis 2020.",
       "Seules 6 % des vulnérabilités publiées sont exploitées.",
@@ -107,20 +107,20 @@
       1,
       2
     ],
-    "explanation": "La diapo cite une hausse de 18 % par an des publications depuis 2020, dont seules 6 % sont exploitées, et environ 29 % de vulnérabilités exploitées le jour même ou avant leur publication. Elle mentionne aussi plus de 6 200 actifs encore vulnérables aux principales failles de 2023-2024, et plus de 3 700 interfaces d'administration exposées. La dernière proposition mélange ces deux chiffres.",
+    "explanation": "L'ANSSI relève une hausse de 18 % par an des publications de vulnérabilités depuis 2020, dont seules 6 % sont exploitées, et environ 29 % de vulnérabilités exploitées le jour même ou avant leur publication. Elle mentionne aussi plus de 6 200 actifs en France encore vulnérables aux principales failles de 2023-2024, et plus de 3 700 interfaces d'administration exposées. La dernière proposition mélange ces deux chiffres.",
     "options_explanations": [
-      "Juste : chiffre donné tel quel sur la diapo.",
-      "Juste : la diapo précise « seules 6 % sont exploitées ».",
-      "Juste : ce chiffre de 29 % est repris dans la synthèse « une menace qui n'épargne personne ».",
+      "Juste : hausse de 18 % par an des publications depuis 2020.",
+      "Juste : seules 6 % des vulnérabilités publiées sont exploitées.",
+      "Juste : environ 29 % des vulnérabilités exploitées en 2025 l'ont été le jour même ou avant leur publication, signe d'une menace qui n'épargne personne.",
       "Faux : 6 200 correspond aux actifs encore vulnérables ; les interfaces d'administration exposées sont plus de 3 700."
     ],
-    "source": "Module 1, diapos 14 et 20"
+    "source": "ANSSI, Panorama de la cybermenace 2025"
   },
   {
     "id": "m1-06",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
-    "question": "Comment le cours définit-il une attaque « 0 day » ?",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
+    "question": "Qu'est-ce qu'une attaque « 0 day » ?",
     "options": [
       "Une attaque qui teste l'une après l'autre chaque combinaison possible d'un mot de passe pour un identifiant donné.",
       "Une attaque qui exploite une faille de sécurité inconnue ou fraîchement découverte, donc non encore corrigée par les développeurs.",
@@ -130,19 +130,19 @@
     "answers": [
       1
     ],
-    "explanation": "Le cours définit le 0 day comme l'exploitation d'une faille inconnue ou « fraîchement découverte » (0 jour depuis sa découverte) pour accéder à un système ou à des données sensibles. Ces failles étant inconnues des développeurs, elles ne sont pas corrigées. L'ANSSI cite comme exemple SharePoint (« ToolShell »), exploité en jour-zéro dès fin juin 2025.",
+    "explanation": "Une attaque 0 day exploite une faille inconnue ou « fraîchement découverte » (0 jour depuis sa découverte) pour accéder à un système ou à des données sensibles. Ces failles étant inconnues des développeurs, elles ne sont pas corrigées. L'ANSSI cite comme exemple SharePoint (« ToolShell »), exploité en jour-zéro dès fin juin 2025.",
     "options_explanations": [
       "Faux : c'est la définition de l'attaque par force brute.",
-      "Juste : c'est la définition donnée sur la diapo.",
+      "Juste : c'est la définition du 0 day.",
       "Faux : c'est la définition du DDoS.",
       "Faux : le « 0 » renvoie au nombre de jours écoulés depuis la découverte de la faille, pas à la date de mise en production."
     ],
-    "source": "Module 1, diapos 13 et 14"
+    "source": "ANSSI, Panorama de la cybermenace 2025"
   },
   {
     "id": "m1-07",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
     "question": "En quoi consiste la technique d'ingénierie sociale « ClickFix » observée par l'ANSSI en 2025 ?",
     "options": [
       "L'attaquant obtient le transfert de la ligne téléphonique de la victime vers une carte SIM qu'il contrôle.",
@@ -153,19 +153,19 @@
     "answers": [
       2
     ],
-    "explanation": "Avec ClickFix, la victime exécute elle-même une commande malveillante, par exemple via un faux captcha. Cette technique est en hausse en 2025 et utilisée aussi bien par des cybercriminels que par des acteurs étatiques comme APT28 ou Callisto. Les autres propositions décrivent d'autres techniques d'ingénierie sociale citées sur la même diapo.",
+    "explanation": "Avec ClickFix, la victime exécute elle-même une commande malveillante, par exemple via un faux captcha. Cette technique est en hausse en 2025 et utilisée aussi bien par des cybercriminels que par des acteurs étatiques comme APT28 ou Callisto. Les autres propositions décrivent d'autres techniques d'ingénierie sociale observées la même année.",
     "options_explanations": [
       "Faux : c'est le SIM-swapping, cité parmi les techniques avancées de 2025.",
       "Faux : c'est la « MFA fatigue », également citée, mais distincte de ClickFix.",
-      "Juste : c'est la définition donnée sur la diapo.",
-      "Faux : le faux support incitant à télécharger un outil RMM est un autre vecteur initial de compromission cité sur la diapo."
+      "Juste : c'est la définition de ClickFix.",
+      "Faux : le faux support incitant à télécharger un outil RMM est un autre vecteur initial de compromission relevé par l'ANSSI."
     ],
-    "source": "Module 1, diapo 16"
+    "source": "ANSSI, Panorama de la cybermenace 2025"
   },
   {
     "id": "m1-08",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
     "question": "Combien d'incidents l'ANSSI a-t-elle traités en 2025, et quel secteur en concentre la plus grande part ?",
     "options": [
       "3 586 incidents, dont 34 % dans la santé",
@@ -183,13 +183,13 @@
       "Faux : le chiffre de 48 % concerne la part des PME, TPE et ETI parmi les victimes de rançongiciel, pas la répartition des incidents.",
       "Faux : 1 112 est le chiffre de 2023 ; les ministères et collectivités représentent bien 24 %, mais arrivent en deuxième position."
     ],
-    "source": "Module 1, diapos 18, 19 et 20"
+    "source": "ANSSI, Panorama de la cybermenace 2025"
   },
   {
     "id": "m1-09",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
-    "question": "Parmi ces usages de l'intelligence artificielle, lequel le cours classe-t-il comme un levier pour les attaquants ?",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
+    "question": "Parmi ces usages de l'intelligence artificielle, lequel constitue un levier pour les attaquants ?",
     "options": [
       "La détection d'anomalies en continu",
       "La sensibilisation sur mesure",
@@ -199,20 +199,20 @@
     "answers": [
       3
     ],
-    "explanation": "Le cours oppose les atouts de l'IA pour la défense (détection d'anomalies, réponse automatisée, analyse rapide de la menace, remédiation accélérée, sensibilisation sur mesure) aux leviers pour les attaquants (phishing hyper-personnalisé, deepfakes, malwares générés par l'IA, attaques automatisées, fuites de données via l'IA). L'IA générative a abaissé la barrière d'entrée et accéléré la vitesse et l'échelle des attaques.",
+    "explanation": "On distingue les atouts de l'IA pour la défense (détection d'anomalies, réponse automatisée, analyse rapide de la menace, remédiation accélérée, sensibilisation sur mesure) et les leviers pour les attaquants (phishing hyper-personnalisé, deepfakes, malwares générés par l'IA, attaques automatisées, fuites de données via l'IA). L'IA générative a abaissé la barrière d'entrée et accéléré la vitesse et l'échelle des attaques.",
     "options_explanations": [
       "Faux : c'est un atout pour la défense.",
       "Faux : la sensibilisation sur mesure figure parmi les atouts pour la défense, même si le phishing hyper-personnalisé en est le pendant offensif.",
       "Faux : c'est un atout pour la défense.",
       "Juste : les deepfakes voix et vidéo sont listés parmi les leviers pour les attaquants."
     ],
-    "source": "Module 1, diapo 29"
+    "source": ""
   },
   {
     "id": "m1-10",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
-    "question": "Quel profil de hacker le cours décrit-il comme se situant entre les deux camps, sans intention nécessairement malveillante mais pouvant franchir la ligne de l'illégalité par ses techniques ?",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
+    "question": "Quel profil de hacker se situe entre les deux camps, sans intention nécessairement malveillante mais pouvant franchir la ligne de l'illégalité par ses techniques ?",
     "options": [
       "Le Grey Hat",
       "Le White Hat",
@@ -224,18 +224,18 @@
     ],
     "explanation": "Le Grey Hat se trouve entre le White Hat (expert bienveillant qui alerte l'entité concernée) et le Black Hat (cybercriminel qui exploite les failles). Sans avoir nécessairement de mauvaises intentions, il peut franchir la ligne de l'illégalité, notamment par les techniques qu'il emploie.",
     "options_explanations": [
-      "Juste : c'est la définition du Grey Hat donnée en cours.",
+      "Juste : c'est la définition du Grey Hat.",
       "Faux : le White Hat, ou hacker éthique, alerte l'entité et l'aide à colmater la faille, sans franchir la ligne de l'illégalité.",
       "Faux : le Script Kiddie est un néophyte opportuniste qui utilise des outils développés par d'autres.",
       "Faux : l'hacktiviste agit à des fins politiques ; ses pratiques peuvent être légales ou non, mais il est défini par sa cause, pas par sa position entre deux camps."
     ],
-    "source": "Module 1, diapos 22 et 23"
+    "source": ""
   },
   {
     "id": "m1-11",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
-    "question": "Un salarié transmet par négligence un fichier client à une adresse externe. Dans quelle catégorie d'acteurs de la menace le cours range-t-il ce type de cas ?",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
+    "question": "Un salarié transmet par négligence un fichier client à une adresse externe. Dans quelle catégorie d'acteurs de la menace range-t-on ce type de cas ?",
     "options": [
       "Les acteurs opportunistes",
       "Les acteurs spécialisés",
@@ -245,20 +245,20 @@
     "answers": [
       2
     ],
-    "explanation": "Le cours décrit les menaces internes comme motivées par le profit, la vengeance, la coercition ou la négligence, avec pour modes d'action le vol de données, l'abus de privilèges, le sabotage ou la divulgation. Une divulgation par négligence relève donc de cette catégorie, même sans intention malveillante.",
+    "explanation": "Les menaces internes sont motivées par le profit, la vengeance, la coercition ou la négligence, avec pour modes d'action le vol de données, l'abus de privilèges, le sabotage ou la divulgation. Une divulgation par négligence relève donc de cette catégorie, même sans intention malveillante.",
     "options_explanations": [
       "Faux : les acteurs opportunistes sont motivés par la curiosité, le défi ou la reconnaissance et mènent des attaques non ciblées avec des outils publics.",
       "Faux : les acteurs spécialisés (courtiers en accès, développeurs de malwares, affiliés, blanchisseurs) monétisent un service cybercriminel.",
       "Juste : la négligence et la divulgation figurent explicitement parmi les motivations et modes d'action des menaces internes.",
       "Faux : les hacktivistes agissent pour une cause politique ou idéologique."
     ],
-    "source": "Module 1, diapo 26"
+    "source": ""
   },
   {
     "id": "m1-12",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
-    "question": "Dans la chaîne d'acteurs d'une cyberattaque présentée en cours, quel est le rôle du courtier en accès initial ?",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
+    "question": "Dans la chaîne d'acteurs d'une cyberattaque par rançongiciel, quel est le rôle du courtier en accès initial ?",
     "options": [
       "Il compromet un compte, un poste ou un équipement par phishing ou exploitation de vulnérabilité.",
       "Il qualifie l'accès obtenu puis le revend à d'autres cybercriminels.",
@@ -271,16 +271,16 @@
     "explanation": "La chaîne comporte six étapes : obtenir un accès, revendre l'accès, étendre l'intrusion, exfiltrer les données, déployer le rançongiciel et monétiser l'attaque. Le courtier en accès initial intervient à l'étape 2 : l'accès est qualifié puis revendu à d'autres cybercriminels. Cette spécialisation illustre la professionnalisation de l'écosystème.",
     "options_explanations": [
       "Faux : c'est l'étape 1, la compromission initiale, qui précède l'intervention du courtier.",
-      "Juste : c'est la description de l'étape 2 sur la diapo.",
+      "Juste : à l'étape 2, l'accès est qualifié puis revendu.",
       "Faux : cela correspond à l'opérateur de Ransomware-as-a-Service, dont l'affilié utilise les outils à l'étape 5.",
       "Faux : c'est l'étape 4, assurée par un spécialiste du vol de données."
     ],
-    "source": "Module 1, diapo 27"
+    "source": ""
   },
   {
     "id": "m1-13",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
     "question": "Autour de quelles trois motivations l'ANSSI structure-t-elle son Panorama de la cybermenace 2025 ?",
     "options": [
       "Appât du gain, notoriété et idéologie",
@@ -291,20 +291,20 @@
     "answers": [
       3
     ],
-    "explanation": "La diapo indique que l'ANSSI structure son Panorama 2025 autour de trois motivations : extorsion de fonds, espionnage et déstabilisation, dans un contexte où les frontières entre acteurs s'érodent. Le cours présente par ailleurs quatre grandes motivations générales : l'appât du gain, l'idéologie, l'espionnage économique et industriel, et la notoriété.",
+    "explanation": "L'ANSSI structure son Panorama 2025 autour de trois motivations : extorsion de fonds, espionnage et déstabilisation, dans un contexte où les frontières entre acteurs s'érodent. On distingue par ailleurs quatre grandes motivations générales des attaquants : l'appât du gain, l'idéologie, l'espionnage économique et industriel, et la notoriété.",
     "options_explanations": [
-      "Faux : ce sont trois des quatre motivations générales présentées par le cours, pas la grille de lecture de l'ANSSI.",
+      "Faux : ce sont trois des quatre grandes motivations générales des attaquants, pas la grille de lecture de l'ANSSI.",
       "Faux : ce sont des techniques d'attaque, pas des motivations.",
       "Faux : ce sont des modes d'action attribués aux acteurs étatiques (APT), pas les trois axes du Panorama.",
-      "Juste : c'est la structure du Panorama 2025 rappelée sur la diapo."
+      "Juste : c'est la structure du Panorama 2025."
     ],
-    "source": "Module 1, diapos 25 et 26"
+    "source": "ANSSI, Panorama de la cybermenace 2025"
   },
   {
     "id": "m1-14",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
-    "question": "Parmi ces chiffres illustrant le risque cyber géopolitique, lesquels sont présentés dans le cours ? Plusieurs réponses possibles.",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
+    "question": "Parmi ces chiffres illustrant le risque cyber géopolitique, lesquels sont exacts ? Plusieurs réponses possibles.",
     "options": [
       "86 % des dirigeants d'entreprise estiment que l'instabilité géostratégique provoquera probablement un cyberévénement catastrophique dans les deux prochaines années.",
       "Un conflit Chine/Taïwan aurait un impact d'environ 1,3 % sur le PIB mondial.",
@@ -316,20 +316,20 @@
       2,
       3
     ],
-    "explanation": "La diapo cite 86 % de dirigeants anticipant un cyberévénement catastrophique dans les deux ans, 107 Md$ de pertes pour les entreprises étrangères ayant quitté la Russie, et les conflits armés entre États comme risque n° 1 selon le Forum économique mondial. L'impact d'un conflit Chine/Taïwan est estimé à 6 à 9 % du PIB mondial ; 1,3 % est l'impact du conflit Russie/Ukraine.",
+    "explanation": "Selon le Global Cybersecurity Outlook 2023 du Forum économique mondial, 86 % des dirigeants d'entreprise anticipent un cyberévénement catastrophique dans les deux ans. Les entreprises étrangères ayant quitté la Russie ont subi au moins 107 Md$ de pertes (analyse Reuters, 2023), et le Global Risks Report 2025 du Forum économique mondial classe les conflits armés entre États comme risque n° 1 pour 2025. L'impact d'un conflit Chine/Taïwan est estimé à 6 à 9 % du PIB mondial ; 1,3 % est l'ordre de grandeur de l'impact du conflit Russie/Ukraine.",
     "options_explanations": [
-      "Juste : chiffre présenté tel quel sur la diapo.",
-      "Faux : la diapo estime l'impact d'un conflit Chine/Taïwan à 6 à 9 % du PIB mondial ; 1,3 % correspond au conflit Russie/Ukraine.",
-      "Juste : pertes estimées suite aux sanctions consécutives à l'invasion de l'Ukraine en février 2022.",
-      "Juste : la diapo indique « N° 1, risque mondial en 2025 » pour les conflits armés entre États."
+      "Juste : 86 % des dirigeants d'entreprise partagent cette crainte (WEF, Global Cybersecurity Outlook 2023).",
+      "Faux : l'impact d'un conflit Chine/Taïwan est estimé à 6 à 9 % du PIB mondial ; 1,3 % correspond au conflit Russie/Ukraine.",
+      "Juste : pertes estimées à au moins 107 Md$ à la suite des sanctions consécutives à l'invasion de l'Ukraine en février 2022.",
+      "Juste : dans son Global Risks Report 2025 (janvier 2025), le Forum économique mondial place les conflits armés entre États au rang de risque mondial n° 1 pour 2025 (dans l'édition 2026, c'est la confrontation géoéconomique qui arrive en tête)."
     ],
-    "source": "Module 1, diapo 21"
+    "source": "Forum économique mondial (WEF), Global Risks Report 2025 ; WEF, Global Cybersecurity Outlook 2023 ; Reuters, août 2023"
   },
   {
     "id": "m1-15",
-    "category": "slides",
-    "theme": "Module 1 : introduction",
-    "question": "Parmi les mesures présentées pour accroître le niveau de cybersécurité des organisations, à quoi correspond la mesure « Sécuriser les connexions » ?",
+    "category": "bases",
+    "theme": "Contexte et menace cyber",
+    "question": "Parmi les mesures permettant d'accroître le niveau de cybersécurité des organisations, à quoi correspond la mesure « Sécuriser les connexions » ?",
     "options": [
       "Déployer l'authentification à double facteur pour accéder aux systèmes ou données sensibles, par exemple avec la mise en place d'un VPN.",
       "Mettre à jour régulièrement les appareils avec les derniers correctifs.",
@@ -339,13 +339,13 @@
     "answers": [
       0
     ],
-    "explanation": "Le cours présente six mesures : politiques de sécurité, sensibilisation des employés, mise à jour des appareils, sécurisation des connexions, protections antivirus et sécurisation du réseau domestique. « Sécuriser les connexions » consiste à déployer l'authentification à double facteur, par exemple via un VPN, pour ajouter une couche de sécurité. L'ANSSI rappelle d'ailleurs que les comptes VPN sans authentification forte sont un vecteur d'intrusion privilégié.",
+    "explanation": "Six mesures de base sont classiquement recommandées : politiques de sécurité, sensibilisation des employés, mise à jour des appareils, sécurisation des connexions, protections antivirus et sécurisation du réseau domestique. « Sécuriser les connexions » consiste à déployer l'authentification à double facteur, par exemple via un VPN, pour ajouter une couche de sécurité. L'ANSSI rappelle d'ailleurs que les comptes VPN sans authentification forte sont un vecteur d'intrusion privilégié.",
     "options_explanations": [
       "Juste : c'est la description de la mesure « Sécuriser les connexions ».",
       "Faux : c'est la mesure « Mettre à jour les appareils ».",
       "Faux : c'est la mesure « Sécuriser le réseau domestique », proche mais distincte puisqu'elle vise le Wi-Fi des employés en télétravail.",
       "Faux : c'est la mesure « Installer des protections antivirus »."
     ],
-    "source": "Module 1, diapos 14, 30 et 31"
+    "source": ""
   }
 ]

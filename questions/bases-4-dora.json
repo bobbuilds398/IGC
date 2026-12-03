@@ -1,0 +1,281 @@
+[
+  {
+    "id": "dora-01",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Quel est l'objectif principal du règlement DORA ?",
+    "options": [
+      "Protéger les données personnelles des clients des banques et des assurances",
+      "Établir des règles harmonisées au niveau européen pour garantir la résilience opérationnelle numérique du secteur financier face aux cyberattaques et aux perturbations liées aux TIC",
+      "Imposer une certification de cybersécurité à tous les produits numériques vendus dans l'Union européenne",
+      "Remplacer la directive NIS pour l'ensemble des opérateurs de services essentiels"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "DORA (Digital Operational Resilience Act) établit des exigences uniformes au niveau européen afin d'assurer la résilience opérationnelle numérique des entités financières face aux cyberattaques et aux perturbations liées aux TIC. Le texte traite de manière cohérente les risques numériques de toutes les entités financières et de leurs prestataires TIC.",
+    "options_explanations": [
+      "Faux : la protection des données personnelles relève du RGPD, pas de DORA, même si les entités financières traitent des données clients.",
+      "Juste : c'est l'objet même du règlement (harmonisation européenne et résilience opérationnelle numérique du secteur financier).",
+      "Faux : DORA ne certifie pas des produits, il encadre la gestion des risques TIC des entités financières et de leurs prestataires.",
+      "Faux : DORA est un texte sectoriel propre à la finance ; il ne remplace pas NIS pour tous les secteurs, il constitue pour les entités financières un acte sectoriel spécifique au sens de NIS2."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), art. 1"
+  },
+  {
+    "id": "dora-02",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Quelle est la nature juridique de DORA et quelle est sa référence ?",
+    "options": [
+      "Une directive (UE) 2022/2554 qui doit être transposée en droit français",
+      "Une recommandation de l'ENISA sans valeur contraignante",
+      "Un règlement (UE) 2016/679 applicable à tous les secteurs",
+      "Un règlement (UE) 2022/2554, applicable en droit français sans transposition"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Le Digital Operational Resilience Act est le règlement (UE) 2022/2554. Comme tout règlement européen, il est obligatoire dans tous ses éléments et directement applicable dans chaque État membre, donc en droit français sans transposition.",
+    "options_explanations": [
+      "Faux : le numéro est le bon, mais DORA est un règlement et non une directive ; il ne nécessite donc pas de transposition. Il est accompagné d'une directive (UE) 2022/2556 qui modifie des directives sectorielles existantes.",
+      "Faux : DORA est un texte législatif contraignant de l'Union, assorti de sanctions possibles, pas une simple recommandation.",
+      "Faux : 2016/679 est la référence du RGPD ; DORA vise le secteur financier, pas tous les secteurs.",
+      "Juste : DORA est le règlement (UE) 2022/2554, d'application directe sans transposition."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA)"
+  },
+  {
+    "id": "dora-03",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Qui entre dans le périmètre de DORA ? Plusieurs réponses possibles.",
+    "options": [
+      "Les entités financières : établissements de crédit, entreprises d'assurance, entreprises d'investissement, établissements de paiement, etc.",
+      "Uniquement les banques d'importance systémique supervisées par la BCE",
+      "Les prestataires tiers de services TIC de ces entités, comme les fournisseurs de cloud, de logiciels, d'analyse de données et de centres de données",
+      "Tous les opérateurs d'importance vitale, quel que soit leur secteur d'activité"
+    ],
+    "answers": [
+      0,
+      2
+    ],
+    "explanation": "L'article 2 de DORA vise deux populations : une vingtaine de catégories d'entités financières (banques, assurances, entreprises d'investissement, prestataires de paiement, prestataires de crypto-actifs, etc.) et les prestataires tiers de services TIC (cloud, logiciels, analyse de données, centres de données). DORA est donc large dans la finance, mais il reste sectoriel.",
+    "options_explanations": [
+      "Juste : les entités financières listées à l'article 2 constituent le cœur du périmètre.",
+      "Faux : DORA ne se limite pas aux grandes banques systémiques ; il couvre l'ensemble des catégories d'entités financières, avec un principe de proportionnalité.",
+      "Juste : les prestataires tiers de services TIC sont dans le champ, et les plus critiques font l'objet d'une supervision directe par les autorités européennes de surveillance.",
+      "Faux : la notion d'opérateur d'importance vitale relève de la LPM et du dispositif français SAIV, pas du périmètre de DORA, qui reste centré sur la finance."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), art. 2"
+  },
+  {
+    "id": "dora-04",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Quels sont les quatre grands domaines d'exigences de DORA applicables aux entités financières (hors partage d'informations) ?",
+    "options": [
+      "Gestion des risques TIC, gestion des incidents liés aux TIC, tests de résilience opérationnelle numérique, gestion des risques liés aux prestataires tiers TIC",
+      "Gestion des risques TIC, protection des données personnelles, certification des produits, gestion des risques liés aux tiers",
+      "Gouvernance, stratégie, gestion des risques, paramètres et cibles",
+      "Identification, protection, détection, réponse"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "DORA s'organise autour de quatre grands piliers : gestion des risques TIC (chapitre II), gestion, classification et notification des incidents liés aux TIC (chapitre III), tests de résilience opérationnelle numérique (chapitre IV) et gestion des risques liés aux prestataires tiers de services TIC (chapitre V). Le partage d'informations sur les cybermenaces (chapitre VI, art. 45), facultatif, est souvent présenté comme un cinquième pilier.",
+    "options_explanations": [
+      "Juste : ce sont les quatre piliers d'exigences, encadrés par la gouvernance de l'entité.",
+      "Faux : la protection des données personnelles et la certification des produits ne sont pas des piliers de DORA.",
+      "Faux : ce sont les quatre volets des recommandations de la TCFD sur l'information climatique, pas les piliers de DORA.",
+      "Faux : ces fonctions rappellent le NIST CSF ; dans DORA, identification, protection et prévention, détection, réponse et rétablissement sont des articles du seul pilier de gestion des risques TIC (articles 8 à 11)."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), chapitres II à VI"
+  },
+  {
+    "id": "dora-05",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Dans le règlement (UE) 2022/2554, les articles 17 à 23 (processus de gestion des incidents, classification, notification des incidents majeurs, retour d'information des autorités) relèvent de quel pilier ?",
+    "options": [
+      "Gestion des risques TIC",
+      "Tests de résilience opérationnelle numérique",
+      "Gestion des incidents liés aux TIC",
+      "Gestion des risques liés aux prestataires tiers TIC"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Le chapitre III de DORA regroupe les articles 17 à 23 : processus de gestion des incidents liés aux TIC (17), classification des incidents et des cybermenaces (18), notification des incidents majeurs (19), harmonisation des contenus et modèles de notification (20), centralisation de la notification (21), retour d'information des autorités de surveillance (22) et incidents opérationnels ou de sécurité liés aux paiements (23).",
+    "options_explanations": [
+      "Faux : la gestion des risques TIC couvre les articles 5 à 16 (gouvernance, cadre, identification, protection, détection, réponse, sauvegarde, etc.).",
+      "Faux : les tests de résilience opérationnelle numérique couvrent les articles 24 à 27.",
+      "Juste : les articles 17 à 23 forment le pilier gestion des incidents liés aux TIC.",
+      "Faux : le risque lié aux prestataires tiers TIC couvre les articles 28 à 44."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), art. 17 à 23"
+  },
+  {
+    "id": "dora-06",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Que prévoit l'article 26 du règlement DORA ?",
+    "options": [
+      "Des tests avancés des outils, systèmes et processus TIC au moyen de tests de pénétration fondés sur la menace (TLPT)",
+      "La désignation des prestataires tiers de services TIC critiques",
+      "Les exigences applicables aux testeurs",
+      "La notification des incidents majeurs liés aux TIC"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Dans le pilier tests de résilience opérationnelle numérique (articles 24 à 27), l'article 26 porte sur les tests avancés au moyen de tests de pénétration fondés sur la menace (threat led penetration testing, TLPT), au moins tous les trois ans pour les entités concernées. L'article 24 fixe les exigences générales, l'article 25 les tests des outils et systèmes TIC, l'article 27 les exigences applicables aux testeurs.",
+    "options_explanations": [
+      "Juste : c'est l'objet de l'article 26.",
+      "Faux : la désignation des prestataires TIC critiques relève de l'article 31, dans le pilier risque lié aux tiers.",
+      "Faux : proche, mais c'est l'article 27, qui suit l'article 26 dans le même pilier.",
+      "Faux : la notification des incidents majeurs est l'article 19, dans le pilier gestion des incidents."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), art. 24 à 27"
+  },
+  {
+    "id": "dora-07",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Dans le règlement (UE) 2022/2554, quelle série d'articles est la plus longue et à quel pilier correspond-elle ?",
+    "options": [
+      "Articles 5 à 16, gestion des risques TIC",
+      "Articles 28 à 44, gestion des risques liés aux prestataires tiers TIC, incluant le cadre de supervision et le superviseur principal (Lead Overseer)",
+      "Articles 24 à 27, tests de résilience opérationnelle numérique",
+      "Articles 17 à 23, gestion des incidents liés aux TIC"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Le pilier risque lié aux tiers regroupe 17 articles (28 à 44) : principes généraux, risque de concentration, dispositions contractuelles clés, désignation des prestataires critiques, structure du cadre de supervision, tâches et pouvoirs du superviseur principal, enquêtes et inspections sur place, redevances de supervision et coopération internationale.",
+    "options_explanations": [
+      "Faux : le pilier gestion des risques TIC est important mais compte 12 articles (5 à 16).",
+      "Juste : avec 17 articles, c'est le pilier le plus développé, notamment pour la supervision des prestataires TIC critiques.",
+      "Faux : le pilier tests ne compte que 4 articles.",
+      "Faux : le pilier incidents compte 7 articles."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), art. 28 à 44"
+  },
+  {
+    "id": "dora-08",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Selon DORA, quel rôle revient à l'organe de direction d'une entité financière dans la gestion des risques TIC ?",
+    "options": [
+      "Il définit, approuve et supervise le cadre de gestion des risques TIC et en porte la responsabilité ultime",
+      "Il est seulement informé et consulté, la responsabilité étant entièrement portée par le RSSI",
+      "Il n'a aucun rôle, la gestion des risques TIC relevant exclusivement de la DSI",
+      "Il transfère la responsabilité finale au prestataire tiers de services TIC lorsqu'une fonction est externalisée"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "L'article 5 de DORA dispose que l'organe de direction définit, approuve, supervise et est responsable de la mise en œuvre du cadre de gestion des risques TIC, et qu'il porte la responsabilité ultime de la gestion de ces risques. Ses membres doivent entretenir des connaissances et compétences suffisantes, notamment par des formations régulières.",
+    "options_explanations": [
+      "Juste : c'est la responsabilité ultime de l'organe de direction posée par l'article 5.",
+      "Faux : un simple rôle d'information et de consultation contredit l'article 5 ; le RSSI ou la fonction de contrôle des risques TIC agit sous la responsabilité de l'organe de direction.",
+      "Faux : DORA fait de la gestion des risques TIC un sujet de gouvernance au plus haut niveau, pas une affaire purement technique.",
+      "Faux : l'article 28 précise que l'entité financière reste pleinement responsable du respect de ses obligations, même en recourant à des prestataires TIC."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), art. 5 et 28"
+  },
+  {
+    "id": "dora-09",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Dans DORA, quelle place occupe la gouvernance par rapport aux quatre piliers d'exigences (risques TIC, incidents, tests, prestataires tiers) ?",
+    "options": [
+      "Elle constitue un pilier facultatif, au même titre que le partage d'informations sur les cybermenaces",
+      "Elle est transverse : l'organe de direction encadre l'ensemble des piliers et dispose de canaux de remontée d'information pour piloter le dispositif",
+      "Elle ne concerne que le pilier des prestataires tiers, à travers la politique d'externalisation",
+      "Elle n'est pas traitée par DORA et relève entièrement du droit des sociétés de chaque État membre"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "L'article 5 de DORA place la gouvernance au-dessus des piliers : l'organe de direction porte la responsabilité ultime du risque TIC, approuve la stratégie de résilience opérationnelle numérique, la politique de continuité et les plans de réponse et de rétablissement, la politique relative aux prestataires tiers et le budget. Il met aussi en place des canaux de remontée d'information (accords avec les prestataires TIC, incidents majeurs et mesures de réponse), ce qui fait du pilotage et du reporting le résultat de ce dispositif.",
+    "options_explanations": [
+      "Faux : seul le partage d'informations (art. 45) est facultatif ; les obligations de gouvernance de l'article 5 sont impératives.",
+      "Juste : la gouvernance encadre les quatre piliers, et le reporting vers l'organe de direction permet de piloter l'ensemble (art. 5).",
+      "Faux : l'organe de direction approuve bien la politique relative aux prestataires tiers TIC, mais son rôle couvre aussi la stratégie, la continuité, l'audit et le budget.",
+      "Faux : DORA fixe lui-même des exigences de gouvernance (art. 5), directement applicables sans transposition."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), art. 5"
+  },
+  {
+    "id": "dora-10",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Parmi les propositions suivantes, lesquelles sont des bénéfices attendus de la mise en œuvre obligatoire d'une gouvernance de la cybersécurité ? Plusieurs réponses possibles.",
+    "options": [
+      "Améliorer la surveillance des tiers",
+      "Assurer l'indépendance du responsable de la sécurité de l'information",
+      "Supprimer le besoin de tests d'intrusion grâce aux contrôles réglementaires",
+      "Bénéficier d'avantages financiers et améliorer la réputation de l'entreprise"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Bien exploitée, une obligation de gouvernance apporte notamment une meilleure connaissance des actifs et des menaces, un état cible budgété, une meilleure surveillance des tiers (DORA impose un suivi des prestataires TIC et un registre d'informations, art. 28), l'indépendance de la fonction de contrôle des risques TIC (art. 6), des tests d'intrusion et un audit indépendant, ainsi qu'un gain de réputation et des avantages financiers.",
+    "options_explanations": [
+      "Juste : la surveillance des tiers est un bénéfice direct, au cœur du pilier tiers de DORA.",
+      "Juste : la gouvernance clarifie les rôles et favorise l'indépendance du RSSI ; DORA exige d'ailleurs une séparation et une indépendance appropriées de la fonction de contrôle des risques TIC (art. 6).",
+      "Faux : c'est l'inverse, mener des tests d'intrusion et un audit indépendant fait partie des bénéfices ; DORA impose d'ailleurs des tests de résilience.",
+      "Juste : la réputation et les avantages financiers (moindres pertes, meilleure confiance des clients et des partenaires) figurent parmi les bénéfices."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), art. 6 et 28"
+  },
+  {
+    "id": "dora-11",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "Qui contrôle la conformité à DORA et quelles sanctions sont prévues ?",
+    "options": [
+      "L'ENISA contrôle directement chaque entité et inflige des amendes fixées à 4 % du chiffre d'affaires mondial",
+      "Aucune sanction n'est prévue, DORA étant un cadre volontaire de bonnes pratiques",
+      "L'autorité compétente de l'entité contrôle la conformité ; les États membres prévoient des sanctions administratives et des mesures correctrices, et peuvent aussi prévoir des sanctions pénales",
+      "La Commission européenne contrôle seule la conformité et ne peut prononcer que des avertissements"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Le respect de DORA est contrôlé par l'autorité compétente de chaque entité financière (art. 46, en France notamment l'ACPR et l'AMF). Les États membres fixent les sanctions administratives et mesures correctrices (art. 50) et peuvent prévoir des sanctions pénales pour certains manquements (art. 52).",
+    "options_explanations": [
+      "Faux : l'ENISA n'est pas l'autorité de contrôle de DORA, et le plafond de 4 % du chiffre d'affaires mondial est une confusion avec le RGPD.",
+      "Faux : DORA est un règlement contraignant, assorti de sanctions.",
+      "Juste : contrôle par l'autorité compétente, sanctions administratives fixées par les États membres et sanctions pénales possibles.",
+      "Faux : le contrôle est assuré par les autorités compétentes, et les prestataires TIC critiques par un superviseur principal issu des autorités européennes de surveillance ; les sanctions vont bien au-delà de simples avertissements."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), art. 46, 50 et 52"
+  },
+  {
+    "id": "dora-12",
+    "category": "bases",
+    "theme": "DORA",
+    "question": "La version finale de DORA a été publiée au Journal officiel de l'UE le 27 décembre 2022. Depuis quand le règlement s'applique-t-il aux entités concernées ?",
+    "options": [
+      "Depuis septembre 2020, date de la proposition du texte par la Commission européenne",
+      "Depuis novembre 2021, date d'adoption du mandat de négociation par le Conseil",
+      "Depuis le 17 janvier 2024",
+      "Depuis le 17 janvier 2025"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "DORA est entré en vigueur le 16 janvier 2023, vingt jours après sa publication, et s'applique depuis le 17 janvier 2025, à l'issue d'une période de mise en conformité de 24 mois (art. 64).",
+    "options_explanations": [
+      "Faux : septembre 2020 est la date de la proposition de la Commission, le début du processus législatif.",
+      "Faux : novembre 2021 correspond à l'adoption du mandat de négociation, avant les négociations entre colégislateurs de 2022.",
+      "Faux : janvier 2024 ne correspond à aucune date clé de DORA ; c'est une confusion fréquente, l'application intervenant un an plus tard.",
+      "Juste : le règlement s'applique depuis le 17 janvier 2025, 24 mois après son entrée en vigueur (16 janvier 2023)."
+    ],
+    "source": "Règlement (UE) 2022/2554 (DORA), art. 64"
+  }
+]

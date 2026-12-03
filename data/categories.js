@@ -1,19 +1,19 @@
 // Catégories du quiz. Pour en ajouter une : ajoute une entrée ici,
-// puis des questions avec "category": "<id>" dans data/questions.js.
+// puis un fichier questions/<nom>.json avec "category": "<id>", et lance tools/build.py.
 window.QUIZ_CATEGORIES = [
   {
-    id: "slides",
-    title: "Slides et vidéo",
-    description: "Modules 1, 2 et 3 du cours et vidéo DORA"
+    id: "bases",
+    title: "Bases de la gouvernance",
+    description: "Menace cyber, définitions, acteurs, référentiels, LPM, NIS2, CRA, DORA"
   },
   {
     id: "aller-plus-loin",
     title: "Aller plus loin",
-    description: "Ressources « pour aller plus loin » : ANSSI, ENISA, NIST, IIA, LPM, NIS2, ReCyF, CRA"
+    description: "Panoramas de la menace, NIST CSF 2.0, trois lignes, EBIOS RM, détails de la LPM, de NIS2, du ReCyF et du CRA"
   },
   {
     id: "acronymes",
     title: "Acronymes",
-    description: "Les sigles du cours : OIV, PASSI, TLPT, SBOM…"
+    description: "Les sigles de la cybergouvernance : OIV, PASSI, TLPT, SBOM…"
   }
 ];

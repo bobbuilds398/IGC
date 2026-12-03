@@ -14,14 +14,14 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "OIV signifie Opérateur d'Importance Vitale. C'est une notion française issue de la LPM (Loi de Programmation Militaire), à rapprocher des AIV (Activités d'Importance Vitale) et des SIIV (Systèmes d'Information d'Importance Vitale).",
+  "explanation": "OIV signifie Opérateur d'Importance Vitale. C'est une notion française du Code de la défense, dont les obligations cyber ont été renforcées par la LPM (Loi de Programmation Militaire) 2014-2019, à rapprocher des AIV (Activités d'Importance Vitale) et des SIIV (Systèmes d'Information d'Importance Vitale).",
   "options_explanations": [
    "Faux : le « O » désigne un opérateur, pas un organisme, et on parle d'importance vitale, pas d'intérêt vital.",
    "Faux : la formule ressemble mais le « I » signifie Importance, pas Infrastructure.",
-   "Juste : Opérateur d'Importance Vitale, notion de la LPM.",
-   "Faux : cette expression n'existe pas dans le cours ; le « O » désigne un opérateur."
+   "Juste : Opérateur d'Importance Vitale, notion du Code de la défense renforcée par la LPM.",
+   "Faux : cette expression ne correspond à aucun acronyme du domaine ; le « O » désigne un opérateur."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Code de la défense, art. L1332-1"
  },
  {
   "id": "acro-02",
@@ -44,7 +44,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : la signification est déformée, et la LPM utilise la notion d'OIV, pas d'OSE.",
    "Faux : cette signification n'existe pas ; OSE n'est pas un acronyme de DORA."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Directive (UE) 2016/1148 (NIS)"
  },
  {
   "id": "acro-03",
@@ -67,7 +67,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : le CSIRT est une équipe de réponse aux incidents de sécurité informatique (NIS2 / CRA), pas un statut de prestataire qualifié.",
    "Juste : Prestataire de Réponse aux Incidents de Sécurité, qualifié ANSSI."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": ""
  },
  {
   "id": "acro-04",
@@ -90,7 +90,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : un CSIRT est une équipe (Team), pas un outil, et le « P » de PSIRT ne signifie pas Public Sector.",
    "Faux : les deux acronymes ont des significations distinctes, l'un orienté sécurité informatique, l'autre sécurité des produits."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Règlement (UE) 2024/2847 (CRA)"
  },
  {
   "id": "acro-05",
@@ -113,13 +113,13 @@ window.QUIZ_QUESTIONS = [
    "Juste : Entité Essentielle / Entité Importante, les deux catégories de NIS2.",
    "Faux : NIS2 parle d'entités, et le second terme est « Importante », pas « d'Intérêt »."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 3"
  },
  {
   "id": "acro-06",
   "category": "acronymes",
   "theme": "Acronymes : NIS",
-  "question": "Que désignent respectivement DSP et DSP2 dans le cours ?",
+  "question": "Que désignent respectivement DSP et DSP2 ?",
   "options": [
    "DSP : Directive sur les Services de Paiement ; DSP2 : sa version révisée pour le cloud",
    "DSP : Digital Service Provider (fournisseur de service numérique, NIS1) ; DSP2 : Directive sur les Services de Paiement 2",
@@ -136,7 +136,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : DSP2 n'est pas une déclinaison NIS2 de DSP ; NIS2 utilise les catégories EE / EI.",
    "Faux : ces significations sont inventées ; le Digital Services Act a pour acronyme DSA."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Directive (UE) 2016/1148 (NIS) ; Directive (UE) 2015/2366 (DSP2)"
  },
  {
   "id": "acro-07",
@@ -159,7 +159,7 @@ window.QUIZ_QUESTIONS = [
    "Juste : Regulatory Technical Standards, les normes techniques de réglementation associées à DORA.",
    "Faux : cette signification est inventée ; RTS renvoie à des normes techniques."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Règlement (UE) 2022/2554 (DORA)"
  },
  {
   "id": "acro-08",
@@ -182,7 +182,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : une APT est une Advanced Persistent Threat, c'est-à-dire une menace persistante avancée, pas un test.",
    "Faux : TIC (ICT) signifie Technologies de l'Information et de la Communication."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 26"
  },
  {
   "id": "acro-09",
@@ -205,7 +205,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : il ne s'agit pas d'un manuel de sauvegarde mais d'un inventaire des composants logiciels.",
    "Faux : cette signification est inventée et sans rapport avec le CRA."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Règlement (UE) 2024/2847 (CRA)"
  },
  {
   "id": "acro-10",
@@ -228,7 +228,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : CVD n'est pas une directive ; le texte concerné est le CRA, un « Act ».",
    "Juste : Coordinated Vulnerability Disclosure, divulgation coordonnée des vulnérabilités."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Règlement (UE) 2024/2847 (CRA)"
  },
  {
   "id": "acro-11",
@@ -244,39 +244,38 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "PSSI signifie Politique de Sécurité des Systèmes d'Information, et non Plan. Les trois autres couples sont exacts et relèvent tous du vocabulaire de la LPM.",
+  "explanation": "PSSI signifie Politique de Sécurité des Systèmes d'Information, et non Plan. Les trois autres couples sont exacts et relèvent du dispositif de sécurité des activités d'importance vitale (Code de la défense, LPM).",
   "options_explanations": [
    "Couple exact : AIV signifie Activité d'Importance Vitale (LPM), il n'est donc pas la réponse.",
    "Couple exact : SIIV signifie Système d'Information d'Importance Vitale (LPM).",
-   "Couple faux, donc bonne réponse : le « P » de PSSI signifie Politique (LPM / NIS2).",
+   "Couple faux, donc bonne réponse : le « P » de PSSI signifie Politique.",
    "Couple exact : SAIV signifie Sécurité des Activités d'Importance Vitale (LPM)."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": ""
  },
  {
   "id": "acro-12",
   "category": "acronymes",
   "theme": "Acronymes : DORA",
-  "question": "Parmi ces acronymes, lesquels sont rattachés à DORA dans la liste du cours ? Plusieurs réponses possibles.",
+  "question": "Parmi ces acronymes, lesquels relèvent de DORA ? Plusieurs réponses possibles.",
   "options": [
    "RTS",
    "SBOM",
    "TLPT",
-   "CRO"
+   "CVD"
   ],
   "answers": [
    0,
-   2,
-   3
+   2
   ],
-  "explanation": "RTS (Regulatory Technical Standards), TLPT (Threat-Led Penetration Testing) et CRO (Chief Risk Officer, directeur des risques) sont classés dans le thème DORA. SBOM relève du CRA.",
+  "explanation": "RTS (Regulatory Technical Standards, normes techniques de réglementation) et TLPT (Threat-Led Penetration Testing, tests d'intrusion fondés sur la menace) relèvent de DORA. SBOM (Software Bill of Materials) et CVD (Coordinated Vulnerability Disclosure) relèvent du CRA.",
   "options_explanations": [
    "Juste : les RTS sont les normes techniques de réglementation de DORA.",
    "Faux : la SBOM (Software Bill of Materials) est une notion du CRA, pas de DORA.",
    "Juste : les TLPT sont les tests d'intrusion fondés sur la menace prévus par DORA.",
-   "Juste : le CRO (Chief Risk Officer, directeur des risques) est rattaché au thème DORA dans la liste du cours."
+   "Faux : la CVD (Coordinated Vulnerability Disclosure, divulgation coordonnée des vulnérabilités) est une notion du CRA, pas de DORA."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Règlement (UE) 2022/2554 (DORA)"
  },
  {
   "id": "acro-13",
@@ -300,7 +299,7 @@ window.QUIZ_QUESTIONS = [
    "Juste : le PSIRT, équipe de réponse aux incidents de sécurité des produits, est rattaché au CRA.",
    "Faux : les TLPT sont des tests d'intrusion fondés sur la menace prévus par DORA."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Règlement (UE) 2024/2847 (CRA)"
  },
  {
   "id": "acro-14",
@@ -325,7 +324,7 @@ window.QUIZ_QUESTIONS = [
    "Juste : DMA signifie Digital Markets Act.",
    "Juste : DSA signifie Digital Services Act."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": ""
  },
  {
   "id": "acro-15",
@@ -348,7 +347,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : la CJUE est la Cour de Justice de l'Union Européenne.",
    "Faux : un CSIRT est une équipe de réponse aux incidents (Computer Security Incident Response Team), pas le réseau européen de gestion de crise."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 16"
  },
  {
   "id": "acro-16",
@@ -371,7 +370,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : le ReCyF est lié à NIS2, pas à DORA, et ne concerne pas spécifiquement le secteur financier.",
    "Juste : Référentiel Cyber France (ANSSI, objectifs NIS2)."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": ""
  },
  {
   "id": "acro-17",
@@ -394,7 +393,7 @@ window.QUIZ_QUESTIONS = [
    "Juste : Directive sur la Résilience des Entités Critiques.",
    "Faux : les RTS sont les Regulatory Technical Standards de DORA."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "Directive (UE) 2022/2557 (REC)"
  },
  {
   "id": "acro-18",
@@ -417,13 +416,13 @@ window.QUIZ_QUESTIONS = [
    "Faux : ces termes évoquent la GRC mais ne correspondent pas aux lettres de RACI.",
    "Faux : seul le « R » est correct ; le « A » est l'approbateur, le « C » le consulté et le « I » l'informé."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": ""
  },
  {
   "id": "acro-19",
   "category": "acronymes",
   "theme": "Acronymes : CRA",
-  "question": "Dans le cours, que désigne BSI, cité à propos du CRA ?",
+  "question": "Que désigne l'acronyme BSI, souvent cité à propos du CRA ?",
   "options": [
    "Le Bundesamt für Sicherheit in der Informationstechnik, agence cyber allemande",
    "Le Bureau de Sécurité Informatique, service de l'ANSSI",
@@ -433,14 +432,14 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "BSI signifie Bundesamt für Sicherheit in der Informationstechnik : c'est l'agence cyber allemande, homologue de l'ANSSI. Elle est citée dans le contexte du CRA.",
+  "explanation": "BSI signifie Bundesamt für Sicherheit in der Informationstechnik : c'est l'agence cyber allemande, homologue de l'ANSSI. Elle est régulièrement citée dans le contexte de la mise en œuvre du CRA.",
   "options_explanations": [
    "Juste : le BSI est l'agence cyber allemande.",
    "Faux : le BSI n'est pas un service de l'ANSSI, mais son homologue allemand.",
    "Faux : le BSI n'est pas un indicateur du NIST, qui est un institut américain.",
    "Faux : cette signification est inventée ; l'ENISA est l'agence de l'UE, distincte du BSI."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": ""
  },
  {
   "id": "acro-20",
@@ -463,7 +462,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : COBIT (Control Objectives for Information and related Technology) est un autre référentiel, distinct du SMSI d'ISO 27001.",
    "Juste : le SMSI est défini par la norme ISO 27001."
   ],
-  "source": "Liste des acronymes (acronymes.csv)"
+  "source": "ISO/IEC 27001"
  },
  {
   "id": "apl-m1-01",
@@ -482,11 +481,11 @@ window.QUIZ_QUESTIONS = [
   "explanation": "L'ANSSI a traité 1 366 incidents confirmés en 2025, un niveau proche de 2024 (1 361) et nettement supérieur à 2022 (831). Le chiffre de 3 586 correspond à l'ensemble des événements de sécurité traités, pas aux seuls incidents confirmés.",
   "options_explanations": [
    "Faux : 3 586 est le nombre d'événements de sécurité traités (en baisse de 18 % par rapport à 2024, effet JO 2024), qui englobe plus que les incidents confirmés.",
-   "Juste : c'est le nombre d'incidents confirmés en 2025 indiqué dans le tableau des chiffres clés.",
+   "Juste : c'est le nombre d'incidents confirmés en 2025 parmi les chiffres clés du panorama.",
    "Faux : 831 est le nombre d'incidents confirmés en 2022, cité pour montrer la hausse sur quatre ans.",
    "Faux : 8 257 est le nombre d'incidents analysés par l'ENISA dans toute l'UE pour 2025, pas un chiffre de l'ANSSI."
   ],
-  "source": "Fiche Module 1 aller plus loin, section 1 « Panorama de la cybermenace 2025 (ANSSI) », chiffres clés 2025"
+  "source": "ANSSI, Panorama de la cybermenace 2025"
  },
  {
   "id": "apl-m1-02",
@@ -509,7 +508,7 @@ window.QUIZ_QUESTIONS = [
    "Juste : l'administration publique concentre 31,8 % des incidents, principalement des DDoS hacktivistes.",
    "Faux : l'éducation et la recherche est le secteur n°1 en France selon l'ANSSI (34 %), pas en Europe selon l'ENISA. C'est une confusion classique entre les deux rapports."
   ],
-  "source": "Fiche Module 1 aller plus loin, section 2 « ENISA Threat Landscape 2026 », points Secteurs ; L'essentiel, point 5"
+  "source": "ENISA Threat Landscape 2026"
  },
  {
   "id": "apl-m1-03",
@@ -530,9 +529,9 @@ window.QUIZ_QUESTIONS = [
    "Faux : la première place à 2 ans revient à la confrontation géoéconomique, pas à la cyber-insécurité.",
    "Faux : la désinformation est n°2 et non n°1, et la 4e place est occupée par les phénomènes météo extrêmes.",
    "Faux : ces rangs (n°5 et n°30) concernent les effets négatifs de l'IA, n°5 à 10 ans et n°30 à 2 ans.",
-   "Juste : c'est le classement à 2 ans indiqué dans la fiche."
+   "Juste : c'est le classement à 2 ans du rapport."
   ],
-  "source": "Fiche Module 1 aller plus loin, section 3 « Global Risks Report 2026 (WEF) » ; L'essentiel, point 8"
+  "source": "World Economic Forum, Global Risks Report 2026"
  },
  {
   "id": "apl-m1-04",
@@ -540,7 +539,7 @@ window.QUIZ_QUESTIONS = [
   "theme": "Aller plus loin : panorama de la menace",
   "question": "Pour adhérer à InterCERT France, une équipe doit notamment fournir une RFC 2350. De quoi s'agit-il ?",
   "options": [
-   "De la fiche d'identité d'un CERT",
+   "De la carte d'identité normalisée d'un CERT",
    "De la grille d'auto-évaluation de maturité d'un CERT",
    "Des règles de partage de l'information entre membres",
    "De la plateforme de partage d'indicateurs de compromission"
@@ -548,14 +547,14 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "La RFC 2350 est la fiche d'identité d'un CERT, demandée lors de l'adhésion à InterCERT France. Les autres conditions d'adhésion et outils de l'association portent d'autres noms : SIM3, TLP et MISP.",
+  "explanation": "La RFC 2350 est le document qui décrit de façon normalisée l'identité d'un CERT, demandée lors de l'adhésion à InterCERT France. Les autres conditions d'adhésion et outils de l'association portent d'autres noms : SIM3, TLP et MISP.",
   "options_explanations": [
-   "Juste : la fiche présente la RFC 2350 comme la fiche d'identité d'un CERT.",
+   "Juste : la RFC 2350 décrit l'identité d'un CERT (périmètre, contacts, services).",
    "Faux : l'auto-évaluation de maturité se fait avec SIM3, une autre condition d'adhésion.",
    "Faux : les règles de partage sont les règles TLP.",
    "Faux : le partage d'indicateurs passe par l'instance MISP, qui est un outil et non une condition d'adhésion."
   ],
-  "source": "Fiche Module 1 aller plus loin, section 4 « InterCERT France », points Adhésion et Outils"
+  "source": "InterCERT France, conditions d'adhésion"
  },
  {
   "id": "apl-m1-05",
@@ -574,11 +573,11 @@ window.QUIZ_QUESTIONS = [
   "explanation": "L'ANSSI recommande de ne pas débrancher brutalement un système compromis : il faut isoler et révoquer les accès, sur décision de la cellule de crise. Cette recommandation s'ajoute à l'existence d'un PCA et d'un PRA, jugés indispensables.",
   "options_explanations": [
    "Faux : c'est précisément le réflexe que l'ANSSI déconseille ; un débranchement brutal n'est pas la méthode recommandée.",
-   "Faux : la fiche ne recommande pas l'attente, elle prévoit d'isoler et de révoquer les accès.",
-   "Juste : c'est la recommandation de gouvernance reprise dans la fiche, avec l'arbitrage de la cellule de crise.",
-   "Faux : la fiche ne mentionne pas le paiement de rançon parmi les recommandations ; elle insiste sur le PCA, le PRA et la coopération avec les forces de l'ordre et les CERT."
+   "Faux : l'ANSSI ne recommande pas l'attente, elle prévoit d'isoler et de révoquer les accès.",
+   "Juste : c'est la recommandation de gouvernance de l'ANSSI, avec l'arbitrage de la cellule de crise.",
+   "Faux : le paiement de rançon ne figure pas parmi les recommandations ; l'ANSSI insiste sur le PCA, le PRA et la coopération avec les forces de l'ordre et les CERT."
   ],
-  "source": "Fiche Module 1 aller plus loin, section 1, « Recommandations utiles en gouvernance »"
+  "source": "ANSSI, Panorama de la cybermenace 2025"
  },
  {
   "id": "apl-m1-06",
@@ -596,14 +595,14 @@ window.QUIZ_QUESTIONS = [
    1,
    2
   ],
-  "explanation": "Le rapport attribue les attaques au CGRI via le C4, décrit une façade hacktiviste destinée à masquer l'origine étatique et détaille la recherche d'automates exposés (Modbus). En revanche, la fiche précise que le rapport ne donne pas de recommandations.",
+  "explanation": "Le rapport attribue les attaques au CGRI via le C4, décrit une façade hacktiviste destinée à masquer l'origine étatique et détaille la recherche d'automates exposés (Modbus). En revanche, le rapport ne formule pas de recommandations.",
   "options_explanations": [
    "Juste : le C4 (ANSSI, COMCYBER, DGA, DGSE, DGSI) est l'auteur de l'attribution.",
-   "Juste : c'est la définition de la façade hacktiviste donnée dans la fiche.",
+   "Juste : ces revendications hacktivistes servent de façade pour masquer l'origine étatique.",
    "Juste : la recherche d'automates exposés via Modbus, avec des scripts pour Schneider, Siemens et Rockwell, fait partie des techniques décrites.",
-   "Faux : la fiche indique explicitement que le rapport ne donne pas de recommandations."
+   "Faux : le rapport ne donne pas de recommandations."
   ],
-  "source": "Fiche Module 1 aller plus loin, section 8 « Acteurs iraniens liés au CGRI ciblant la France (CERT-FR) »"
+  "source": "CERT-FR, rapport du 9 novembre 2026 sur les acteurs iraniens liés au CGRI"
  },
  {
   "id": "apl-m1-07",
@@ -626,7 +625,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : Akira arrive en deuxième position avec 9 %.",
    "Faux : NoName057(16) est un groupe hacktiviste pro-russe connu pour ses DDoS, cité par l'ENISA, pas une souche de rançongiciel."
   ],
-  "source": "Fiche Module 1 aller plus loin, section 1, chiffres clés 2025 (Rançongiciels, Souches) ; L'essentiel, point 3"
+  "source": "ANSSI, Panorama de la cybermenace 2025"
  },
  {
   "id": "apl-m1-08",
@@ -646,10 +645,10 @@ window.QUIZ_QUESTIONS = [
   "options_explanations": [
    "Faux : au contraire, la grande majorité des incidents concerne des entités relevant de NIS2.",
    "Faux : 31,8 % est la part du secteur de l'administration publique, pas la part des entités NIS2.",
-   "Faux : la fiche ne fait pas ce lien ; le lien NIS2 porte sur l'ensemble des incidents.",
-   "Juste : c'est le chiffre donné dans la fiche (point Lien NIS2 et point 6 de L'essentiel)."
+   "Faux : l'ENISA ne fait pas ce lien ; le lien avec NIS2 porte sur l'ensemble des incidents.",
+   "Juste : environ 73 % des incidents touchent des entités essentielles ou importantes au sens de NIS2."
   ],
-  "source": "Fiche Module 1 aller plus loin, section 2 « ENISA Threat Landscape 2026 », point Lien NIS2 ; L'essentiel, point 6"
+  "source": "ENISA Threat Landscape 2026"
  },
  {
   "id": "apl-m2-01",
@@ -669,10 +668,10 @@ window.QUIZ_QUESTIONS = [
   "options_explanations": [
    "Faux : l'ANSSI ne propose pas 3 piliers, et ces termes ne sont pas les siens.",
    "Faux : ce sont les 6 fonctions du NIST CSF 2.0, un autre référentiel. Confusion classique entre les deux cadres.",
-   "Juste : ce sont les 4 piliers de l'ANSSI repris dans la fiche.",
+   "Juste : ce sont les 4 piliers de l'ANSSI.",
    "Faux : le nombre est bon mais les noms sont faux ; l'audit n'est pas un pilier, il figure parmi les thèmes du pilier gouvernance."
   ],
-  "source": "Fiche Module 2 aller plus loin, section « ANSSI : structurer ses mesures de sécurité »"
+  "source": "ANSSI, « Structurer ses mesures de sécurité »"
  },
  {
   "id": "apl-m2-02",
@@ -690,12 +689,12 @@ window.QUIZ_QUESTIONS = [
   ],
   "explanation": "Les mesures des 4 piliers sont décrites dans la PSSI (politique de sécurité) et suivies dans le PACS (plan d'amélioration continue de la sécurité). L'une fixe le contenu, l'autre organise le suivi dans le temps.",
   "options_explanations": [
-   "Juste : c'est la répartition indiquée dans la fiche.",
+   "Juste : la PSSI décrit, le PACS suit et planifie l'amélioration.",
    "Faux : ce cadre est recommandé à tous et obligatoire pour les opérateurs régulés par la LPM et NIS, sans distinction de ce type entre PSSI et PACS.",
-   "Faux : la fiche ne fait pas cette répartition ; les fournisseurs relèvent du pilier gouvernance.",
-   "Faux : la fiche distingue clairement les deux, la politique et le plan de suivi."
+   "Faux : l'ANSSI ne fait pas cette répartition ; les fournisseurs relèvent du pilier gouvernance.",
+   "Faux : ce sont deux documents distincts, la politique et le plan de suivi."
   ],
-  "source": "Fiche Module 2 aller plus loin, section « ANSSI : structurer ses mesures de sécurité »"
+  "source": "ANSSI, « Structurer ses mesures de sécurité »"
  },
  {
   "id": "apl-m2-03",
@@ -716,9 +715,9 @@ window.QUIZ_QUESTIONS = [
    "Faux : Detect et Respond coexistent toutes les deux dans les 6 fonctions de la version 2.0.",
    "Faux : le CSF reste un cadre volontaire, pas une réglementation.",
    "Faux : le CSF garde ses 3 niveaux (fonctions, catégories, sous-catégories).",
-   "Juste : c'est la nouveauté décrite dans la fiche."
+   "Juste : c'est la principale nouveauté de la version 2.0."
   ],
-  "source": "Fiche Module 2 aller plus loin, section « NIST Cybersecurity Framework 2.0 »"
+  "source": "NIST CSF 2.0"
  },
  {
   "id": "apl-m2-04",
@@ -741,7 +740,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : GV.OC n'en compte que 5.",
    "Faux : GV.OV, catégorie nouvelle, n'en compte que 3."
   ],
-  "source": "Fiche Module 2 aller plus loin, section « NIST Cybersecurity Framework 2.0 », tableau des catégories GV"
+  "source": "NIST CSF 2.0, fonction Govern"
  },
  {
   "id": "apl-m2-05",
@@ -761,10 +760,10 @@ window.QUIZ_QUESTIONS = [
   "options_explanations": [
    "Faux : la direction opérationnelle correspond à la 1re ligne ; l'audit doit rester indépendant d'elle.",
    "Faux : les fonctions risques, conformité et sécurité forment la 2e ligne.",
-   "Juste : c'est le rattachement décrit par l'IIA et repris dans la fiche.",
+   "Juste : c'est le rattachement décrit par l'IIA.",
    "Faux : les prestataires externes apportent une assurance complémentaire, ils ne sont pas la hiérarchie de l'audit interne."
   ],
-  "source": "Fiche Module 2 aller plus loin, section « IIA : le modèle des trois lignes (2020) »"
+  "source": "IIA, modèle des trois lignes (2020)"
  },
  {
   "id": "apl-m2-06",
@@ -784,12 +783,12 @@ window.QUIZ_QUESTIONS = [
   ],
   "explanation": "Le modèle 2020 décrit des rôles et non plus une séquence, fait de la gouvernance un acteur à part entière et vise la création de valeur. Il conserve en revanche une 3e ligne indépendante, rattachée à l'organe de gouvernance, avec la formule « indépendance ne signifie pas isolement ».",
   "options_explanations": [
-   "Juste : la fiche indique que les lignes ne sont pas une séquence.",
+   "Juste : le modèle 2020 décrit des rôles et non une séquence de lignes.",
    "Faux : l'audit interne reste une 3e ligne indépendante, rattachée à l'organe de gouvernance.",
    "Juste : la gouvernance devient un acteur à part entière.",
    "Juste : l'objectif affiché est la création de valeur, pas seulement la défense."
   ],
-  "source": "Fiche Module 2 aller plus loin, section « IIA : le modèle des trois lignes (2020) », paragraphe « Ce qui change »"
+  "source": "IIA, modèle des trois lignes (2020)"
  },
  {
   "id": "apl-m2-07",
@@ -805,14 +804,14 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "L'atelier 3, scénarios stratégiques, étudie les chemins d'attaque via l'écosystème et leur gravité. La fiche le relie à GV.SC du NIST et aux exigences de NIS2 et DORA sur la chaîne d'approvisionnement.",
+  "explanation": "L'atelier 3, scénarios stratégiques, étudie les chemins d'attaque via l'écosystème et leur gravité. Il rejoint la catégorie GV.SC du NIST CSF et les exigences de NIS2 et DORA sur la chaîne d'approvisionnement.",
   "options_explanations": [
    "Faux : l'atelier 1 fixe le périmètre, les événements redoutés et la conformité au socle.",
    "Faux : l'atelier 2 identifie qui attaque et pour quel objectif (couples SR/OV).",
    "Faux : l'atelier 4 détaille les modes opératoires techniques et leur vraisemblance, pas l'écosystème.",
    "Juste : ce sont les scénarios stratégiques qui passent par l'écosystème."
   ],
-  "source": "Fiche Module 2 aller plus loin, section « ANSSI : la méthode EBIOS Risk Manager » et « Faire le lien avec le cours »"
+  "source": "ANSSI, méthode EBIOS Risk Manager"
  },
  {
   "id": "apl-m2-08",
@@ -830,12 +829,12 @@ window.QUIZ_QUESTIONS = [
   ],
   "explanation": "Le CSF est un cadre volontaire et non une réglementation. Il est né de l'Executive Order 13636 et du Cybersecurity Enhancement Act pour les infrastructures critiques américaines, mais il vise toute organisation.",
   "options_explanations": [
-   "Juste : c'est le statut et l'origine décrits dans la fiche.",
+   "Juste : cadre volontaire, né de l'EO 13636 et du Cybersecurity Enhancement Act, qui vise toute organisation.",
    "Faux : le CSF est américain (NIST) et volontaire, ce n'est pas un texte européen.",
    "Faux : c'est le cadre ANSSI des 4 piliers qui est obligatoire pour les opérateurs régulés par la LPM et NIS, pas le CSF.",
-   "Faux : le CSF est publié par le NIST, pas par l'ISO, et la fiche ne le présente pas comme certifiable."
+   "Faux : le CSF est publié par le NIST, pas par l'ISO, et ce n'est pas une norme certifiable."
   ],
-  "source": "Fiche Module 2 aller plus loin, section « NIST Cybersecurity Framework 2.0 »"
+  "source": "NIST CSF 2.0"
  },
  {
   "id": "apl-m3-01",
@@ -858,7 +857,7 @@ window.QUIZ_QUESTIONS = [
    "Juste : c'est l'apport de l'article 22 de la LPM 2013, codifié dans la partie législative du code de la défense.",
    "Faux : le décret n° 2015-350 porte sur la qualification des produits de sécurité et des prestataires de confiance. Le décret d'application sur la sécurité des SI des OIV est le n° 2015-351."
   ],
-  "source": "fiches-aller-plus-loin/01-LPM.md, section B (LPM 2013, article 22)"
+  "source": "Loi n° 2013-1168 du 18 décembre 2013 (LPM), art. 22 ; code de la défense, art. L. 1332-6-1 et suivants"
  },
  {
   "id": "apl-m3-02",
@@ -881,7 +880,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : le délai d'au moins 48 h concerne l'article 66, quand l'ANSSI a elle-même signalé une faille à un éditeur et fixe le délai de qualification.",
    "Faux : le délai d'au moins 10 jours ouvrables concerne l'information des utilisateurs que l'ANSSI peut imposer à un éditeur (article 66)."
   ],
-  "source": "fiches-aller-plus-loin/01-LPM.md, section C (tableau, article 64)"
+  "source": "Loi n° 2023-703 du 1er août 2023 (LPM 2024-2030), art. 64 ; ANSSI, FAQ sur le décret d'application des mesures cyber de la LPM 2024-2030"
  },
  {
   "id": "apl-m3-03",
@@ -904,7 +903,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : les copies horodatées ne sont pas exclues, elles sont au contraire la forme prévue de la communication.",
    "Faux : c'est l'inverse. La mesure court à partir de la notification, donc ce sont les données antérieures qui ne sont pas couvertes, faute d'effet rétroactif."
   ],
-  "source": "fiches-aller-plus-loin/01-LPM.md, section C (tableau, article 65)"
+  "source": "Loi n° 2023-703 du 1er août 2023 (LPM 2024-2030), art. 65 ; ANSSI, FAQ sur le décret d'application des mesures cyber de la LPM 2024-2030"
  },
  {
   "id": "apl-m3-04",
@@ -927,9 +926,9 @@ window.QUIZ_QUESTIONS = [
    "Juste : l'avis conforme de l'ARCEP est exigé pour le recueil de données.",
    "Juste : la durée maximale de conservation des données utiles est de 2 ans.",
    "Juste : les données qui ne sont pas utiles sont détruites sous 1 jour ouvré.",
-   "Faux : le contrôle est confié à une autorité administrative indépendante, l'ARCEP, avec possibilité de saisir le Conseil d'État. La fiche ne mentionne pas d'autorisation par un juge judiciaire."
+   "Faux : le contrôle est confié à une autorité administrative indépendante, l'ARCEP, avec possibilité de saisir le Conseil d'État. Aucune autorisation par un juge judiciaire n'est prévue."
   ],
-  "source": "fiches-aller-plus-loin/01-LPM.md, section C (tableau, article 67)"
+  "source": "Loi n° 2023-703 du 1er août 2023 (LPM 2024-2030), art. 67 ; ANSSI, FAQ sur le décret d'application des mesures cyber de la LPM 2024-2030"
  },
  {
   "id": "apl-m3-05",
@@ -952,7 +951,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : la FAQ précise que les services eux-mêmes ne sont pas visés, seuls les produits logiciels le sont, même fournis en SaaS. Le délai de 72 heures n'est pas celui de l'article 66.",
    "Juste : ce sont les destinataires et le délai d'information prévus par l'article 66."
   ],
-  "source": "fiches-aller-plus-loin/01-LPM.md, section C (tableau, article 66)"
+  "source": "Loi n° 2023-703 du 1er août 2023 (LPM 2024-2030), art. 66 ; code de la défense, art. L. 2321-4-1"
  },
  {
   "id": "apl-m3-06",
@@ -975,7 +974,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : 72 heures est le délai de la notification d'incident, deuxième étape.",
    "Juste : le rapport final est dû 1 mois après la notification prévue au point b)."
   ],
-  "source": "fiches-aller-plus-loin/02-NIS2.md, section 4 (Notification des incidents, art. 23)"
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 23, § 4"
  },
  {
   "id": "apl-m3-07",
@@ -991,14 +990,14 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    1
   ],
-  "explanation": "La fiche relève une seule exception de délai : les prestataires de services de confiance notifient sous 24 h, au lieu de 72 h, les incidents qui touchent leurs services de confiance. Les autres entités suivent le calendrier 24 h, 72 h, 1 mois.",
+  "explanation": "L'article 23 de NIS2 prévoit une seule exception de délai : les prestataires de services de confiance notifient sous 24 h, au lieu de 72 h, les incidents qui touchent leurs services de confiance. Les autres entités suivent le calendrier 24 h, 72 h, 1 mois.",
   "options_explanations": [
    "Faux : les registres de TLD sont couverts quelle que soit leur taille et sont des entités essentielles, mais ils suivent le calendrier général.",
    "Juste : c'est l'exception prévue par l'article 23.",
    "Faux : les fournisseurs de cloud ont des seuils propres dans le règlement 2024/2690 (indisponibilité de plus de 30 minutes), mais pas de délai de notification raccourci.",
    "Faux : les administrations centrales sont couvertes quelle que soit leur taille, sans délai raccourci."
   ],
-  "source": "fiches-aller-plus-loin/02-NIS2.md, section 4 (Notification des incidents, art. 23) et questions d'auto-évaluation n° 2"
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 23"
  },
  {
   "id": "apl-m3-08",
@@ -1021,7 +1020,7 @@ window.QUIZ_QUESTIONS = [
    "Juste : 16 M€ est supérieur à 10 M€, c'est donc le plafond minimal applicable.",
    "Faux : 2,5 % est le taux du Cyber Resilience Act pour les exigences essentielles et les articles 13 et 14, pas celui de NIS2."
   ],
-  "source": "fiches-aller-plus-loin/02-NIS2.md, section 6 (Sanctions, art. 34) et questions d'auto-évaluation n° 4"
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 34"
  },
  {
   "id": "apl-m3-09",
@@ -1046,7 +1045,7 @@ window.QUIZ_QUESTIONS = [
    "Juste : l'interdiction temporaire de diriger (article 32 §5) est réservée aux entités essentielles.",
    "Faux : les entités importantes encourent aussi des amendes, jusqu'à au moins 7 M€ ou 1,4 % du CA mondial (article 34)."
   ],
-  "source": "fiches-aller-plus-loin/02-NIS2.md, section 5 (Supervision et exécution, art. 32 et 33)"
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 32 et 33"
  },
  {
   "id": "apl-m3-10",
@@ -1069,7 +1068,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : la règle de récurrence de l'article 4 sert à agréger des incidents qui, seuls, n'atteignent pas le seuil. Elle n'est pas nécessaire ici.",
    "Juste : la perte dépasse le seuil le plus faible des deux, l'incident est donc important."
   ],
-  "source": "fiches-aller-plus-loin/02-NIS2.md, section 7 (Règlement d'exécution 2024/2690, art. 3, 4 et 7) et questions d'auto-évaluation n° 5"
+  "source": "Règlement d'exécution (UE) 2024/2690, art. 3, 4 et 7"
  },
  {
   "id": "apl-m3-11",
@@ -1092,7 +1091,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : objectifs, MAC et applicabilité EE ou EI sont la structure de ReCyF, le référentiel de l'ANSSI, pas celle du guide ENISA.",
    "Faux : cette structure n'est pas celle décrite pour le guide ENISA."
   ],
-  "source": "fiches-aller-plus-loin/03-ENISA-ReCyF.md, section 1.3 (Présentation de chaque exigence)"
+  "source": "ENISA, NIS2 Technical Implementation Guidance (juin 2025)"
  },
  {
   "id": "apl-m3-12",
@@ -1111,11 +1110,11 @@ window.QUIZ_QUESTIONS = [
   "explanation": "Le guide ENISA précise qu'une correspondance signifie que l'exigence et le contrôle portent sur le même sujet, pas qu'ils sont équivalents ni que la norme couvre tout le règlement. Une certification ISO 27001 ne vaut donc pas automatiquement conformité NIS2 ; ReCyF l'admet comme un moyen possible de démontrer sa conformité, sans automatisme.",
   "options_explanations": [
    "Faux : c'est précisément ce que le guide exclut, la correspondance n'est pas une équivalence.",
-   "Faux : la fiche NIS2 rapporte que l'ISO 27001 peut servir d'outil, mais sans présomption de conformité.",
+   "Faux : l'ISO 27001 peut servir d'outil pour démontrer sa conformité, mais sans présomption de conformité.",
    "Juste : c'est la limite expressément posée par l'ENISA.",
    "Faux : la table couvre ISO/IEC 27001:2022 et 27002:2022, le NIST CSF 2.0, l'ETSI EN 319 401 et le CEN/TS 18026:2024."
   ],
-  "source": "fiches-aller-plus-loin/03-ENISA-ReCyF.md, section 1.8 (Correspondances avec les normes)"
+  "source": "ENISA, NIS2 Technical Implementation Guidance (juin 2025), table de correspondance avec les normes"
  },
  {
   "id": "apl-m3-13",
@@ -1138,7 +1137,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : la différence ne tient pas qu'aux contrôles. Cinq objectifs sont réservés aux EE, et de nombreux MAC des objectifs communs le sont aussi.",
    "Faux : c'est inversé. Les objectifs 1 à 15 sont communs, et les objectifs 16 à 20 sont obligatoires pour les EE."
   ],
-  "source": "fiches-aller-plus-loin/03-ENISA-ReCyF.md, sections 2.2 et 2.3 (Structure de ReCyF ; EE et EI)"
+  "source": "ANSSI, ReCyF (Référentiel Cyber France), structure et applicabilité aux EE et EI"
  },
  {
   "id": "apl-m3-14",
@@ -1159,9 +1158,9 @@ window.QUIZ_QUESTIONS = [
    "Faux : les MAC sont des moyens recommandés, pas des obligations générales, et d'autres moyens de démonstration sont admis.",
    "Faux : l'ISO 27001 est une option parmi d'autres pour démontrer la conformité, pas une obligation.",
    "Faux : ReCyF est un référentiel français de l'ANSSI, pas un guide européen. C'est le guide de l'ENISA qui est non contraignant. ReCyF reste certes un document de travail tant que la transposition n'est pas achevée.",
-   "Juste : c'est la logique objectifs obligatoires et MAC recommandés décrite dans la fiche."
+   "Juste : c'est la logique de ReCyF, avec des objectifs obligatoires et des MAC recommandés."
   ],
-  "source": "fiches-aller-plus-loin/03-ENISA-ReCyF.md, section 2.3 (Entités essentielles et entités importantes)"
+  "source": "ANSSI, ReCyF (Référentiel Cyber France), objectifs et moyens acceptables de conformité"
  },
  {
   "id": "apl-m3-15",
@@ -1184,7 +1183,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : c'est un critère d'incident important de l'article 3 du règlement 2024/2690.",
    "Faux : ce n'est pas l'exemple retenu par le guide. Pour les verrouillages de compte, il donne un seuil de 3 verrouillages ou plus en 15 minutes, sur une fenêtre bien plus courte que 24 heures."
   ],
-  "source": "fiches-aller-plus-loin/03-ENISA-ReCyF.md, section 1.6 (Zoom : preuve opérationnelle, seuils d'alerte 3.2.4)"
+  "source": "ENISA, NIS2 Technical Implementation Guidance (juin 2025), exigence 3.2.4"
  },
  {
   "id": "apl-m3-16",
@@ -1207,7 +1206,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : le point de départ n'est pas la découverte mais la mise à disposition du correctif.",
    "Faux : 72 heures est le délai de la notification, calculé depuis la prise de connaissance."
   ],
-  "source": "fiches-aller-plus-loin/04-CRA.md, section 4 (Signalement, art. 14) et questions d'auto-évaluation Q1"
+  "source": "Règlement (UE) 2024/2847 (CRA), art. 14"
  },
  {
   "id": "apl-m3-17",
@@ -1232,7 +1231,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : selon le considérant 77, le SBOM n'a pas à être rendu public ; les autorités peuvent le demander (13(24)-(25)).",
    "Juste : c'est l'obligation de l'article 13(19)."
   ],
-  "source": "fiches-aller-plus-loin/04-CRA.md, section 3 (Obligations du fabricant, art. 13)"
+  "source": "Règlement (UE) 2024/2847 (CRA), art. 13 et considérant 77"
  },
  {
   "id": "apl-m3-18",
@@ -1255,7 +1254,7 @@ window.QUIZ_QUESTIONS = [
    "Juste : le terminal de paiement est cité comme dispositif matériel avec boîtier de sécurité, première catégorie de l'annexe IV.",
    "Faux : les hyperviseurs et moteurs de conteneurs sont des produits importants de classe II."
   ],
-  "source": "fiches-aller-plus-loin/04-CRA.md, section 5 (Produits importants et critiques, classes et exemples du RE 2025/2392)"
+  "source": "Règlement (UE) 2024/2847 (CRA), annexes III et IV ; Règlement d'exécution (UE) 2025/2392"
  },
  {
   "id": "apl-m3-19",
@@ -1278,7 +1277,7 @@ window.QUIZ_QUESTIONS = [
    "Faux : ce sont les montants de NIS2 pour les entités importantes, pas ceux du CRA.",
    "Juste : c'est le plafond de l'article 64(2), qui couvre l'article 14."
   ],
-  "source": "fiches-aller-plus-loin/04-CRA.md, section 7 (Sanctions, art. 64)"
+  "source": "Règlement (UE) 2024/2847 (CRA), art. 64"
  },
  {
   "id": "apl-m3-20",
@@ -1301,13 +1300,13 @@ window.QUIZ_QUESTIONS = [
    "Juste : c'est la date d'application de l'article 14.",
    "Faux : le 11 décembre 2027 est la date d'application générale du règlement."
   ],
-  "source": "fiches-aller-plus-loin/04-CRA.md, section 8 (Calendrier, art. 71 et 69)"
+  "source": "Règlement (UE) 2024/2847 (CRA), art. 69 et 71"
  },
  {
   "id": "m1-01",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
-  "question": "Selon la frise d'évolution du paysage réglementaire, combien d'entreprises sont concernées directement par NIS2 en Europe ?",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
+  "question": "Quel ordre de grandeur est couramment avancé pour le nombre d'entreprises concernées directement par NIS2 en Europe ?",
   "options": [
    "Environ 40 000 entreprises",
    "Près de 1,8 million d'entreprises",
@@ -1317,20 +1316,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "La diapo indique que plus de 400 000 entreprises sont concernées directement par NIS2 en Europe. Elle ajoute que près de 1,8 million d'entreprises le sont de manière indirecte, en tant que fournisseurs. Ce chiffre illustre l'élargissement considérable du périmètre par rapport à la première directive NIS.",
+  "explanation": "Le chiffre couramment avancé est de plus de 400 000 entreprises concernées directement par NIS2 en Europe, et près de 1,8 million de manière indirecte, en tant que fournisseurs. Les estimations varient selon la méthode de décompte (l'analyse d'impact de la Commission parlait d'environ 160 000 entités), mais toutes illustrent l'élargissement considérable du périmètre par rapport à la première directive NIS.",
   "options_explanations": [
-   "Faux : ce chiffre est dix fois inférieur à celui de la diapo (plus de 400 000).",
+   "Faux : ce chiffre est très inférieur aux estimations couramment avancées (plus de 400 000).",
    "Faux, mais piège classique : 1,8 million correspond aux entreprises concernées de manière indirecte (fournisseurs), pas directement.",
-   "Juste : la diapo indique « +400 000 entreprises concernées directement par NIS2 en Europe ».",
-   "Faux : NIS2 dépasse très largement le cercle des seuls opérateurs d'importance vitale, comme le montrent les volumes cités."
+   "Juste : plus de 400 000 entreprises seraient concernées directement par NIS2 en Europe.",
+   "Faux : NIS2 dépasse très largement le cercle des seuls opérateurs d'importance vitale, comme le montrent ces volumes."
   ],
-  "source": "Module 1, diapo 8"
+  "source": ""
  },
  {
   "id": "m1-02",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
-  "question": "Sur la frise d'évolution du paysage réglementaire présentée en cours, quelle association texte et année est correcte ?",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
+  "question": "Dans l'évolution du paysage réglementaire, quelle association texte et année d'entrée en application est correcte ?",
   "options": [
    "Loi « Godfrain » : 1993",
    "RGPD : 2016",
@@ -1340,19 +1339,19 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "La frise place la directive NIS en 2018, la même année que le RGPD et l'Appel de Paris (novembre 2018). La loi Godfrain y est datée de 1988, la loi Sapin 2 de 2016 et le Cybersecurity Act de 2019. La diapo souligne aussi que plus de 4 nouvelles réglementations européennes sont apparues en seulement 2 années.",
+  "explanation": "La directive NIS (2016/1148) devait être transposée au plus tard le 9 mai 2018 et s'applique depuis mai 2018, la même année que l'entrée en application du RGPD (25 mai 2018) et que l'Appel de Paris (novembre 2018). La loi Godfrain date de 1988, la loi Sapin 2 de 2016 et le Cybersecurity Act de 2019.",
   "options_explanations": [
-   "Faux : la loi Godfrain est datée de 1988 ; 1993 est l'année de la loi Sapin (la première).",
-   "Faux : la frise situe le RGPD en 2018 ; c'est la loi Sapin 2 qui y figure en 2016.",
-   "Faux : la frise date le Cybersecurity Act de 2019 ; 2022 correspond à NIS 2, DORA et la directive REC.",
-   "Juste : la frise indique « NIS Directive – 2018 »."
+   "Faux : la loi Godfrain date de 1988 ; 1993 est l'année de la loi Sapin (la première).",
+   "Faux : le RGPD, adopté en 2016, est entré en application en mai 2018 ; c'est la loi Sapin 2 qui date de 2016.",
+   "Faux : le Cybersecurity Act date de 2019 ; 2022 correspond à NIS2, DORA et la directive REC.",
+   "Juste : la directive NIS s'applique depuis mai 2018, date limite de sa transposition."
   ],
-  "source": "Module 1, diapo 8"
+  "source": "Directive (UE) 2016/1148 (NIS) ; Règlement (UE) 2016/679 (RGPD) ; Règlement (UE) 2019/881 (Cybersecurity Act)"
  },
  {
   "id": "m1-03",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
   "question": "D'après les observations de l'ANSSI pour 2025, quelle affirmation sur les attaques DDoS est correcte ?",
   "options": [
    "Elles restent l'action malveillante la plus fréquente à des fins de déstabilisation, et sont de plus en plus menées par des cybercriminels.",
@@ -1365,17 +1364,17 @@ window.QUIZ_QUESTIONS = [
   ],
   "explanation": "L'ANSSI décrit le DDoS comme l'action malveillante la plus fréquente à des fins de déstabilisation en 2025, malgré une baisse notable par rapport à 2024. Traditionnellement le fait d'hacktivistes, ces attaques sont de plus en plus menées par des cybercriminels. Elles sont d'envergure croissante et réalisées sur des temps courts, ce qui complique leur qualification.",
   "options_explanations": [
-   "Juste : c'est exactement le constat de la diapo, qui cite l'exemple de NoName057 contre des sites danois en novembre 2025.",
-   "Faux : la diapo parle d'une baisse notable par rapport à 2024, et précise qu'elles ne sont plus le seul fait des hacktivistes.",
+   "Juste : c'est exactement le constat de l'ANSSI, qui cite l'exemple de NoName057 contre des sites danois en novembre 2025.",
+   "Faux : l'ANSSI relève une baisse notable par rapport à 2024, et précise qu'elles ne sont plus le seul fait des hacktivistes.",
    "Faux : cette définition est celle du rançongiciel ; le DDoS vise à saturer les machines de requêtes superflues.",
    "Faux : c'est l'inverse, les attaques sont réalisées sur des temps courts, ce qui rend complexes leur qualification et leur limitation."
   ],
-  "source": "Module 1, diapos 9 et 10"
+  "source": "ANSSI, Panorama de la cybermenace 2025"
  },
  {
   "id": "m1-04",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
   "question": "Selon le Panorama de la cybermenace 2025 de l'ANSSI, quelle souche de rançongiciel est la plus représentée parmi les compromissions portées à sa connaissance ?",
   "options": [
    "LockBit 3.0",
@@ -1386,20 +1385,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "La diapo classe les souches les plus représentées : Qilin (21 %), Akira (9 %) et LockBit 3.0 (5 %). L'ANSSI a eu connaissance de 128 compromissions par rançongiciel en 2025, en légère baisse par rapport à 2024. Plus d'une dizaine de souches ont été observées pour la première fois.",
+  "explanation": "Les souches les plus représentées sont Qilin (21 %), Akira (9 %) et LockBit 3.0 (5 %). L'ANSSI a eu connaissance de 128 compromissions par rançongiciel en 2025, en légère baisse par rapport à 2024. Plus d'une dizaine de souches ont été observées pour la première fois.",
   "options_explanations": [
    "Faux : LockBit 3.0 figure dans le classement, mais en troisième position avec 5 %.",
    "Faux : Akira est deuxième avec 9 %.",
    "Faux : Pegasus est un logiciel espion ciblant les mobiles, cité dans la partie smart device, pas un rançongiciel.",
-   "Juste : Qilin arrive en tête avec 21 % ; la diapo note même qu'un acteur étatique (Moonstone Sleet) l'a utilisée."
+   "Juste : Qilin arrive en tête avec 21 % ; l'ANSSI note même qu'un acteur étatique (Moonstone Sleet) l'a utilisée."
   ],
-  "source": "Module 1, diapo 12"
+  "source": "ANSSI, Panorama de la cybermenace 2025"
  },
  {
   "id": "m1-05",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
-  "question": "Parmi ces constats de l'ANSSI sur les vulnérabilités en 2025, lesquels figurent dans le cours ? Plusieurs réponses possibles.",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
+  "question": "Parmi ces constats de l'ANSSI sur les vulnérabilités en 2025, lesquels sont exacts ? Plusieurs réponses possibles.",
   "options": [
    "La publication de vulnérabilités est en hausse de 18 % par an depuis 2020.",
    "Seules 6 % des vulnérabilités publiées sont exploitées.",
@@ -1411,20 +1410,20 @@ window.QUIZ_QUESTIONS = [
    1,
    2
   ],
-  "explanation": "La diapo cite une hausse de 18 % par an des publications depuis 2020, dont seules 6 % sont exploitées, et environ 29 % de vulnérabilités exploitées le jour même ou avant leur publication. Elle mentionne aussi plus de 6 200 actifs encore vulnérables aux principales failles de 2023-2024, et plus de 3 700 interfaces d'administration exposées. La dernière proposition mélange ces deux chiffres.",
+  "explanation": "L'ANSSI relève une hausse de 18 % par an des publications de vulnérabilités depuis 2020, dont seules 6 % sont exploitées, et environ 29 % de vulnérabilités exploitées le jour même ou avant leur publication. Elle mentionne aussi plus de 6 200 actifs en France encore vulnérables aux principales failles de 2023-2024, et plus de 3 700 interfaces d'administration exposées. La dernière proposition mélange ces deux chiffres.",
   "options_explanations": [
-   "Juste : chiffre donné tel quel sur la diapo.",
-   "Juste : la diapo précise « seules 6 % sont exploitées ».",
-   "Juste : ce chiffre de 29 % est repris dans la synthèse « une menace qui n'épargne personne ».",
+   "Juste : hausse de 18 % par an des publications depuis 2020.",
+   "Juste : seules 6 % des vulnérabilités publiées sont exploitées.",
+   "Juste : environ 29 % des vulnérabilités exploitées en 2025 l'ont été le jour même ou avant leur publication, signe d'une menace qui n'épargne personne.",
    "Faux : 6 200 correspond aux actifs encore vulnérables ; les interfaces d'administration exposées sont plus de 3 700."
   ],
-  "source": "Module 1, diapos 14 et 20"
+  "source": "ANSSI, Panorama de la cybermenace 2025"
  },
  {
   "id": "m1-06",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
-  "question": "Comment le cours définit-il une attaque « 0 day » ?",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
+  "question": "Qu'est-ce qu'une attaque « 0 day » ?",
   "options": [
    "Une attaque qui teste l'une après l'autre chaque combinaison possible d'un mot de passe pour un identifiant donné.",
    "Une attaque qui exploite une faille de sécurité inconnue ou fraîchement découverte, donc non encore corrigée par les développeurs.",
@@ -1434,19 +1433,19 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    1
   ],
-  "explanation": "Le cours définit le 0 day comme l'exploitation d'une faille inconnue ou « fraîchement découverte » (0 jour depuis sa découverte) pour accéder à un système ou à des données sensibles. Ces failles étant inconnues des développeurs, elles ne sont pas corrigées. L'ANSSI cite comme exemple SharePoint (« ToolShell »), exploité en jour-zéro dès fin juin 2025.",
+  "explanation": "Une attaque 0 day exploite une faille inconnue ou « fraîchement découverte » (0 jour depuis sa découverte) pour accéder à un système ou à des données sensibles. Ces failles étant inconnues des développeurs, elles ne sont pas corrigées. L'ANSSI cite comme exemple SharePoint (« ToolShell »), exploité en jour-zéro dès fin juin 2025.",
   "options_explanations": [
    "Faux : c'est la définition de l'attaque par force brute.",
-   "Juste : c'est la définition donnée sur la diapo.",
+   "Juste : c'est la définition du 0 day.",
    "Faux : c'est la définition du DDoS.",
    "Faux : le « 0 » renvoie au nombre de jours écoulés depuis la découverte de la faille, pas à la date de mise en production."
   ],
-  "source": "Module 1, diapos 13 et 14"
+  "source": "ANSSI, Panorama de la cybermenace 2025"
  },
  {
   "id": "m1-07",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
   "question": "En quoi consiste la technique d'ingénierie sociale « ClickFix » observée par l'ANSSI en 2025 ?",
   "options": [
    "L'attaquant obtient le transfert de la ligne téléphonique de la victime vers une carte SIM qu'il contrôle.",
@@ -1457,19 +1456,19 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "Avec ClickFix, la victime exécute elle-même une commande malveillante, par exemple via un faux captcha. Cette technique est en hausse en 2025 et utilisée aussi bien par des cybercriminels que par des acteurs étatiques comme APT28 ou Callisto. Les autres propositions décrivent d'autres techniques d'ingénierie sociale citées sur la même diapo.",
+  "explanation": "Avec ClickFix, la victime exécute elle-même une commande malveillante, par exemple via un faux captcha. Cette technique est en hausse en 2025 et utilisée aussi bien par des cybercriminels que par des acteurs étatiques comme APT28 ou Callisto. Les autres propositions décrivent d'autres techniques d'ingénierie sociale observées la même année.",
   "options_explanations": [
    "Faux : c'est le SIM-swapping, cité parmi les techniques avancées de 2025.",
    "Faux : c'est la « MFA fatigue », également citée, mais distincte de ClickFix.",
-   "Juste : c'est la définition donnée sur la diapo.",
-   "Faux : le faux support incitant à télécharger un outil RMM est un autre vecteur initial de compromission cité sur la diapo."
+   "Juste : c'est la définition de ClickFix.",
+   "Faux : le faux support incitant à télécharger un outil RMM est un autre vecteur initial de compromission relevé par l'ANSSI."
   ],
-  "source": "Module 1, diapo 16"
+  "source": "ANSSI, Panorama de la cybermenace 2025"
  },
  {
   "id": "m1-08",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
   "question": "Combien d'incidents l'ANSSI a-t-elle traités en 2025, et quel secteur en concentre la plus grande part ?",
   "options": [
    "3 586 incidents, dont 34 % dans la santé",
@@ -1487,13 +1486,13 @@ window.QUIZ_QUESTIONS = [
    "Faux : le chiffre de 48 % concerne la part des PME, TPE et ETI parmi les victimes de rançongiciel, pas la répartition des incidents.",
    "Faux : 1 112 est le chiffre de 2023 ; les ministères et collectivités représentent bien 24 %, mais arrivent en deuxième position."
   ],
-  "source": "Module 1, diapos 18, 19 et 20"
+  "source": "ANSSI, Panorama de la cybermenace 2025"
  },
  {
   "id": "m1-09",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
-  "question": "Parmi ces usages de l'intelligence artificielle, lequel le cours classe-t-il comme un levier pour les attaquants ?",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
+  "question": "Parmi ces usages de l'intelligence artificielle, lequel constitue un levier pour les attaquants ?",
   "options": [
    "La détection d'anomalies en continu",
    "La sensibilisation sur mesure",
@@ -1503,20 +1502,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "Le cours oppose les atouts de l'IA pour la défense (détection d'anomalies, réponse automatisée, analyse rapide de la menace, remédiation accélérée, sensibilisation sur mesure) aux leviers pour les attaquants (phishing hyper-personnalisé, deepfakes, malwares générés par l'IA, attaques automatisées, fuites de données via l'IA). L'IA générative a abaissé la barrière d'entrée et accéléré la vitesse et l'échelle des attaques.",
+  "explanation": "On distingue les atouts de l'IA pour la défense (détection d'anomalies, réponse automatisée, analyse rapide de la menace, remédiation accélérée, sensibilisation sur mesure) et les leviers pour les attaquants (phishing hyper-personnalisé, deepfakes, malwares générés par l'IA, attaques automatisées, fuites de données via l'IA). L'IA générative a abaissé la barrière d'entrée et accéléré la vitesse et l'échelle des attaques.",
   "options_explanations": [
    "Faux : c'est un atout pour la défense.",
    "Faux : la sensibilisation sur mesure figure parmi les atouts pour la défense, même si le phishing hyper-personnalisé en est le pendant offensif.",
    "Faux : c'est un atout pour la défense.",
    "Juste : les deepfakes voix et vidéo sont listés parmi les leviers pour les attaquants."
   ],
-  "source": "Module 1, diapo 29"
+  "source": ""
  },
  {
   "id": "m1-10",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
-  "question": "Quel profil de hacker le cours décrit-il comme se situant entre les deux camps, sans intention nécessairement malveillante mais pouvant franchir la ligne de l'illégalité par ses techniques ?",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
+  "question": "Quel profil de hacker se situe entre les deux camps, sans intention nécessairement malveillante mais pouvant franchir la ligne de l'illégalité par ses techniques ?",
   "options": [
    "Le Grey Hat",
    "Le White Hat",
@@ -1528,18 +1527,18 @@ window.QUIZ_QUESTIONS = [
   ],
   "explanation": "Le Grey Hat se trouve entre le White Hat (expert bienveillant qui alerte l'entité concernée) et le Black Hat (cybercriminel qui exploite les failles). Sans avoir nécessairement de mauvaises intentions, il peut franchir la ligne de l'illégalité, notamment par les techniques qu'il emploie.",
   "options_explanations": [
-   "Juste : c'est la définition du Grey Hat donnée en cours.",
+   "Juste : c'est la définition du Grey Hat.",
    "Faux : le White Hat, ou hacker éthique, alerte l'entité et l'aide à colmater la faille, sans franchir la ligne de l'illégalité.",
    "Faux : le Script Kiddie est un néophyte opportuniste qui utilise des outils développés par d'autres.",
    "Faux : l'hacktiviste agit à des fins politiques ; ses pratiques peuvent être légales ou non, mais il est défini par sa cause, pas par sa position entre deux camps."
   ],
-  "source": "Module 1, diapos 22 et 23"
+  "source": ""
  },
  {
   "id": "m1-11",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
-  "question": "Un salarié transmet par négligence un fichier client à une adresse externe. Dans quelle catégorie d'acteurs de la menace le cours range-t-il ce type de cas ?",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
+  "question": "Un salarié transmet par négligence un fichier client à une adresse externe. Dans quelle catégorie d'acteurs de la menace range-t-on ce type de cas ?",
   "options": [
    "Les acteurs opportunistes",
    "Les acteurs spécialisés",
@@ -1549,20 +1548,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "Le cours décrit les menaces internes comme motivées par le profit, la vengeance, la coercition ou la négligence, avec pour modes d'action le vol de données, l'abus de privilèges, le sabotage ou la divulgation. Une divulgation par négligence relève donc de cette catégorie, même sans intention malveillante.",
+  "explanation": "Les menaces internes sont motivées par le profit, la vengeance, la coercition ou la négligence, avec pour modes d'action le vol de données, l'abus de privilèges, le sabotage ou la divulgation. Une divulgation par négligence relève donc de cette catégorie, même sans intention malveillante.",
   "options_explanations": [
    "Faux : les acteurs opportunistes sont motivés par la curiosité, le défi ou la reconnaissance et mènent des attaques non ciblées avec des outils publics.",
    "Faux : les acteurs spécialisés (courtiers en accès, développeurs de malwares, affiliés, blanchisseurs) monétisent un service cybercriminel.",
    "Juste : la négligence et la divulgation figurent explicitement parmi les motivations et modes d'action des menaces internes.",
    "Faux : les hacktivistes agissent pour une cause politique ou idéologique."
   ],
-  "source": "Module 1, diapo 26"
+  "source": ""
  },
  {
   "id": "m1-12",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
-  "question": "Dans la chaîne d'acteurs d'une cyberattaque présentée en cours, quel est le rôle du courtier en accès initial ?",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
+  "question": "Dans la chaîne d'acteurs d'une cyberattaque par rançongiciel, quel est le rôle du courtier en accès initial ?",
   "options": [
    "Il compromet un compte, un poste ou un équipement par phishing ou exploitation de vulnérabilité.",
    "Il qualifie l'accès obtenu puis le revend à d'autres cybercriminels.",
@@ -1575,16 +1574,16 @@ window.QUIZ_QUESTIONS = [
   "explanation": "La chaîne comporte six étapes : obtenir un accès, revendre l'accès, étendre l'intrusion, exfiltrer les données, déployer le rançongiciel et monétiser l'attaque. Le courtier en accès initial intervient à l'étape 2 : l'accès est qualifié puis revendu à d'autres cybercriminels. Cette spécialisation illustre la professionnalisation de l'écosystème.",
   "options_explanations": [
    "Faux : c'est l'étape 1, la compromission initiale, qui précède l'intervention du courtier.",
-   "Juste : c'est la description de l'étape 2 sur la diapo.",
+   "Juste : à l'étape 2, l'accès est qualifié puis revendu.",
    "Faux : cela correspond à l'opérateur de Ransomware-as-a-Service, dont l'affilié utilise les outils à l'étape 5.",
    "Faux : c'est l'étape 4, assurée par un spécialiste du vol de données."
   ],
-  "source": "Module 1, diapo 27"
+  "source": ""
  },
  {
   "id": "m1-13",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
   "question": "Autour de quelles trois motivations l'ANSSI structure-t-elle son Panorama de la cybermenace 2025 ?",
   "options": [
    "Appât du gain, notoriété et idéologie",
@@ -1595,20 +1594,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "La diapo indique que l'ANSSI structure son Panorama 2025 autour de trois motivations : extorsion de fonds, espionnage et déstabilisation, dans un contexte où les frontières entre acteurs s'érodent. Le cours présente par ailleurs quatre grandes motivations générales : l'appât du gain, l'idéologie, l'espionnage économique et industriel, et la notoriété.",
+  "explanation": "L'ANSSI structure son Panorama 2025 autour de trois motivations : extorsion de fonds, espionnage et déstabilisation, dans un contexte où les frontières entre acteurs s'érodent. On distingue par ailleurs quatre grandes motivations générales des attaquants : l'appât du gain, l'idéologie, l'espionnage économique et industriel, et la notoriété.",
   "options_explanations": [
-   "Faux : ce sont trois des quatre motivations générales présentées par le cours, pas la grille de lecture de l'ANSSI.",
+   "Faux : ce sont trois des quatre grandes motivations générales des attaquants, pas la grille de lecture de l'ANSSI.",
    "Faux : ce sont des techniques d'attaque, pas des motivations.",
    "Faux : ce sont des modes d'action attribués aux acteurs étatiques (APT), pas les trois axes du Panorama.",
-   "Juste : c'est la structure du Panorama 2025 rappelée sur la diapo."
+   "Juste : c'est la structure du Panorama 2025."
   ],
-  "source": "Module 1, diapos 25 et 26"
+  "source": "ANSSI, Panorama de la cybermenace 2025"
  },
  {
   "id": "m1-14",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
-  "question": "Parmi ces chiffres illustrant le risque cyber géopolitique, lesquels sont présentés dans le cours ? Plusieurs réponses possibles.",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
+  "question": "Parmi ces chiffres illustrant le risque cyber géopolitique, lesquels sont exacts ? Plusieurs réponses possibles.",
   "options": [
    "86 % des dirigeants d'entreprise estiment que l'instabilité géostratégique provoquera probablement un cyberévénement catastrophique dans les deux prochaines années.",
    "Un conflit Chine/Taïwan aurait un impact d'environ 1,3 % sur le PIB mondial.",
@@ -1620,20 +1619,20 @@ window.QUIZ_QUESTIONS = [
    2,
    3
   ],
-  "explanation": "La diapo cite 86 % de dirigeants anticipant un cyberévénement catastrophique dans les deux ans, 107 Md$ de pertes pour les entreprises étrangères ayant quitté la Russie, et les conflits armés entre États comme risque n° 1 selon le Forum économique mondial. L'impact d'un conflit Chine/Taïwan est estimé à 6 à 9 % du PIB mondial ; 1,3 % est l'impact du conflit Russie/Ukraine.",
+  "explanation": "Selon le Global Cybersecurity Outlook 2023 du Forum économique mondial, 86 % des dirigeants d'entreprise anticipent un cyberévénement catastrophique dans les deux ans. Les entreprises étrangères ayant quitté la Russie ont subi au moins 107 Md$ de pertes (analyse Reuters, 2023), et le Global Risks Report 2025 du Forum économique mondial classe les conflits armés entre États comme risque n° 1 pour 2025. L'impact d'un conflit Chine/Taïwan est estimé à 6 à 9 % du PIB mondial ; 1,3 % est l'ordre de grandeur de l'impact du conflit Russie/Ukraine.",
   "options_explanations": [
-   "Juste : chiffre présenté tel quel sur la diapo.",
-   "Faux : la diapo estime l'impact d'un conflit Chine/Taïwan à 6 à 9 % du PIB mondial ; 1,3 % correspond au conflit Russie/Ukraine.",
-   "Juste : pertes estimées suite aux sanctions consécutives à l'invasion de l'Ukraine en février 2022.",
-   "Juste : la diapo indique « N° 1, risque mondial en 2025 » pour les conflits armés entre États."
+   "Juste : 86 % des dirigeants d'entreprise partagent cette crainte (WEF, Global Cybersecurity Outlook 2023).",
+   "Faux : l'impact d'un conflit Chine/Taïwan est estimé à 6 à 9 % du PIB mondial ; 1,3 % correspond au conflit Russie/Ukraine.",
+   "Juste : pertes estimées à au moins 107 Md$ à la suite des sanctions consécutives à l'invasion de l'Ukraine en février 2022.",
+   "Juste : dans son Global Risks Report 2025 (janvier 2025), le Forum économique mondial place les conflits armés entre États au rang de risque mondial n° 1 pour 2025 (dans l'édition 2026, c'est la confrontation géoéconomique qui arrive en tête)."
   ],
-  "source": "Module 1, diapo 21"
+  "source": "Forum économique mondial (WEF), Global Risks Report 2025 ; WEF, Global Cybersecurity Outlook 2023 ; Reuters, août 2023"
  },
  {
   "id": "m1-15",
-  "category": "slides",
-  "theme": "Module 1 : introduction",
-  "question": "Parmi les mesures présentées pour accroître le niveau de cybersécurité des organisations, à quoi correspond la mesure « Sécuriser les connexions » ?",
+  "category": "bases",
+  "theme": "Contexte et menace cyber",
+  "question": "Parmi les mesures permettant d'accroître le niveau de cybersécurité des organisations, à quoi correspond la mesure « Sécuriser les connexions » ?",
   "options": [
    "Déployer l'authentification à double facteur pour accéder aux systèmes ou données sensibles, par exemple avec la mise en place d'un VPN.",
    "Mettre à jour régulièrement les appareils avec les derniers correctifs.",
@@ -1643,20 +1642,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "Le cours présente six mesures : politiques de sécurité, sensibilisation des employés, mise à jour des appareils, sécurisation des connexions, protections antivirus et sécurisation du réseau domestique. « Sécuriser les connexions » consiste à déployer l'authentification à double facteur, par exemple via un VPN, pour ajouter une couche de sécurité. L'ANSSI rappelle d'ailleurs que les comptes VPN sans authentification forte sont un vecteur d'intrusion privilégié.",
+  "explanation": "Six mesures de base sont classiquement recommandées : politiques de sécurité, sensibilisation des employés, mise à jour des appareils, sécurisation des connexions, protections antivirus et sécurisation du réseau domestique. « Sécuriser les connexions » consiste à déployer l'authentification à double facteur, par exemple via un VPN, pour ajouter une couche de sécurité. L'ANSSI rappelle d'ailleurs que les comptes VPN sans authentification forte sont un vecteur d'intrusion privilégié.",
   "options_explanations": [
    "Juste : c'est la description de la mesure « Sécuriser les connexions ».",
    "Faux : c'est la mesure « Mettre à jour les appareils ».",
    "Faux : c'est la mesure « Sécuriser le réseau domestique », proche mais distincte puisqu'elle vise le Wi-Fi des employés en télétravail.",
    "Faux : c'est la mesure « Installer des protections antivirus »."
   ],
-  "source": "Module 1, diapos 14, 30 et 31"
+  "source": ""
  },
  {
   "id": "m2-01",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Selon le cours, quelle affirmation décrit correctement la relation entre gouvernance IT et cybergouvernance ?",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Quelle affirmation décrit correctement la relation entre gouvernance IT et cybergouvernance ?",
   "options": [
    "La cybergouvernance englobe la gouvernance IT, car la sécurité concerne l'ensemble des activités de l'organisation.",
    "Gouvernance IT et cybergouvernance sont deux termes synonymes qui désignent la gestion globale des systèmes d'information.",
@@ -1666,20 +1665,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "La diapo présente la cybergouvernance comme « un aspect spécifique de la Gouvernance IT ». La gouvernance IT vise l'alignement des SI, des infrastructures et des processus IT sur les objectifs stratégiques, et inclut la gestion des ressources, des projets et de la performance des services. La cybergouvernance est orientée vers la gestion des risques, des menaces et des incidents de cybersécurité.",
+  "explanation": "La cybergouvernance est un aspect spécifique de la gouvernance IT. La gouvernance IT vise l'alignement des SI, des infrastructures et des processus IT sur les objectifs stratégiques, et inclut la gestion des ressources, des projets et de la performance des services. La cybergouvernance est orientée vers la gestion des risques, des menaces et des incidents de cybersécurité.",
   "options_explanations": [
    "Faux : c'est l'inverse, la gouvernance IT englobe un périmètre plus large que la cybergouvernance.",
-   "Faux : la diapo distingue clairement les deux notions, la cybergouvernance n'étant qu'une partie de la gouvernance IT.",
-   "Juste : c'est la conclusion explicite de la diapo, la cybergouvernance garantissant la sécurité informatique et la résilience face aux attaques.",
+   "Faux : les deux notions sont distinctes, la cybergouvernance n'étant qu'une partie de la gouvernance IT.",
+   "Juste : la cybergouvernance est la partie de la gouvernance IT qui garantit la sécurité informatique et la résilience face aux attaques.",
    "Faux : les rôles sont inversés. La gestion des projets et de la performance des services relève de la gouvernance IT, la gestion des incidents de cybersécurité relève de la cybergouvernance."
   ],
-  "source": "Module 2, diapo 5"
+  "source": ""
  },
  {
   "id": "m2-02",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Parmi les propositions suivantes, laquelle ne fait pas partie des dix attributs d'une cybergouvernance efficace présentés dans le cours ?",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Parmi les propositions suivantes, laquelle ne fait pas partie des dix attributs couramment retenus pour une cybergouvernance efficace ?",
   "options": [
    "Gestion des identités et des accès",
    "Collaboration externe et partenariats",
@@ -1689,20 +1688,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "Les dix attributs listés sont : management de la cybersécurité, gestion des risques numériques, conformité et régulation, gestion des données et de la confidentialité, gestion des identités et des accès, sécurité des infrastructures et des systèmes, culture de la cybersécurité et sensibilisation, collaboration externe et partenariats, gestion de la résilience et de la continuité des activités, évaluation et amélioration continue. L'externalisation complète de la sécurité n'en fait pas partie.",
+  "explanation": "Les dix attributs généralement cités sont : management de la cybersécurité, gestion des risques numériques, conformité et régulation, gestion des données et de la confidentialité, gestion des identités et des accès, sécurité des infrastructures et des systèmes, culture de la cybersécurité et sensibilisation, collaboration externe et partenariats, gestion de la résilience et de la continuité des activités, évaluation et amélioration continue. L'externalisation complète de la sécurité n'en fait pas partie.",
   "options_explanations": [
    "Fait partie des attributs : c'est l'attribut n°5.",
    "Fait partie des attributs : c'est l'attribut n°8. On pourrait la confondre avec de l'externalisation, mais il s'agit de coopérer avec l'écosystème, pas de déléguer sa sécurité.",
-   "Ne fait pas partie des attributs : c'est la bonne réponse. Le cours insiste au contraire sur l'implication de nombreux acteurs internes.",
+   "Ne fait pas partie des attributs : c'est la bonne réponse. Une cybergouvernance efficace implique au contraire de nombreux acteurs internes, la responsabilité ne se délègue pas en bloc.",
    "Fait partie des attributs : c'est l'attribut n°7."
   ],
-  "source": "Module 2, diapo 6"
+  "source": ""
  },
  {
   "id": "m2-03",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Dans l'exemple d'exigences réglementaires présenté, que prévoit l'article 20.1 de NIS 2 concernant les organes de direction des entités essentielles et importantes ?",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Que prévoit l'article 20.1 de NIS2 concernant les organes de direction des entités essentielles et importantes ?",
   "options": [
    "Ils délèguent au RSSI l'approbation des mesures de gestion des risques et en sont ainsi déchargés.",
    "Ils approuvent les mesures de gestion des risques en matière de cybersécurité prévues à l'article 21, supervisent leur mise en œuvre et peuvent être tenus responsables en cas de violation.",
@@ -1712,20 +1711,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    1
   ],
-  "explanation": "L'article 20.1 (thème « Gouvernance », sujet « Implication des organes de direction ») impose que les organes de direction approuvent les mesures de gestion des risques prises pour se conformer à l'article 21, supervisent leur mise en œuvre et puissent être tenus responsables de la violation de cet article. Cela illustre que la cybergouvernance engage la direction.",
+  "explanation": "L'article 20.1 de NIS2, consacré à la gouvernance et à l'implication des organes de direction, impose que les organes de direction approuvent les mesures de gestion des risques prises pour se conformer à l'article 21, supervisent leur mise en œuvre et puissent être tenus responsables de la violation de cet article. Cela illustre que la cybergouvernance engage la direction.",
   "options_explanations": [
    "Faux : la responsabilité reste aux organes de direction, qui doivent eux-mêmes approuver et superviser.",
-   "Juste : c'est le contenu de l'article 20.1 reproduit sur la diapo.",
-   "Faux : l'article 20 reproduit sur la diapo ne mentionne aucune certification ; la durée de 3 ans correspond à la validité d'une certification ISO 27001 (diapo 14), sans lien avec l'article 20.",
+   "Juste : c'est le contenu de l'article 20.1 de NIS2.",
+   "Faux : l'article 20 ne mentionne aucune certification ; la durée de 3 ans correspond à la validité d'une certification ISO 27001, sans lien avec l'article 20.",
    "Faux : l'article exige une implication active (approbation et supervision), pas une simple information."
   ],
-  "source": "Module 2, diapo 7"
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 20.1"
  },
  {
   "id": "m2-04",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Que prévoit l'article 20.2 de NIS 2 en matière de formation ? Plusieurs réponses possibles.",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Que prévoit l'article 20.2 de NIS2 en matière de formation ? Plusieurs réponses possibles.",
   "options": [
    "Les membres des organes de direction des entités essentielles et importantes sont tenus de suivre une formation.",
    "Les entités sont encouragées à offrir régulièrement une formation similaire aux membres de leur personnel.",
@@ -1737,19 +1736,19 @@ window.QUIZ_QUESTIONS = [
    1,
    3
   ],
-  "explanation": "L'article 20.2 (« Formation des organes de direction ») oblige les membres des organes de direction à suivre une formation, et encourage les entités à proposer régulièrement une formation similaire au personnel. L'objectif est que chacun sache déterminer les risques et évaluer les pratiques de gestion des risques de cybersécurité ainsi que leur impact sur les services fournis.",
+  "explanation": "L'article 20.2 de NIS2 impose aux membres des organes de direction des entités essentielles et importantes de suivre une formation, et prévoit que les entités soient encouragées à proposer régulièrement une formation similaire à leur personnel. L'objectif est que chacun acquière des connaissances et compétences suffisantes pour déterminer les risques et évaluer les pratiques de gestion des risques de cybersécurité ainsi que leur impact sur les services fournis.",
   "options_explanations": [
    "Juste : c'est l'obligation principale de l'article 20.2.",
-   "Juste : pour le personnel, la formulation est une incitation (« ils encouragent ») et non une obligation, mais elle figure bien dans l'article.",
+   "Juste : pour le personnel, la formulation est une incitation (les États membres encouragent les entités à offrir cette formation) et non une obligation, mais elle figure bien dans l'article.",
    "Faux : l'article vise précisément les membres des organes de direction ; le RSSI n'est pas mentionné.",
-   "Juste : c'est la finalité de la formation telle que décrite sur la diapo."
+   "Juste : c'est la finalité de la formation telle que l'article 20.2 la décrit."
   ],
-  "source": "Module 2, diapo 7"
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 20.2"
  },
  {
   "id": "m2-05",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
   "question": "Une organisation analyse la probabilité et l'impact des menaces potentielles, puis décide de segmenter ses réseaux et de durcir ses politiques de contrôle d'accès. Elle souhaite pouvoir s'adapter rapidement aux évolutions du cyberespace. Quelle approche de cybergouvernance applique-t-elle ?",
   "options": [
    "La cybergouvernance basée sur la conformité",
@@ -1760,20 +1759,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "Le cours décrit la cybergouvernance basée sur les risques par l'évaluation proactive des risques (probabilité et impact), la planification de mesures de réduction (segmentation des réseaux, gestion des vulnérabilités, contrôle d'accès strict) et sa flexibilité face aux évolutions rapides du cyberespace. Le scénario reprend ces trois éléments.",
+  "explanation": "La cybergouvernance basée sur les risques se caractérise par l'évaluation proactive des risques (probabilité et impact), la planification de mesures de réduction (segmentation des réseaux, gestion des vulnérabilités, contrôle d'accès strict) et sa flexibilité face aux évolutions rapides du cyberespace. Le scénario reprend ces trois éléments.",
   "options_explanations": [
    "Faux : l'approche par la conformité est centrée sur le respect des lois et régulations (par exemple le RGPD), les audits et la responsabilité légale, pas sur l'analyse probabilité et impact.",
    "Faux : l'approche collaborative repose sur le partage d'information et les partenariats entre acteurs de l'écosystème, absents du scénario.",
-   "Faux : l'audit et le reporting sont une caractéristique de l'approche par la conformité, ce n'est pas l'un des trois types d'approche du cours.",
+   "Faux : l'audit et le reporting sont une caractéristique de l'approche par la conformité, ce n'est pas l'un des trois grands types d'approche (risques, conformité, collaborative).",
    "Juste : évaluation proactive, mesures de réduction et flexibilité sont les trois marqueurs de l'approche par les risques."
   ],
-  "source": "Module 2, diapo 9"
+  "source": ""
  },
  {
   "id": "m2-06",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Quelles caractéristiques relèvent de la cybergouvernance collaborative selon le cours ? Plusieurs réponses possibles.",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Quelles caractéristiques relèvent de la cybergouvernance collaborative ? Plusieurs réponses possibles.",
   "options": [
    "Le partage d'information entre gouvernements, entreprises et organisations de sécurité.",
    "L'engagement des parties prenantes, qui permet une gestion des menaces plus efficace et une prise de décision plus rapide en cas de crise.",
@@ -1785,43 +1784,43 @@ window.QUIZ_QUESTIONS = [
    1,
    2
   ],
-  "explanation": "La diapo attribue trois traits à l'approche collaborative : partage de l'information, engagement des parties prenantes et approche collective de la cybersécurité via des partenariats public-privé. Les audits et rapports réguliers relèvent de l'approche basée sur la conformité. Le cours précise que chaque approche peut être utilisée selon les objectifs, les risques et le contexte législatif.",
+  "explanation": "L'approche collaborative repose sur trois traits : partage de l'information, engagement des parties prenantes et approche collective de la cybersécurité via des partenariats public-privé. Les audits et rapports réguliers relèvent de l'approche basée sur la conformité. Chaque approche peut être utilisée selon les objectifs, les risques et le contexte législatif de l'organisation.",
   "options_explanations": [
    "Juste : c'est le premier point de l'approche collaborative.",
    "Juste : c'est le deuxième point de l'approche collaborative.",
-   "Juste : c'est l'« approche collective de la cybersécurité » décrite sur la diapo.",
+   "Juste : c'est l'approche collective de la cybersécurité, à l'échelle nationale ou internationale.",
    "Faux : audit et reporting caractérisent la cybergouvernance basée sur la conformité."
   ],
-  "source": "Module 2, diapo 9"
+  "source": ""
  },
  {
   "id": "m2-07",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
   "question": "Que signifie l'acronyme COBIT et quelle organisation l'a créé à l'origine ?",
   "options": [
    "Cybersecurity Objectives for Business and IT, créé par le NIST",
-   "Control Objectives for Information and Technology, créé par l'ISACA",
-   "Control Objectives for Information and Technology, créé par l'ISO",
+   "Control Objectives for Information and Related Technologies, créé par l'ISACA",
+   "Control Objectives for Information and Related Technologies, créé par l'ISO",
    "Common Baseline for IT, créé par l'ANSSI"
   ],
   "answers": [
    1
   ],
-  "explanation": "La diapo indique que COBIT signifie Control Objectives for Information and Technology et qu'il a été créé à l'origine par l'ISACA (Information Systems Audit and Control Association). Il aide surtout les responsables informatiques à mettre en œuvre des pratiques de gestion des risques liés à leurs processus informatiques, et reste le cadre de référence pour la gouvernance informatique.",
+  "explanation": "COBIT signifie Control Objectives for Information and Related Technologies (le développé est parfois abrégé en « Control Objectives for Information and Technology ») et a été créé à l'origine par l'ISACA (Information Systems Audit and Control Association). Il aide surtout les responsables informatiques à mettre en œuvre des pratiques de gestion des risques liés à leurs processus informatiques, et reste un cadre de référence pour la gouvernance informatique.",
   "options_explanations": [
    "Faux : le développé est inventé, et le NIST est à l'origine du Cybersecurity Framework, pas de COBIT.",
-   "Juste : développé et organisation conformes à la diapo.",
+   "Juste : développé et organisation exacts.",
    "Faux : le développé est correct, mais l'ISO publie la norme ISO 27001, pas COBIT.",
    "Faux : développé inventé ; l'ANSSI publie notamment la méthode EBIOS Risk Manager, pas COBIT."
   ],
-  "source": "Module 2, diapo 12"
+  "source": "ISACA, COBIT"
  },
  {
   "id": "m2-08",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Parmi ces propositions, laquelle ne fait pas partie des cinq piliers de COBIT présentés dans le cours ?",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Parmi ces propositions, laquelle ne fait pas partie des cinq principes de COBIT 5 ?",
   "options": [
    "Fusionner la gouvernance et la gestion en une seule fonction",
    "Couvrir l'entreprise de bout en bout",
@@ -1831,19 +1830,19 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "Les cinq piliers de COBIT sont : répondre aux besoins des parties prenantes, couvrir l'entreprise de bout en bout, appliquer un référentiel unique et intégré, faciliter une approche globale et distinguer la gouvernance de la gestion. Fusionner gouvernance et gestion contredit directement le cinquième pilier.",
+  "explanation": "Les cinq principes de COBIT 5 sont : répondre aux besoins des parties prenantes, couvrir l'entreprise de bout en bout, appliquer un référentiel unique et intégré, faciliter une approche globale et distinguer la gouvernance de la gestion. Fusionner gouvernance et gestion contredit directement le cinquième principe.",
   "options_explanations": [
-   "Ne fait pas partie des piliers : c'est la bonne réponse, COBIT demande au contraire de distinguer la gouvernance de la gestion.",
-   "Pilier de COBIT : il figure dans la liste de la diapo.",
-   "Pilier de COBIT : il figure dans la liste de la diapo.",
-   "Pilier de COBIT : la diapo précise qu'il s'agit de n'oublier aucun acteur de la chaîne."
+   "Ne fait pas partie des principes : c'est la bonne réponse, COBIT demande au contraire de distinguer la gouvernance de la gestion.",
+   "Principe de COBIT 5 : il s'agit de couvrir l'ensemble de l'entreprise, pas seulement la fonction informatique.",
+   "Principe de COBIT 5 : un référentiel unique qui intègre les autres normes et cadres.",
+   "Principe de COBIT 5 : il s'agit de n'oublier aucun acteur de la chaîne."
   ],
-  "source": "Module 2, diapo 12"
+  "source": "ISACA, COBIT 5, principes"
  },
  {
   "id": "m2-09",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
   "question": "Sur quelles fonctions repose le NIST Cybersecurity Framework (CSF) 2.0 ?",
   "options": [
    "Cinq fonctions : Identifier, Protéger, Détecter, Répondre, Récupérer",
@@ -1854,20 +1853,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "La diapo indique que le NIST CSF 2.0 repose sur six fonctions : Gouverner, Identifier, Protéger, Détecter, Répondre et Récupérer. Le cadre est destiné aux organisations de toutes tailles et de tous secteurs, et il ne prescrit pas comment atteindre les objectifs : il fournit des ressources en ligne pour choisir outils et pratiques.",
+  "explanation": "Le NIST CSF 2.0 repose sur six fonctions : Gouverner, Identifier, Protéger, Détecter, Répondre et Récupérer. Le cadre est destiné aux organisations de toutes tailles et de tous secteurs, et il ne prescrit pas comment atteindre les objectifs : il fournit des ressources en ligne pour choisir outils et pratiques.",
   "options_explanations": [
-   "Faux : il manque la fonction Gouverner, qui porte le total à six dans la version 2.0 présentée.",
+   "Faux : il manque la fonction Gouverner, ajoutée dans la version 2.0, qui porte le total à six.",
    "Faux : le nombre est correct, mais Planifier et Auditer ne sont pas des fonctions du CSF ; il manque Gouverner et Récupérer.",
    "Faux : cette liste évoque une roue d'amélioration continue de type PDCA, pas les fonctions du CSF.",
-   "Juste : ce sont les six fonctions citées sur la diapo."
+   "Juste : ce sont les six fonctions du CSF 2.0."
   ],
-  "source": "Module 2, diapo 13"
+  "source": "NIST CSF 2.0"
  },
  {
   "id": "m2-10",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Selon le cours, quelle est la durée de validité d'une certification ISO 27001 et comment est-elle suivie ?",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Quelle est la durée de validité d'une certification ISO 27001 et comment est-elle suivie ?",
   "options": [
    "1 an, renouvelée par un audit complet chaque année",
    "5 ans, sans contrôle intermédiaire",
@@ -1877,20 +1876,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "La diapo précise qu'une certification ISO 27001, délivrée après audit par un organisme certificateur accrédité, est valable 3 ans et qu'un audit de contrôle est effectué tous les ans. Elle peut être exigée pour accéder à certains contrats, par exemple pour un organisme payeur d'aides agricoles européennes.",
+  "explanation": "Une certification ISO 27001, délivrée après audit par un organisme certificateur accrédité, est valable 3 ans, avec un audit de contrôle (surveillance) chaque année. Elle peut être exigée pour accéder à certains contrats, par exemple pour un organisme payeur d'aides agricoles européennes.",
   "options_explanations": [
    "Faux : l'audit est bien annuel, mais il s'agit d'un audit de contrôle et la certification vaut 3 ans.",
    "Faux : la durée est de 3 ans et il existe un audit de contrôle annuel.",
-   "Juste : conforme à la diapo.",
+   "Juste : 3 ans de validité avec un audit de contrôle annuel.",
    "Faux : la certification a une durée limitée et fait l'objet d'audits de contrôle."
   ],
-  "source": "Module 2, diapo 14"
+  "source": "ISO/IEC 27001"
  },
  {
   "id": "m2-11",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Dans le cycle de mise en œuvre d'un SMSI ISO 27001:2022 présenté dans le cours, sur quelle norme s'appuie la première étape, l'évaluation des risques ?",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Dans le cycle de mise en œuvre d'un SMSI ISO 27001:2022, sur quelle norme s'appuie classiquement la première étape, l'évaluation des risques ?",
   "options": [
    "La méthode EBIOS Risk Manager de l'ANSSI",
    "La norme ISO 27005:2022",
@@ -1900,20 +1899,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    1
   ],
-  "explanation": "La diapo intitule la première étape « Évaluation des risques via l'ISO 27005:2022 » : identification des actifs critiques, analyse des menaces et vulnérabilités, évaluation de l'impact potentiel. Suivent la définition des politiques et procédures, la mise en œuvre des contrôles, le suivi et la surveillance, l'audit et l'évaluation, puis l'amélioration continue.",
+  "explanation": "La première étape est l'évaluation des risques via l'ISO 27005:2022 : identification des actifs critiques, analyse des menaces et vulnérabilités, évaluation de l'impact potentiel. Suivent la définition des politiques et procédures, la mise en œuvre des contrôles, le suivi et la surveillance, l'audit et l'évaluation, puis l'amélioration continue.",
   "options_explanations": [
-   "Faux ici : EBIOS RM est une méthode d'analyse de risques de l'ANSSI citée dans « Pour aller plus loin », mais ce n'est pas celle mentionnée dans le cycle du SMSI.",
-   "Juste : c'est la norme citée sur la diapo pour l'évaluation des risques.",
-   "Faux : le NIST CSF est un autre référentiel présenté séparément, il n'est pas cité dans le cycle du SMSI.",
+   "Faux ici : EBIOS RM est une méthode d'analyse de risques de l'ANSSI qui peut être utilisée, mais la norme de la famille ISO 27000 dédiée à la gestion des risques du SMSI est l'ISO 27005.",
+   "Juste : l'ISO 27005 est la norme de gestion des risques associée à l'ISO 27001.",
+   "Faux : le NIST CSF est un autre référentiel, distinct de la famille ISO 27000.",
    "Faux : COBIT est un référentiel de gouvernance informatique, pas l'outil d'évaluation des risques du SMSI."
   ],
-  "source": "Module 2, diapo 15 (et diapo 26 pour EBIOS RM)"
+  "source": "ISO/IEC 27001:2022 et ISO/IEC 27005:2022"
  },
  {
   "id": "m2-12",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Parmi ces listes, laquelle ne contient que des acteurs de la cybergouvernance présentés dans le cours ?",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Parmi ces listes, laquelle ne contient que des acteurs internes de la cybergouvernance ?",
   "options": [
    "Les Dirigeants, les Achats, la Direction Juridique, les Responsables de la Sûreté",
    "Les RSSI, la DSI, les agences de notation financière, les Métiers",
@@ -1923,20 +1922,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "La diapo liste neuf acteurs : les Dirigeants, les RSSI, les Responsables de la conformité, la DSI, la Direction Juridique, les Métiers, les Achats, les Responsables de la Sûreté et les Équipes Techniques. Le cours souligne que la gouvernance mobilise un nombre inédit d'acteurs autour de la cybersécurité et actionne des leviers jusque-là souvent inaccessibles.",
+  "explanation": "Les acteurs de la cybergouvernance sont : les Dirigeants, les RSSI, les Responsables de la conformité, la DSI, la Direction Juridique, les Métiers, les Achats, les Responsables de la Sûreté et les Équipes Techniques. La gouvernance mobilise un nombre inédit d'acteurs autour de la cybersécurité et actionne des leviers jusque-là souvent inaccessibles.",
   "options_explanations": [
-   "Juste : les quatre acteurs figurent sur la diapo. Les Achats et la Sûreté peuvent surprendre, mais ils sont bien cités.",
-   "Faux : les agences de notation financière ne sont pas citées.",
-   "Faux : les actionnaires minoritaires ne sont pas cités.",
-   "Faux : les fournisseurs de cloud ne figurent pas parmi les acteurs listés."
+   "Juste : les quatre sont des acteurs de la cybergouvernance. Les Achats et la Sûreté peuvent surprendre, mais ils en font bien partie.",
+   "Faux : les agences de notation financière sont externes et ne sont pas des acteurs de la cybergouvernance de l'organisation.",
+   "Faux : les actionnaires minoritaires ne sont pas des acteurs de la cybergouvernance.",
+   "Faux : les fournisseurs de cloud sont des tiers, pas des acteurs internes de la cybergouvernance."
   ],
-  "source": "Module 2, diapo 19"
+  "source": ""
  },
  {
   "id": "m2-13",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Dans le modèle des 3 lignes de défense présenté, à quelle ligne appartient la fonction « Gestion de la conformité » ?",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Dans le modèle des 3 lignes de défense appliqué à la cybersécurité, à quelle ligne appartient la fonction « Gestion de la conformité » ?",
   "options": [
    "À la 1re ligne, avec la cyberdéfense, l'IAM et la protection des données",
    "À la 3e ligne, avec l'audit de cybersécurité",
@@ -1946,20 +1945,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "La 2e ligne regroupe les fonctions de supervision et de gestion des risques liés à la cybersécurité : Management Cyber, Gestion de la conformité, Gestion des risques. La 1re ligne réunit les fonctions opérationnelles (cyberdéfense, sécurité applicative, sécurité des infras, IAM, protection des données), et la 3e ligne assure l'indépendance avec l'audit de cybersécurité. Sur le schéma, les trois lignes remontent vers les cadres supérieurs / dirigeants, et les 2e et 3e lignes remontent aussi directement au comité exécutif.",
+  "explanation": "La 2e ligne regroupe les fonctions de supervision et de gestion des risques liés à la cybersécurité : Management Cyber, Gestion de la conformité, Gestion des risques. La 1re ligne réunit les fonctions opérationnelles (cyberdéfense, sécurité applicative, sécurité des infras, IAM, protection des données), et la 3e ligne assure l'indépendance avec l'audit de cybersécurité. Les trois lignes rendent compte aux cadres supérieurs et dirigeants, et les 2e et 3e lignes remontent aussi directement au comité exécutif.",
   "options_explanations": [
    "Faux : la 1re ligne regroupe les fonctions de maîtrise et de gestion des opérations, la conformité n'en fait pas partie.",
    "Faux : la 3e ligne ne contient que l'audit de cybersécurité, qui assure l'indépendance ; la gestion de la conformité figure dans la 2e ligne.",
    "Faux : le comité exécutif est au sommet du modèle, mais la conformité est bien positionnée dans une ligne.",
-   "Juste : c'est la composition de la 2e ligne sur la diapo."
+   "Juste : la conformité fait partie de la 2e ligne, avec le Management Cyber et la gestion des risques."
   ],
-  "source": "Module 2, diapo 20"
+  "source": ""
  },
  {
   "id": "m2-14",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Dans l'exemple de répartition des responsabilités présenté, quelle fonction « possède et gère la politique et les normes de cybersécurité » ?",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Dans une organisation de la cybersécurité, quelle fonction apporte un point de vue indépendant sur la conformité et l'efficacité des contrôles internes, et présente les non-conformités à la direction générale ?",
   "options": [
    "Le RSSI / CISO",
    "Le Directeur ou la Directrice des opérations",
@@ -1967,22 +1966,22 @@ window.QUIZ_QUESTIONS = [
    "L'Architecte Sécurité"
   ],
   "answers": [
-   1
+   2
   ],
-  "explanation": "Selon la diapo, le Directeur ou la Directrice des opérations développe la stratégie, le budget et les besoins en ressources à présenter au RSSI, possède et gère la politique et les normes de cybersécurité et approuve les normes et procédures. Le RSSI / CISO, lui, approuve la politique de cybersécurité et présente la stratégie au comité de pilotage ou au conseil d'administration.",
+  "explanation": "L'auditeur ou l'auditrice maintient la méthodologie d'audit de la cybersécurité, apporte un regard indépendant sur la conformité et l'efficacité des contrôles internes et présente les non-conformités à la direction générale et au comité de pilotage. Cette indépendance correspond au rôle de la 3e ligne (audit) dans le modèle des trois lignes.",
   "options_explanations": [
-   "Faux, mais piège classique : le RSSI approuve la politique de cybersécurité, il n'en est pas le propriétaire dans cet exemple.",
-   "Juste : c'est la responsabilité attribuée au Directeur ou à la Directrice des opérations.",
-   "Faux : l'auditeur maintient la méthodologie d'audit et apporte un point de vue indépendant sur la conformité et l'efficacité des contrôles.",
-   "Faux : l'architecte sécurité possède le plan directeur de l'architecture de sécurité, pas la politique de cybersécurité."
+   "Faux : le RSSI approuve la politique de cybersécurité et présente la stratégie au comité de pilotage ou au conseil ; il pilote la sécurité et ne peut donc pas en être l'évaluateur indépendant.",
+   "Faux : la direction des opérations développe la stratégie et le budget cyber et gère la politique et les normes ; elle est partie prenante des contrôles qu'il s'agit d'évaluer.",
+   "Juste : l'indépendance de jugement sur la conformité et l'efficacité des contrôles est la mission propre de l'audit.",
+   "Faux : l'architecte sécurité possède et maintient le plan directeur de l'architecture de sécurité et conseille sur la conception, il n'évalue pas les contrôles de façon indépendante."
   ],
-  "source": "Module 2, diapo 21"
+  "source": "IIA, modèle des trois lignes (2020)"
  },
  {
   "id": "m2-15",
-  "category": "slides",
-  "theme": "Module 2 : définitions et mise en œuvre",
-  "question": "Dans une matrice RACI, que signifie la lettre A, et qui la porte pour l'activité « Gouvernance de la cybersécurité » dans l'exemple de RACI d'un SMSI ?",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Dans une matrice RACI, que signifie la lettre A, et qui la porte pour l'activité « Gouvernance de la cybersécurité » dans un RACI type de SMSI ?",
   "options": [
    "A = Approbateur (Accountable), « qui valide ? » ; elle est portée par la DG.",
    "A = Acteur, « qui exécute ? » ; elle est portée par le RSSI.",
@@ -1992,43 +1991,43 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "Le RACI distingue R (Réalisateur, « qui exécute ? »), A (Approbateur, « qui valide ? »), C (Consulté, « qui conseille ? ») et I (Informé, « qui doit être tenu au courant ? »). Dans l'exemple SMSI, pour la gouvernance de la cybersécurité, la DG est A, le RSSI est R, et la DSI, le DPO et les RH sont C et I. Le cours rappelle que le RACI se construit en trois étapes : identifier les parties prenantes, définir les activités, tâches et livrables, puis définir les rôles et responsabilités.",
+  "explanation": "Le RACI distingue R (Réalisateur, « qui exécute ? »), A (Approbateur, « qui valide ? »), C (Consulté, « qui conseille ? ») et I (Informé, « qui doit être tenu au courant ? »). Dans un RACI type de SMSI, pour la gouvernance de la cybersécurité, la DG est A, le RSSI est R, et la DSI, le DPO et les RH sont C et I. Un RACI se construit en trois étapes : identifier les parties prenantes, définir les activités, tâches et livrables, puis définir les rôles et responsabilités.",
   "options_explanations": [
-   "Juste : signification et attribution conformes aux diapos 23 et 25.",
+   "Juste : la DG valide (A), le RSSI réalise (R).",
    "Faux : « qui exécute ? » correspond à R (Réalisateur) ; le RSSI est bien R pour cette activité, mais pas A.",
    "Faux : la signification est correcte, mais pour cette activité le RSSI est Réalisateur (R) et c'est la DG qui valide (A).",
    "Faux : « qui conseille ? » correspond à C (Consulté), et le DPO est C et I pour cette activité."
   ],
-  "source": "Module 2, diapos 23 et 25"
+  "source": ""
  },
  {
   "id": "m3-01",
-  "category": "slides",
-  "theme": "Module 3 : LPM",
-  "question": "Selon la frise de contexte de la LPM, en quelle année les mesures de cybersécurité de la loi de programmation militaire sont-elles entrées en vigueur ?",
+  "category": "bases",
+  "theme": "LPM",
+  "question": "En quelle année a été adoptée la loi de programmation militaire qui a imposé des obligations de cybersécurité aux opérateurs d'importance vitale (OIV) ?",
   "options": [
+   "2006",
    "2013",
-   "2014",
-   "2016",
-   "2017"
+   "2015",
+   "2016"
   ],
   "answers": [
-   3
+   1
   ],
-  "explanation": "La frise « LPM - Contexte » distingue quatre étapes : adoption de la loi en 2013, définition des modalités d'application en 2014, lancement des groupes de travail en 2016 et entrée en vigueur des mesures de cybersécurité en 2017. Le texte est ensuite révisé périodiquement, la période en cours couvrant 2024 à 2030.",
+  "explanation": "C'est l'article 22 de la loi n° 2013-1168 du 18 décembre 2013 (LPM 2013) qui a créé les obligations de cybersécurité des OIV sur leurs systèmes d'information d'importance vitale. Le décret n° 2015-351 en a précisé l'application, puis des arrêtés sectoriels sont entrés en vigueur progressivement à partir de 2016. La LPM est ensuite révisée périodiquement, la période en cours couvrant 2024 à 2030.",
   "options_explanations": [
-   "Faux : 2013 correspond à l'adoption de la loi, pas à l'entrée en vigueur de ses mesures cyber.",
-   "Faux : 2014 correspond à la définition des modalités d'application de la LPM.",
-   "Faux : 2016 correspond au lancement des groupes de travail, étape préparatoire.",
-   "Juste : la frise indique 2017 pour l'entrée en vigueur des mesures de cybersécurité."
+   "Faux : 2006 correspond à l'arrêté fixant la liste des secteurs d'activité d'importance vitale, avant toute obligation cyber.",
+   "Juste : la LPM du 18 décembre 2013, par son article 22, a imposé ces obligations aux OIV.",
+   "Faux : 2015 est l'année du décret d'application n° 2015-351 sur la sécurité des SI des OIV, pas celle de la loi.",
+   "Faux : 2016 marque l'entrée en vigueur des premiers arrêtés sectoriels (santé, eau, alimentation, énergie, transports), pas l'adoption de la loi."
   ],
-  "source": "Module 3, diapo 5 (LPM - Contexte)"
+  "source": "Loi n° 2013-1168 du 18 décembre 2013 (LPM), art. 22 ; code de la défense, art. L. 1332-6-1 et suivants"
  },
  {
   "id": "m3-02",
-  "category": "slides",
-  "theme": "Module 3 : LPM",
-  "question": "Plusieurs réponses possibles. Quelles affirmations sur les opérateurs d'importance vitale (OIV) en France sont exactes d'après le cours ?",
+  "category": "bases",
+  "theme": "LPM",
+  "question": "Plusieurs réponses possibles. Quelles affirmations sur les opérateurs d'importance vitale (OIV) en France sont exactes ?",
   "options": [
    "On compte plus de 200 OIV, publics ou privés, dont les activités sont indispensables au bon fonctionnement de la Nation.",
    "La liste des OIV est gardée confidentielle pour des questions de sécurité nationale.",
@@ -2040,19 +2039,19 @@ window.QUIZ_QUESTIONS = [
    1,
    2
   ],
-  "explanation": "La diapo sur la protection des OIV indique plus de 200 opérateurs publics ou privés, 12 secteurs d'activité rattachés à un ministère coordonnateur et à une directive nationale de sécurité, et une liste gardée confidentielle. Une publication de la liste contredirait directement ce caractère confidentiel.",
+  "explanation": "On compte plus de 200 OIV, publics ou privés, répartis dans 12 secteurs d'activité d'importance vitale, chacun rattaché à un ministère coordonnateur et à une directive nationale de sécurité. La liste des OIV est gardée confidentielle ; une publication contredirait directement ce caractère confidentiel.",
   "options_explanations": [
-   "Juste : c'est la définition chiffrée donnée sur la diapo.",
-   "Juste : la diapo précise que la liste est confidentielle pour des raisons de sécurité nationale.",
+   "Juste : c'est la définition chiffrée des OIV dans le dispositif de sécurité des activités d'importance vitale (SAIV).",
+   "Juste : la liste est confidentielle pour des raisons de sécurité nationale.",
    "Juste : le dispositif SAIV s'appuie sur 12 secteurs, chacun avec un ministère coordonnateur et une directive nationale de sécurité.",
    "Faux : la liste n'est pas publique, elle est justement tenue confidentielle."
   ],
-  "source": "Module 3, diapo 6 (Protection des OIV en France)"
+  "source": "Code de la défense, art. L. 1332-1 et suivants (dispositif SAIV) ; SGDSN"
  },
  {
   "id": "m3-03",
-  "category": "slides",
-  "theme": "Module 3 : LPM",
+  "category": "bases",
+  "theme": "LPM",
   "question": "Parmi ces secteurs d'OIV, lequel appartient à la famille des « secteurs étatiques » ?",
   "options": [
    "Santé",
@@ -2063,19 +2062,19 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "La diapo répartit les secteurs en trois familles. Les secteurs étatiques regroupent les activités judiciaires, la recherche spatiale, les activités civiles de l'État et les activités militaires de l'État. La santé et la gestion de l'eau relèvent de la protection des citoyens, les finances de la vie économique et sociale de la Nation.",
+  "explanation": "Les 12 secteurs d'importance vitale se répartissent en trois familles. Les secteurs étatiques regroupent les activités judiciaires, la recherche spatiale, les activités civiles de l'État et les activités militaires de l'État. La santé et la gestion de l'eau relèvent de la protection des citoyens, les finances de la vie économique et sociale de la Nation.",
   "options_explanations": [
    "Faux : la santé est classée dans les secteurs de protection des citoyens.",
    "Faux : les finances relèvent des secteurs de la vie économique et sociale de la Nation, avec les transports, les communications, l'énergie et les industries.",
    "Juste : la recherche spatiale figure dans les secteurs étatiques.",
    "Faux : la gestion de l'eau est un secteur de protection des citoyens, avec la santé et l'alimentation."
   ],
-  "source": "Module 3, diapo 7 (Les secteurs des OIV en France)"
+  "source": "Arrêté du 2 juin 2006 fixant la liste des secteurs d'activités d'importance vitale ; SGDSN"
  },
  {
   "id": "m3-04",
-  "category": "slides",
-  "theme": "Module 3 : LPM",
+  "category": "bases",
+  "theme": "LPM",
   "question": "Dans les 20 règles applicables aux OIV, à quel domaine se rattachent la journalisation, la détection, les sondes qualifiées et la réaction (PRIS) ?",
   "options": [
    "Gouvernance",
@@ -2093,13 +2092,13 @@ window.QUIZ_QUESTIONS = [
    "Faux : la protection des systèmes (règles 11 à 19) couvre l'identification, l'authentification, les droits d'accès, le cloisonnement, le filtrage ou le durcissement.",
    "Juste : ces éléments sont listés sous la gestion des incidents de sécurité, règles 5 à 10."
   ],
-  "source": "Module 3, diapo 8 (Les obligations des OIV en France)"
+  "source": "Arrêtés sectoriels pris en application de l'art. L. 1332-6-1 du code de la défense (règles de sécurité des OIV)"
  },
  {
   "id": "m3-05",
-  "category": "slides",
-  "theme": "Module 3 : LPM",
-  "question": "Lequel de ces documents ne fait pas partie du dossier d'homologation d'un OIV présenté dans le cours ?",
+  "category": "bases",
+  "theme": "LPM",
+  "question": "Lequel de ces documents ne fait pas partie du dossier d'homologation des systèmes d'information d'importance vitale (SIIV) d'un OIV ?",
   "options": [
    "La PSSI et la stratégie d'homologation",
    "La déclaration UE de conformité et le marquage CE",
@@ -2116,13 +2115,13 @@ window.QUIZ_QUESTIONS = [
    "Faux : la liste des risques résiduels et la cartographie des SIIV sont toutes deux listées.",
    "Faux : le rapport de l'audit PASSI (configuration, architecture, organisationnel et physique) fait partie du dossier."
   ],
-  "source": "Module 3, diapo 9 (Cycle d'homologation des OIV) ; diapo 31 pour le CRA"
+  "source": "Arrêtés sectoriels OIV (règle relative à l'homologation des SIIV) ; Règlement (UE) 2024/2847 (CRA), art. 13 et 28"
  },
  {
   "id": "m3-06",
-  "category": "slides",
-  "theme": "Module 3 : réglementations",
-  "question": "Selon le tableau des réglementations européennes, quels textes ont été adoptés le même jour, le 14/12/2022 ?",
+  "category": "bases",
+  "theme": "Réglementations",
+  "question": "Quels textes européens ont été adoptés le même jour, le 14/12/2022 ?",
   "options": [
    "NIS2, REC et DORA",
    "NIS2, DSA et DMA",
@@ -2132,20 +2131,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "Le tableau indique la même date d'adoption, le 14/12/2022, pour NIS2, REC et DORA, regroupés sous l'enjeu « renforcement global de la cybersécurité et harmonisation des niveaux de sécurité au niveau européen ». NIS2 et REC entrent en application le 18/10/2024, DORA le 17/01/2025.",
+  "explanation": "NIS2, REC et DORA partagent la même date d'adoption, le 14/12/2022, et poursuivent un même enjeu : le renforcement global de la cybersécurité et l'harmonisation des niveaux de sécurité au niveau européen. NIS2 et REC entrent en application le 18/10/2024, DORA le 17/01/2025.",
   "options_explanations": [
    "Juste : ces trois textes partagent la date d'adoption du 14/12/2022.",
    "Faux : le DSA est adopté le 19/10/2022 et le DMA le 14/09/2022.",
    "Faux : le RGPD date du 27/04/2016 et la DSP2 du 25/11/2015.",
    "Faux : le Data Act est adopté le 13/12/2023 et le CRA le 23/10/2024 ; seul DORA date du 14/12/2022."
   ],
-  "source": "Module 3, diapo 10 (Tour d'horizon des réglementations européennes)"
+  "source": "Directive (UE) 2022/2555 (NIS2) ; Directive (UE) 2022/2557 (REC) ; Règlement (UE) 2022/2554 (DORA)"
  },
  {
   "id": "m3-07",
-  "category": "slides",
-  "theme": "Module 3 : NIS2",
-  "question": "Quel événement concernant la transposition de NIS2 en France est daté du 9 juillet 2026 dans le cours ?",
+  "category": "bases",
+  "theme": "NIS2",
+  "question": "Quel événement concernant la transposition de NIS2 en France est daté du 9 juillet 2026 ?",
   "options": [
    "Le dépôt du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
    "La saisine de la CJUE par la Commission européenne contre la France pour défaut de transposition, avec demande de sanctions financières",
@@ -2155,19 +2154,19 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    1
   ],
-  "explanation": "La frise « NIS2 en France » place au 9 juillet 2026 la saisine de la CJUE par la Commission européenne contre la France pour défaut de transposition de NIS2, avec demande de sanctions financières. La date limite de transposition pour tous les États membres était le 17 octobre 2024.",
+  "explanation": "Le 9 juillet 2026, la Commission européenne a saisi la CJUE contre la France pour défaut de transposition de NIS2, avec demande de sanctions financières. La date limite de transposition pour tous les États membres était le 17 octobre 2024.",
   "options_explanations": [
    "Faux : le projet de loi a été déposé le 15 octobre 2024.",
-   "Juste : c'est l'événement daté du 9 juillet 2026 sur la frise.",
+   "Juste : c'est l'événement daté du 9 juillet 2026.",
    "Faux : la publication du ReCyF par l'ANSSI est datée du 17 mars 2026.",
    "Faux : le vote solennel à l'Assemblée nationale est daté du 17 novembre 2026."
   ],
-  "source": "Module 3, diapo 15 (NIS2 en France)"
+  "source": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité ; Directive (UE) 2022/2555 (NIS2), art. 41"
  },
  {
   "id": "m3-08",
-  "category": "slides",
-  "theme": "Module 3 : NIS2",
+  "category": "bases",
+  "theme": "NIS2",
   "question": "Quelles directives européennes le projet de loi français relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité vise-t-il à transposer ?",
   "options": [
    "NIS2 uniquement",
@@ -2178,65 +2177,65 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    1
   ],
-  "explanation": "La diapo précise que l'objet du projet de loi est de transposer trois directives européennes du 14 décembre 2022 : la directive accompagnant le règlement DORA (directive (UE) 2022/2556), la directive NIS2 et la directive REC. Le CRA et l'AI Act sont des règlements, donc directement applicables et non transposés.",
+  "explanation": "Le projet de loi a pour objet de transposer trois directives européennes du 14 décembre 2022 : la directive accompagnant le règlement DORA (directive (UE) 2022/2556), la directive NIS2 et la directive REC. Le CRA et l'AI Act sont des règlements, donc directement applicables et non transposés.",
   "options_explanations": [
    "Faux : le projet de loi ne se limite pas à NIS2, il couvre trois directives.",
-   "Juste : c'est la formulation de la diapo ; il s'agit bien de trois directives distinctes adoptées le même jour.",
+   "Juste : il s'agit bien de trois directives distinctes adoptées le même jour.",
    "Faux : le RGPD n'est pas concerné par ce projet de loi.",
    "Faux : le CRA est un règlement directement applicable dans toute l'UE ; il n'a pas à être transposé, pas plus que l'AI Act."
   ],
-  "source": "Module 3, diapo 15 (NIS2 en France) ; diapo 25 pour la nature de règlement du CRA"
+  "source": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité ; Directives (UE) 2022/2555, 2022/2556 et 2022/2557"
  },
  {
   "id": "m3-09",
-  "category": "slides",
-  "theme": "Module 3 : NIS2",
+  "category": "bases",
+  "theme": "NIS2",
   "question": "Dans la gestion des incidents imposée par NIS2, quand le rapport final doit-il être remis au plus tard ?",
   "options": [
    "24 heures après la détection de l'incident",
-   "72 heures après la notification initiale",
-   "Un mois après la présentation de la notification initiale",
+   "72 heures après la prise de connaissance de l'incident",
+   "Un mois après la notification d'incident (celle des 72 heures)",
    "Six mois après la clôture de l'incident"
   ],
   "answers": [
    2
   ],
-  "explanation": "La diapo sur les obligations des entités décrit trois temps : la notification initiale de l'incident, un rapport intermédiaire avec les mises à jour pertinentes, puis un rapport final au plus tard un mois après la présentation de la notification initiale.",
+  "explanation": "L'article 23 §4 de NIS2 prévoit une alerte précoce sous 24 heures, une notification d'incident sous 72 heures, un rapport intermédiaire à la demande du CSIRT ou de l'autorité, puis un rapport final au plus tard un mois après la notification d'incident. Si l'incident est encore en cours à cette échéance, un rapport d'avancement est remis, puis le rapport final dans le mois qui suit la fin du traitement.",
   "options_explanations": [
-   "Faux : la diapo ne fixe pas 24 heures pour le rapport final ; dans le texte de NIS2, le délai de 24 heures correspond à l'alerte précoce, première étape du signalement.",
-   "Faux : 72 heures ne correspond pas au rapport final dans le cours.",
-   "Juste : le rapport final est dû au plus tard un mois après la notification initiale.",
-   "Faux : aucun délai de six mois n'est mentionné."
+   "Faux : le délai de 24 heures correspond à l'alerte précoce, première étape du signalement.",
+   "Faux : 72 heures est le délai de la notification d'incident, deuxième étape, pas celui du rapport final.",
+   "Juste : le rapport final est dû au plus tard un mois après la notification d'incident.",
+   "Faux : aucun délai de six mois n'est prévu par NIS2."
   ],
-  "source": "Module 3, diapo 18 (Quelles sont les obligations des entités ?)"
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 23"
  },
  {
   "id": "m3-10",
-  "category": "slides",
-  "theme": "Module 3 : NIS2",
-  "question": "Comment la directive NIS2 est-elle composée selon la diapo « Composants de la directive » ?",
+  "category": "bases",
+  "theme": "NIS2",
+  "question": "Comment la directive NIS2 (directive (UE) 2022/2555) est-elle structurée ?",
   "options": [
-   "1 directive, 9 chapitres, 46 articles, 3 annexes, 20 objectifs de sécurité",
-   "1 directive, 12 chapitres, 46 articles, 2 annexes, 23 objectifs de sécurité",
-   "1 règlement, 9 chapitres, 64 articles, 3 annexes, 20 objectifs de sécurité",
-   "1 directive, 9 chapitres, 46 articles, 3 annexes, 10 objectifs de sécurité"
+   "Une directive de 9 chapitres, 46 articles et 3 annexes",
+   "Une directive de 12 chapitres, 46 articles et 2 annexes",
+   "Un règlement de 9 chapitres, 64 articles et 3 annexes",
+   "Une directive de 9 chapitres, 46 articles et 1 annexe"
   ],
   "answers": [
    0
   ],
-  "explanation": "La diapo présente une directive commune comprenant 9 chapitres, 46 articles et 3 annexes, 20 objectifs de sécurité et 27 États membres, au service d'un seul objectif : un niveau commun élevé de cybersécurité à travers l'Union européenne.",
+  "explanation": "NIS2 est une directive de 9 chapitres, 46 articles et 3 annexes, qui s'adresse aux 27 États membres avec un seul objectif : un niveau commun élevé de cybersécurité dans l'Union. Les 20 objectifs de sécurité souvent associés à NIS2 en France ne figurent pas dans la directive : ils viennent du ReCyF, le référentiel de l'ANSSI.",
   "options_explanations": [
-   "Juste : ce sont exactement les chiffres de la diapo.",
-   "Faux : le nombre de chapitres, d'annexes et d'objectifs est erroné.",
+   "Juste : c'est la structure du texte.",
+   "Faux : le nombre de chapitres et d'annexes est erroné.",
    "Faux : NIS2 est une directive, pas un règlement, et elle compte 46 articles.",
-   "Faux : la diapo et le ReCyF comptent 20 objectifs de sécurité, pas 10."
+   "Faux : la directive compte 3 annexes : l'annexe I (secteurs hautement critiques), l'annexe II (autres secteurs critiques) et l'annexe III (tableau de correspondance)."
   ],
-  "source": "Module 3, diapo 17 (Présentation NIS2 : composants de la directive)"
+  "source": "Directive (UE) 2022/2555 (NIS2)"
  },
  {
   "id": "m3-11",
-  "category": "slides",
-  "theme": "Module 3 : NIS2",
+  "category": "bases",
+  "theme": "NIS2",
   "question": "Parmi ces objectifs de sécurité du ReCyF, lequel s'applique aux seules entités essentielles (EE) ?",
   "options": [
    "Audit de la sécurité des systèmes d'information",
@@ -2254,12 +2253,12 @@ window.QUIZ_QUESTIONS = [
    "Faux : la continuité et reprise d'activité (objectif 13) concerne toutes les entités.",
    "Faux : la gestion des identités et des accès (objectif 10) s'applique à toutes les entités."
   ],
-  "source": "Module 3, diapo 22 (Liste des objectifs de sécurité NIS2 issus de ReCyF)"
+  "source": "ANSSI, ReCyF (Référentiel Cyber France), objectifs de sécurité"
  },
  {
   "id": "m3-12",
-  "category": "slides",
-  "theme": "Module 3 : NIS2",
+  "category": "bases",
+  "theme": "NIS2",
   "question": "Parmi les parties prenantes de NIS2, laquelle soutient les États membres dans l'élaboration d'une stratégie nationale et d'indicateurs clés de performance pour l'évaluer ?",
   "options": [
    "Le Groupe de Coopération",
@@ -2270,23 +2269,23 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "Le tableau des parties prenantes attribue à l'ENISA le soutien aux États membres pour élaborer une stratégie nationale et des indicateurs clés de performance. Le Groupe de Coopération fournit des lignes directrices et facilite l'échange d'expériences, le CSIRT est informé des incidents importants.",
+  "explanation": "L'ENISA soutient les États membres pour élaborer une stratégie nationale de cybersécurité et des indicateurs clés de performance pour l'évaluer. Le Groupe de Coopération fournit des lignes directrices et facilite l'échange d'expériences, le CSIRT est informé des incidents importants.",
   "options_explanations": [
    "Faux : le Groupe de Coopération aide à fournir des lignes directrices et facilite le partage de recommandations ; il ne porte pas ce rôle d'appui à la stratégie et aux KPI.",
    "Faux : le CSIRT est l'autorité informée en cas d'incident de cybersécurité important.",
    "Faux : les entités essentielles sont responsables de la mise en œuvre des mesures de sécurité, pas du soutien aux États.",
-   "Juste : c'est le rôle attribué à l'ENISA sur la diapo."
+   "Juste : c'est le rôle attribué à l'ENISA."
   ],
-  "source": "Module 3, diapo 20 (Les parties-prenantes NIS2)"
+  "source": "Directive (UE) 2022/2555 (NIS2)"
  },
  {
   "id": "m3-13",
-  "category": "slides",
-  "theme": "Module 3 : comparaison NIS2 / CRA",
+  "category": "bases",
+  "theme": "Réglementations",
   "question": "Plusieurs réponses possibles. Quelles affirmations comparant NIS2 et le CRA sont exactes ?",
   "options": [
    "NIS2 est une directive qui doit être transposée, alors que le CRA est un règlement directement applicable dans toute l'UE.",
-   "NIS2 concerne plus de 400 000 entreprises en Europe couvrant 18 secteurs.",
+   "NIS2 couvre 18 secteurs d'activité : 11 secteurs hautement critiques (annexe I) et 7 autres secteurs critiques (annexe II).",
    "Pour un fabricant soumis aux deux textes, les obligations du CRA remplacent celles de NIS2.",
    "Le CRA s'appuie sur la surveillance du marché, les organismes notifiés et l'ENISA, tandis que NIS2 s'appuie sur les autorités nationales compétentes et les CSIRT."
   ],
@@ -2295,20 +2294,20 @@ window.QUIZ_QUESTIONS = [
    1,
    3
   ],
-  "explanation": "La diapo résume : NIS2 régit l'entité, le CRA régit le produit. Les deux textes partagent des objectifs (gestion des risques, gestion des vulnérabilités, signalement, chaîne d'approvisionnement), mais leurs obligations se cumulent sans s'annuler. Les instruments et les autorités diffèrent.",
+  "explanation": "NIS2 régit l'entité, le CRA régit le produit. Les deux textes partagent des objectifs (gestion des risques, gestion des vulnérabilités, signalement, chaîne d'approvisionnement), mais leurs obligations se cumulent sans s'annuler. Les instruments et les autorités diffèrent.",
   "options_explanations": [
-   "Juste : c'est la ligne « Instrument » de la comparaison.",
-   "Juste : c'est la ligne « Qui ? » côté NIS2.",
-   "Faux : la diapo insiste sur le fait que les obligations se cumulent sans s'annuler.",
-   "Juste : c'est la ligne « Autorité » pour chacun des deux textes."
+   "Juste : NIS2 est une directive à transposer, le CRA un règlement d'application directe.",
+   "Juste : les annexes I et II de NIS2 listent 11 et 7 secteurs, soit 18 au total.",
+   "Faux : les obligations des deux textes se cumulent sans s'annuler.",
+   "Juste : ce sont les autorités respectives de chacun des deux textes."
   ],
-  "source": "Module 3, diapo 25 (NIS 2 régit l'entité, le CRA régit le produit)"
+  "source": "Directive (UE) 2022/2555 (NIS2), annexes I et II ; Règlement (UE) 2024/2847 (CRA)"
  },
  {
   "id": "m3-14",
-  "category": "slides",
-  "theme": "Module 3 : CRA",
-  "question": "Selon le calendrier du CRA, à partir de quelle date s'appliquent les obligations de signalement des vulnérabilités activement exploitées et des incidents graves ?",
+  "category": "bases",
+  "theme": "CRA",
+  "question": "À partir de quelle date s'appliquent les obligations du CRA relatives au signalement des vulnérabilités activement exploitées et des incidents graves ?",
   "options": [
    "10 décembre 2024",
    "11 juin 2026",
@@ -2318,19 +2317,19 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "La frise du CRA place les obligations de signalement au 11 septembre 2026, avant la date limite générale de mise en conformité fixée au 11 décembre 2027. Le règlement est entré en vigueur le 10 décembre 2024 et la notification des organismes d'évaluation de la conformité intervient le 11 juin 2026.",
+  "explanation": "L'article 71 du CRA fixe l'application des obligations de signalement (art. 14) au 11 septembre 2026, avant la date d'application générale du 11 décembre 2027. Le règlement est entré en vigueur le 10 décembre 2024 et les dispositions sur la notification des organismes d'évaluation de la conformité s'appliquent depuis le 11 juin 2026.",
   "options_explanations": [
    "Faux : le 10 décembre 2024 est la date d'entrée en vigueur du règlement, pas celle des obligations de signalement.",
    "Faux : le 11 juin 2026 correspond à la notification des organismes d'évaluation de la conformité.",
-   "Juste : c'est la date des obligations de signalement sur la frise.",
+   "Juste : c'est la date d'application de l'article 14.",
    "Faux : le 11 décembre 2027 est la date limite de mise en conformité pour l'ensemble des autres exigences."
   ],
-  "source": "Module 3, diapo 27 (Synthèse CRA : historique et futures échéances)"
+  "source": "Règlement (UE) 2024/2847 (CRA), art. 71"
  },
  {
   "id": "m3-15",
-  "category": "slides",
-  "theme": "Module 3 : CRA",
+  "category": "bases",
+  "theme": "CRA",
   "question": "Au titre du CRA, pendant combien de temps le fabricant doit-il gérer les vulnérabilités d'un produit et maintenir disponible chaque mise à jour de sécurité ?",
   "options": [
    "Gérer les vulnérabilités pendant au moins 2 ans et maintenir les mises à jour 5 ans",
@@ -2341,19 +2340,19 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    1
   ],
-  "explanation": "La diapo sur le fabricant (art. 13, § 8 et 9) indique une gestion des vulnérabilités pendant au moins 5 ans, sauf durée d'utilisation prévue plus courte, et le maintien de chaque mise à jour de sécurité pendant au moins 10 ans. La date de fin de période d'assistance doit être communiquée au moment de l'achat.",
+  "explanation": "L'article 13 du CRA (§ 8 et 9) impose une gestion des vulnérabilités pendant au moins 5 ans, sauf durée d'utilisation prévue plus courte, et le maintien de chaque mise à jour de sécurité pendant au moins 10 ans ou pendant le reste de la période d'assistance si elle est plus longue. La date de fin de période d'assistance doit être communiquée au moment de l'achat.",
   "options_explanations": [
    "Faux : les deux durées sont sous-estimées.",
    "Juste : 5 ans minimum pour la période d'assistance et 10 ans pour la disponibilité des mises à jour.",
    "Faux : les durées sont inversées.",
    "Faux : le CRA fixe bien une durée minimale de 5 ans, avec une exception si la durée d'utilisation prévue est plus courte."
   ],
-  "source": "Module 3, diapo 31 (Fabricant : le rôle central)"
+  "source": "Règlement (UE) 2024/2847 (CRA), art. 13, § 8, 9 et 19"
  },
  {
   "id": "m3-16",
-  "category": "slides",
-  "theme": "Module 3 : CRA",
+  "category": "bases",
+  "theme": "CRA",
   "question": "À qui le fabricant doit-il notifier les vulnérabilités activement exploitées et les incidents graves au titre de l'article 14 du CRA ?",
   "options": [
    "Au CSIRT désigné comme coordinateur et à l'ENISA, en informant les utilisateurs concernés",
@@ -2364,19 +2363,19 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "La diapo sur le fabricant précise, pour le signalement (art. 14), une notification au CSIRT désigné comme coordinateur et à l'ENISA, ainsi que l'information des utilisateurs concernés. Le cours mentionne aussi une capacité de signalement 24 h / 72 h à prévoir côté PSIRT.",
+  "explanation": "L'article 14 du CRA prévoit une notification au CSIRT désigné comme coordinateur et à l'ENISA, via la plateforme unique de signalement, ainsi que l'information des utilisateurs concernés. Le fabricant doit donc disposer d'une capacité de signalement rapide : alerte précoce sous 24 heures, puis notification sous 72 heures.",
   "options_explanations": [
-   "Juste : c'est la formulation de la diapo pour l'article 14.",
+   "Juste : ce sont les destinataires prévus par l'article 14.",
    "Faux : l'organisme notifié intervient dans l'évaluation de la conformité, pas comme destinataire des signalements.",
    "Faux : c'est l'inverse, le distributeur informe le fabricant des vulnérabilités ; le fabricant reste responsable de la notification.",
    "Faux : la CNIL et le DPO relèvent de la protection des données personnelles (RGPD), pas du signalement CRA."
   ],
-  "source": "Module 3, diapo 31 (Fabricant : le rôle central) ; diapo 35 pour le 24 h / 72 h"
+  "source": "Règlement (UE) 2024/2847 (CRA), art. 14"
  },
  {
   "id": "m3-17",
-  "category": "slides",
-  "theme": "Module 3 : CRA",
+  "category": "bases",
+  "theme": "CRA",
   "question": "Quel est le plafond des amendes administratives prévues par le CRA en cas de non-respect des exigences essentielles (art. 13 et 14) ?",
   "options": [
    "Jusqu'à 10 M EUR ou 2 % du chiffre d'affaires annuel mondial",
@@ -2387,19 +2386,19 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    1
   ],
-  "explanation": "La diapo des sanctions distingue trois cas. Le non-respect des exigences essentielles (art. 13 et 14) peut entraîner jusqu'à 15 M EUR ou 2,5 % du chiffre d'affaires annuel mondial. Les manquements aux obligations liées au cycle de vie du produit et aux demandes des autorités sont plafonnés, selon la diapo, à 10 M EUR ou 2 %. Écart avec le texte officiel : l'article 64 du CRA plafonne la fourniture d'informations inexactes, incomplètes ou trompeuses aux autorités et organismes notifiés à 5 M EUR ou 1 %, et non 10 M EUR ou 2 %. Ce point ne change pas la réponse à la question, qui porte sur les exigences essentielles.",
+  "explanation": "L'article 64 du CRA distingue trois plafonds. Le non-respect des exigences essentielles et des obligations des articles 13 et 14 peut entraîner jusqu'à 15 M EUR ou 2,5 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu. Les autres obligations du règlement sont plafonnées à 10 M EUR ou 2 %, et la fourniture d'informations inexactes, incomplètes ou trompeuses aux organismes notifiés ou aux autorités à 5 M EUR ou 1 %.",
   "options_explanations": [
-   "Faux : selon la diapo, ce plafond vise les obligations de cycle de vie du produit et les réponses aux demandes des autorités, pas les exigences essentielles.",
-   "Juste : c'est le plafond indiqué pour les exigences essentielles.",
-   "Faux : ces montants ne figurent pas dans la diapo du CRA ; c'est une confusion classique avec d'autres textes.",
-   "Faux : ce plafond ne concerne pas les exigences essentielles. La diapo ne le mentionne pas, mais l'article 64 du CRA l'applique à la fourniture d'informations inexactes ou trompeuses aux autorités."
+   "Faux : ce plafond (art. 64, § 3) vise les autres obligations du règlement, notamment celles des importateurs et distributeurs, pas les exigences essentielles.",
+   "Juste : c'est le plafond de l'article 64, § 2 pour les exigences essentielles et les articles 13 et 14.",
+   "Faux : ces montants ne figurent pas dans le CRA ; c'est une confusion classique avec le RGPD.",
+   "Faux : ce plafond (art. 64, § 4) vise la fourniture d'informations inexactes, incomplètes ou trompeuses aux organismes notifiés ou aux autorités."
   ],
-  "source": "Module 3, diapo 34 (Obligations et sanctions en cas de non-conformité)"
+  "source": "Règlement (UE) 2024/2847 (CRA), art. 64"
  },
  {
   "id": "m3-18",
-  "category": "slides",
-  "theme": "Module 3 : CRA",
+  "category": "bases",
+  "theme": "CRA",
   "question": "Une entreprise française achète des caméras connectées à un fabricant européen et les revend sur le marché de l'Union sous sa propre marque, sans autre modification. Quel rôle le CRA lui attribue-t-il pour ce produit ?",
   "options": [
    "Distributeur, car elle n'altère pas les propriétés du produit",
@@ -2410,42 +2409,42 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "Selon la diapo « Quel est mon rôle ? », un importateur ou un distributeur qui met un produit sur le marché sous son propre nom ou sa propre marque, ou qui y apporte une modification substantielle, est considéré comme un fabricant (art. 21). Le rôle s'apprécie produit par produit, et le fabricant supporte les obligations les plus étendues.",
+  "explanation": "Un importateur ou un distributeur qui met un produit sur le marché sous son propre nom ou sa propre marque, ou qui y apporte une modification substantielle, est considéré comme un fabricant (art. 21 du CRA). Le rôle s'apprécie produit par produit, et le fabricant supporte les obligations les plus étendues.",
   "options_explanations": [
    "Faux : sans le changement de marque elle serait distributeur, mais la commercialisation sous sa propre marque la requalifie en fabricant.",
    "Faux : le mandataire agit sur mandat écrit du fabricant pour des tâches déterminées ; ce n'est pas le cas ici.",
    "Juste : c'est la règle de requalification en fabricant de l'article 21.",
    "Faux : l'intendant de logiciels ouverts est une personne morale qui soutient le développement de logiciels libres destinés à des activités commerciales, ce qui ne correspond pas à la situation."
   ],
-  "source": "Module 3, diapo 33 (Quel est mon rôle ?) ; diapo 30 (Opérateurs économiques définis par le CRA)"
+  "source": "Règlement (UE) 2024/2847 (CRA), art. 3 et 21"
  },
  {
   "id": "dora-01",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
-  "question": "Quel est l'objectif principal du règlement DORA tel que présenté dans la vidéo ?",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Quel est l'objectif principal du règlement DORA ?",
   "options": [
    "Protéger les données personnelles des clients des banques et des assurances",
-   "Établir des règles harmonisées au niveau européen pour garantir la résilience opérationnelle du secteur financier face aux cyberattaques",
+   "Établir des règles harmonisées au niveau européen pour garantir la résilience opérationnelle numérique du secteur financier face aux cyberattaques et aux perturbations liées aux TIC",
    "Imposer une certification de cybersécurité à tous les produits numériques vendus dans l'Union européenne",
    "Remplacer la directive NIS pour l'ensemble des opérateurs de services essentiels"
   ],
   "answers": [
    1
   ],
-  "explanation": "La diapositive de présentation générale place au centre l'objectif de DORA : établir des réglementations harmonisées au niveau européen afin d'assurer la résilience opérationnelle face aux cyberattaques. Le texte vise à traiter de manière cohérente les risques numériques de toutes les entités financières.",
+  "explanation": "DORA (Digital Operational Resilience Act) établit des exigences uniformes au niveau européen afin d'assurer la résilience opérationnelle numérique des entités financières face aux cyberattaques et aux perturbations liées aux TIC. Le texte traite de manière cohérente les risques numériques de toutes les entités financières et de leurs prestataires TIC.",
   "options_explanations": [
    "Faux : la protection des données personnelles relève du RGPD, pas de DORA, même si les entités financières traitent des données clients.",
-   "Juste : c'est le message central de la diapositive « DORA regulation overview » (harmonisation européenne et résilience opérationnelle face aux cyberattaques).",
+   "Juste : c'est l'objet même du règlement (harmonisation européenne et résilience opérationnelle numérique du secteur financier).",
    "Faux : DORA ne certifie pas des produits, il encadre la gestion des risques TIC des entités financières et de leurs prestataires.",
-   "Faux : DORA est un texte sectoriel propre à la finance ; il ne remplace pas NIS pour tous les secteurs."
+   "Faux : DORA est un texte sectoriel propre à la finance ; il ne remplace pas NIS pour tous les secteurs, il constitue pour les entités financières un acte sectoriel spécifique au sens de NIS2."
   ],
-  "source": "Vidéo DORA, vers 03:00"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 1"
  },
  {
   "id": "dora-02",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
+  "category": "bases",
+  "theme": "DORA",
   "question": "Quelle est la nature juridique de DORA et quelle est sa référence ?",
   "options": [
    "Une directive (UE) 2022/2554 qui doit être transposée en droit français",
@@ -2456,44 +2455,44 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "La diapositive de présentation indique « Digital Operational Resilience Act (Regulation (EU) 2022/2554) ». La frise chronologique précise que le texte s'applique en droit français sans transposition, ce qui est le propre d'un règlement européen, d'application directe.",
+  "explanation": "Le Digital Operational Resilience Act est le règlement (UE) 2022/2554. Comme tout règlement européen, il est obligatoire dans tous ses éléments et directement applicable dans chaque État membre, donc en droit français sans transposition.",
   "options_explanations": [
-   "Faux : le numéro est le bon, mais DORA est un règlement et non une directive ; il ne nécessite donc pas de transposition.",
+   "Faux : le numéro est le bon, mais DORA est un règlement et non une directive ; il ne nécessite donc pas de transposition. Il est accompagné d'une directive (UE) 2022/2556 qui modifie des directives sectorielles existantes.",
    "Faux : DORA est un texte législatif contraignant de l'Union, assorti de sanctions possibles, pas une simple recommandation.",
    "Faux : 2016/679 est la référence du RGPD ; DORA vise le secteur financier, pas tous les secteurs.",
-   "Juste : la vidéo cite le règlement (UE) 2022/2554 et précise une entrée en vigueur en droit français sans transposition."
+   "Juste : DORA est le règlement (UE) 2022/2554, d'application directe sans transposition."
   ],
-  "source": "Vidéo DORA, vers 00:45 (frise) et vers 03:00 (présentation générale)"
+  "source": "Règlement (UE) 2022/2554 (DORA)"
  },
  {
   "id": "dora-03",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
-  "question": "Qui entre dans le périmètre de DORA d'après la vidéo ? Plusieurs réponses possibles.",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Qui entre dans le périmètre de DORA ? Plusieurs réponses possibles.",
   "options": [
-   "Tous les opérateurs du secteur financier",
+   "Les entités financières : établissements de crédit, entreprises d'assurance, entreprises d'investissement, établissements de paiement, etc.",
    "Uniquement les banques d'importance systémique supervisées par la BCE",
-   "Les prestataires tiers de services TIC de ces opérateurs, comme les fournisseurs de cloud, de logiciels, d'analyse de données et de centres de données",
+   "Les prestataires tiers de services TIC de ces entités, comme les fournisseurs de cloud, de logiciels, d'analyse de données et de centres de données",
    "Tous les opérateurs d'importance vitale, quel que soit leur secteur d'activité"
   ],
   "answers": [
    0,
    2
   ],
-  "explanation": "La diapositive de présentation liste deux populations concernées : tous les opérateurs du secteur financier et leurs prestataires tiers de services (cloud, logiciels, analyse de données, data centers). DORA est donc large dans la finance, mais il reste sectoriel.",
+  "explanation": "L'article 2 de DORA vise deux populations : une vingtaine de catégories d'entités financières (banques, assurances, entreprises d'investissement, prestataires de paiement, prestataires de crypto-actifs, etc.) et les prestataires tiers de services TIC (cloud, logiciels, analyse de données, centres de données). DORA est donc large dans la finance, mais il reste sectoriel.",
   "options_explanations": [
-   "Juste : la diapositive mentionne « All operators in the financial sector ».",
-   "Faux : DORA ne se limite pas aux grandes banques systémiques ; il couvre toutes les entités financières.",
-   "Juste : les prestataires tiers de services TIC (cloud, logiciels, analyse de données, data centers) sont explicitement cités.",
+   "Juste : les entités financières listées à l'article 2 constituent le cœur du périmètre.",
+   "Faux : DORA ne se limite pas aux grandes banques systémiques ; il couvre l'ensemble des catégories d'entités financières, avec un principe de proportionnalité.",
+   "Juste : les prestataires tiers de services TIC sont dans le champ, et les plus critiques font l'objet d'une supervision directe par les autorités européennes de surveillance.",
    "Faux : la notion d'opérateur d'importance vitale relève de la LPM et du dispositif français SAIV, pas du périmètre de DORA, qui reste centré sur la finance."
   ],
-  "source": "Vidéo DORA, vers 03:00"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 2"
  },
  {
   "id": "dora-04",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
-  "question": "Quels sont les quatre piliers de DORA présentés dans la vidéo ?",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Quels sont les quatre grands domaines d'exigences de DORA applicables aux entités financières (hors partage d'informations) ?",
   "options": [
    "Gestion des risques TIC, gestion des incidents liés aux TIC, tests de résilience opérationnelle numérique, gestion des risques liés aux prestataires tiers TIC",
    "Gestion des risques TIC, protection des données personnelles, certification des produits, gestion des risques liés aux tiers",
@@ -2503,20 +2502,20 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "Les diapositives « DORA structure and governance model » et « DORA main pillars » présentent quatre piliers : ICT Risk Management, ICT Incident Management, Operational Resilience Testing et Third Party Risk Management. Ce sont aussi les quatre domaines d'harmonisation cités sur la diapositive de présentation.",
+  "explanation": "DORA s'organise autour de quatre grands piliers : gestion des risques TIC (chapitre II), gestion, classification et notification des incidents liés aux TIC (chapitre III), tests de résilience opérationnelle numérique (chapitre IV) et gestion des risques liés aux prestataires tiers de services TIC (chapitre V). Le partage d'informations sur les cybermenaces (chapitre VI, art. 45), facultatif, est souvent présenté comme un cinquième pilier.",
   "options_explanations": [
-   "Juste : ce sont les quatre piliers, posés sous le toit du modèle de gouvernance.",
+   "Juste : ce sont les quatre piliers d'exigences, encadrés par la gouvernance de l'entité.",
    "Faux : la protection des données personnelles et la certification des produits ne sont pas des piliers de DORA.",
-   "Faux : ce sont les quatre volets de la cybersécurité de la diapositive sur la valorisation de la gouvernance, pas les piliers de DORA.",
-   "Faux : ces fonctions rappellent le NIST CSF ; dans DORA, identification, protection, détection et réponse sont des articles du seul pilier de gestion des risques TIC (articles 7 à 10 sur la diapositive)."
+   "Faux : ce sont les quatre volets des recommandations de la TCFD sur l'information climatique, pas les piliers de DORA.",
+   "Faux : ces fonctions rappellent le NIST CSF ; dans DORA, identification, protection et prévention, détection, réponse et rétablissement sont des articles du seul pilier de gestion des risques TIC (articles 8 à 11)."
   ],
-  "source": "Vidéo DORA, vers 05:15 et vers 06:15"
+  "source": "Règlement (UE) 2022/2554 (DORA), chapitres II à VI"
  },
  {
   "id": "dora-05",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
-  "question": "Sur la diapositive des articles, les articles 15 à 20 (processus de gestion des incidents, classification, notification des incidents majeurs, retour des autorités) relèvent de quel pilier ?",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Dans le règlement (UE) 2022/2554, les articles 17 à 23 (processus de gestion des incidents, classification, notification des incidents majeurs, retour d'information des autorités) relèvent de quel pilier ?",
   "options": [
    "Gestion des risques TIC",
    "Tests de résilience opérationnelle numérique",
@@ -2526,22 +2525,22 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    2
   ],
-  "explanation": "Sur la diapositive des articles, la colonne « ICT Incident Mgmt » regroupe les articles 15 à 20 : processus de gestion des incidents, classification (16), notification des incidents majeurs (17), harmonisation des contenus et modèles (18), centralisation de la notification (19) et retour des autorités de supervision (20). Attention : la diapositive reprend la numérotation de la proposition de 2020 ; dans le texte final du règlement (UE) 2022/2554, ces dispositions sont les articles 17 à 23.",
+  "explanation": "Le chapitre III de DORA regroupe les articles 17 à 23 : processus de gestion des incidents liés aux TIC (17), classification des incidents et des cybermenaces (18), notification des incidents majeurs (19), harmonisation des contenus et modèles de notification (20), centralisation de la notification (21), retour d'information des autorités de surveillance (22) et incidents opérationnels ou de sécurité liés aux paiements (23).",
   "options_explanations": [
-   "Faux : sur la diapositive, la gestion des risques TIC couvre les articles 4 à 14 (gouvernance, cadre, identification, protection, détection, réponse, sauvegarde, etc.).",
-   "Faux : sur la diapositive, les tests de résilience couvrent les articles 21 à 24.",
-   "Juste : sur la diapositive, les articles 15 à 20 forment le pilier gestion des incidents liés aux TIC.",
-   "Faux : sur la diapositive, le risque lié aux tiers couvre les articles 25 à 39."
+   "Faux : la gestion des risques TIC couvre les articles 5 à 16 (gouvernance, cadre, identification, protection, détection, réponse, sauvegarde, etc.).",
+   "Faux : les tests de résilience opérationnelle numérique couvrent les articles 24 à 27.",
+   "Juste : les articles 17 à 23 forment le pilier gestion des incidents liés aux TIC.",
+   "Faux : le risque lié aux prestataires tiers TIC couvre les articles 28 à 44."
   ],
-  "source": "Vidéo DORA, vers 06:15"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 17 à 23"
  },
  {
   "id": "dora-06",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
-  "question": "Selon la diapositive des articles, que prévoit l'article 23 de DORA ?",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Que prévoit l'article 26 du règlement DORA ?",
   "options": [
-   "Des tests avancés des outils, systèmes et processus TIC fondés sur des tests de pénétration guidés par la menace (TLPT)",
+   "Des tests avancés des outils, systèmes et processus TIC au moyen de tests de pénétration fondés sur la menace (TLPT)",
    "La désignation des prestataires tiers de services TIC critiques",
    "Les exigences applicables aux testeurs",
    "La notification des incidents majeurs liés aux TIC"
@@ -2549,89 +2548,89 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "Dans le pilier « Operational Resilience Testing » (articles 21 à 24), l'article 23 porte sur les tests avancés fondés sur des tests de pénétration guidés par la menace (threat led penetration testing). L'article 21 fixe les exigences générales, l'article 22 les tests des outils et systèmes, l'article 24 les exigences pour les testeurs. Attention : la diapositive reprend la numérotation de la proposition de 2020 ; dans le texte final du règlement (UE) 2022/2554, les tests de pénétration fondés sur la menace (TLPT) figurent à l'article 26.",
+  "explanation": "Dans le pilier tests de résilience opérationnelle numérique (articles 24 à 27), l'article 26 porte sur les tests avancés au moyen de tests de pénétration fondés sur la menace (threat led penetration testing, TLPT), au moins tous les trois ans pour les entités concernées. L'article 24 fixe les exigences générales, l'article 25 les tests des outils et systèmes TIC, l'article 27 les exigences applicables aux testeurs.",
   "options_explanations": [
-   "Juste : c'est l'intitulé de l'article 23 sur la diapositive.",
-   "Faux : sur la diapositive, la désignation des prestataires TIC critiques relève de l'article 28, dans le pilier risque lié aux tiers.",
-   "Faux : proche, mais sur la diapositive c'est l'article 24, qui suit l'article 23 dans le même pilier.",
-   "Faux : sur la diapositive, la notification des incidents majeurs est l'article 17, dans le pilier gestion des incidents."
+   "Juste : c'est l'objet de l'article 26.",
+   "Faux : la désignation des prestataires TIC critiques relève de l'article 31, dans le pilier risque lié aux tiers.",
+   "Faux : proche, mais c'est l'article 27, qui suit l'article 26 dans le même pilier.",
+   "Faux : la notification des incidents majeurs est l'article 19, dans le pilier gestion des incidents."
   ],
-  "source": "Vidéo DORA, vers 06:15"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 24 à 27"
  },
  {
   "id": "dora-07",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
-  "question": "Sur la diapositive des articles, quelle série d'articles est la plus longue et à quel pilier correspond-elle ?",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Dans le règlement (UE) 2022/2554, quelle série d'articles est la plus longue et à quel pilier correspond-elle ?",
   "options": [
-   "Articles 4 à 14, gestion des risques TIC",
-   "Articles 25 à 39, gestion des risques liés aux prestataires tiers TIC, incluant le cadre de supervision et le superviseur principal (Lead Overseer)",
-   "Articles 21 à 24, tests de résilience opérationnelle numérique",
-   "Articles 15 à 20, gestion des incidents liés aux TIC"
+   "Articles 5 à 16, gestion des risques TIC",
+   "Articles 28 à 44, gestion des risques liés aux prestataires tiers TIC, incluant le cadre de supervision et le superviseur principal (Lead Overseer)",
+   "Articles 24 à 27, tests de résilience opérationnelle numérique",
+   "Articles 17 à 23, gestion des incidents liés aux TIC"
   ],
   "answers": [
    1
   ],
-  "explanation": "Le pilier risque lié aux tiers regroupe 15 articles (25 à 39) : principes généraux, risque de concentration, clauses contractuelles clés, désignation des prestataires critiques, cadre de supervision, tâches et pouvoirs du superviseur principal, inspections sur place, frais de supervision et coopération internationale. Attention : la diapositive reprend la numérotation de la proposition de 2020 ; dans le texte final du règlement (UE) 2022/2554, ce pilier couvre les articles 28 à 44 et reste le plus long.",
+  "explanation": "Le pilier risque lié aux tiers regroupe 17 articles (28 à 44) : principes généraux, risque de concentration, dispositions contractuelles clés, désignation des prestataires critiques, structure du cadre de supervision, tâches et pouvoirs du superviseur principal, enquêtes et inspections sur place, redevances de supervision et coopération internationale.",
   "options_explanations": [
-   "Faux : le pilier gestion des risques TIC est important mais ne compte que 11 articles (4 à 14).",
-   "Juste : avec 15 articles, c'est le pilier le plus développé, notamment pour la supervision des prestataires TIC critiques.",
+   "Faux : le pilier gestion des risques TIC est important mais compte 12 articles (5 à 16).",
+   "Juste : avec 17 articles, c'est le pilier le plus développé, notamment pour la supervision des prestataires TIC critiques.",
    "Faux : le pilier tests ne compte que 4 articles.",
-   "Faux : le pilier incidents compte 6 articles."
+   "Faux : le pilier incidents compte 7 articles."
   ],
-  "source": "Vidéo DORA, vers 06:15"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 28 à 44"
  },
  {
   "id": "dora-08",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
-  "question": "Dans le modèle de gouvernance DORA présenté, quel est le niveau d'implication du CEO et du Board ?",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Selon DORA, quel rôle revient à l'organe de direction d'une entité financière dans la gestion des risques TIC ?",
   "options": [
-   "Accountable (redevable)",
-   "Contributor (contributeur)",
-   "Responsable opérationnel de chaque pilier",
-   "Informed / Consulted (informé, consulté)"
+   "Il définit, approuve et supervise le cadre de gestion des risques TIC et en porte la responsabilité ultime",
+   "Il est seulement informé et consulté, la responsabilité étant entièrement portée par le RSSI",
+   "Il n'a aucun rôle, la gestion des risques TIC relevant exclusivement de la DSI",
+   "Il transfère la responsabilité finale au prestataire tiers de services TIC lorsqu'une fonction est externalisée"
   ],
   "answers": [
-   3
+   0
   ],
-  "explanation": "La ligne « Implication » du modèle associe le CEO et le Board à « Informed/Consulted ». Le CRO, le CISO-COO et les achats (Procurement) sont « Accountable », tandis que les opérations et les métiers (Business) sont « Contributor ».",
+  "explanation": "L'article 5 de DORA dispose que l'organe de direction définit, approuve, supervise et est responsable de la mise en œuvre du cadre de gestion des risques TIC, et qu'il porte la responsabilité ultime de la gestion de ces risques. Ses membres doivent entretenir des connaissances et compétences suffisantes, notamment par des formations régulières.",
   "options_explanations": [
-   "Faux : « Accountable » est associé au CRO, au CISO-COO et aux achats sur la diapositive.",
-   "Faux : « Contributor » concerne les opérations et les métiers.",
-   "Faux : la diapositive n'attribue pas au CEO un rôle d'exécution des piliers ; il est informé et consulté.",
-   "Juste : le CEO et le Board sont « Informed/Consulted » dans le modèle présenté."
+   "Juste : c'est la responsabilité ultime de l'organe de direction posée par l'article 5.",
+   "Faux : un simple rôle d'information et de consultation contredit l'article 5 ; le RSSI ou la fonction de contrôle des risques TIC agit sous la responsabilité de l'organe de direction.",
+   "Faux : DORA fait de la gestion des risques TIC un sujet de gouvernance au plus haut niveau, pas une affaire purement technique.",
+   "Faux : l'article 28 précise que l'entité financière reste pleinement responsable du respect de ses obligations, même en recourant à des prestataires TIC."
   ],
-  "source": "Vidéo DORA, vers 05:15"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 5 et 28"
  },
  {
   "id": "dora-09",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
-  "question": "Dans la structure du modèle DORA présentée sous forme de temple, que trouve-t-on en « facilitateur » (le toit) et en « output » (le socle) ?",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Dans DORA, quelle place occupe la gouvernance par rapport aux quatre piliers d'exigences (risques TIC, incidents, tests, prestataires tiers) ?",
   "options": [
-   "Le toit est la gestion des risques liés aux tiers, le socle est la gestion des incidents",
-   "Le toit est le modèle de gouvernance, le socle est le pilotage et le reporting (monitoring et reporting)",
-   "Le toit est l'audit interne, le socle est la certification",
-   "Le toit est le pilotage et le reporting, le socle est le modèle de gouvernance"
+   "Elle constitue un pilier facultatif, au même titre que le partage d'informations sur les cybermenaces",
+   "Elle est transverse : l'organe de direction encadre l'ensemble des piliers et dispose de canaux de remontée d'information pour piloter le dispositif",
+   "Elle ne concerne que le pilier des prestataires tiers, à travers la politique d'externalisation",
+   "Elle n'est pas traitée par DORA et relève entièrement du droit des sociétés de chaque État membre"
   ],
   "answers": [
    1
   ],
-  "explanation": "La diapositive place le modèle de gouvernance (numéro 1) en facilitateur, au-dessus des quatre piliers (2 à 5), et le monitoring et reporting (numéro 6) en output. La diversité des exigences de DORA impose une gouvernance adaptée, avec des mécanismes d'alerte et de retour d'information.",
+  "explanation": "L'article 5 de DORA place la gouvernance au-dessus des piliers : l'organe de direction porte la responsabilité ultime du risque TIC, approuve la stratégie de résilience opérationnelle numérique, la politique de continuité et les plans de réponse et de rétablissement, la politique relative aux prestataires tiers et le budget. Il met aussi en place des canaux de remontée d'information (accords avec les prestataires TIC, incidents majeurs et mesures de réponse), ce qui fait du pilotage et du reporting le résultat de ce dispositif.",
   "options_explanations": [
-   "Faux : la gestion des risques liés aux tiers et la gestion des incidents sont deux des quatre piliers, pas le toit ni le socle.",
-   "Juste : c'est la disposition exacte de la diapositive « DORA structure and governance model ».",
-   "Faux : ni l'audit interne ni la certification n'apparaissent dans cette structure.",
-   "Faux : c'est l'inversion des deux éléments ; le reporting est le résultat (output), la gouvernance est le facilitateur."
+   "Faux : seul le partage d'informations (art. 45) est facultatif ; les obligations de gouvernance de l'article 5 sont impératives.",
+   "Juste : la gouvernance encadre les quatre piliers, et le reporting vers l'organe de direction permet de piloter l'ensemble (art. 5).",
+   "Faux : l'organe de direction approuve bien la politique relative aux prestataires tiers TIC, mais son rôle couvre aussi la stratégie, la continuité, l'audit et le budget.",
+   "Faux : DORA fixe lui-même des exigences de gouvernance (art. 5), directement applicables sans transposition."
   ],
-  "source": "Vidéo DORA, vers 05:15"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 5"
  },
  {
   "id": "dora-10",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
-  "question": "Parmi les propositions suivantes, lesquelles figurent dans les avantages de l'obligation de mise en oeuvre de la gouvernance présentés dans la vidéo ? Plusieurs réponses possibles.",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Parmi les propositions suivantes, lesquelles sont des bénéfices attendus de la mise en œuvre obligatoire d'une gouvernance de la cybersécurité ? Plusieurs réponses possibles.",
   "options": [
    "Améliorer la surveillance des tiers",
    "Assurer l'indépendance du responsable de la sécurité de l'information",
@@ -2643,45 +2642,45 @@ window.QUIZ_QUESTIONS = [
    1,
    3
   ],
-  "explanation": "La diapositive « Valorisation de l'obligation de mise en oeuvre de la gouvernance » liste notamment : meilleure connaissance des actifs et des menaces, définition d'un état cible budgété, surveillance des tiers, indépendance du RSSI, comité de cybersécurité multidisciplinaire, tests d'intrusion et audit indépendant, réputation et avantages financiers.",
+  "explanation": "Bien exploitée, une obligation de gouvernance apporte notamment une meilleure connaissance des actifs et des menaces, un état cible budgété, une meilleure surveillance des tiers (DORA impose un suivi des prestataires TIC et un registre d'informations, art. 28), l'indépendance de la fonction de contrôle des risques TIC (art. 6), des tests d'intrusion et un audit indépendant, ainsi qu'un gain de réputation et des avantages financiers.",
   "options_explanations": [
-   "Juste : « Améliorer la surveillance des tiers » est cité.",
-   "Juste : « Assurer l'indépendance du responsable de la sécurité de l'information » est cité.",
-   "Faux : c'est l'inverse, la diapositive cite « Mener des tests d'intrusion et audit indépendant » comme un avantage.",
-   "Juste : la réputation et les avantages financiers figurent tous deux dans la liste."
+   "Juste : la surveillance des tiers est un bénéfice direct, au cœur du pilier tiers de DORA.",
+   "Juste : la gouvernance clarifie les rôles et favorise l'indépendance du RSSI ; DORA exige d'ailleurs une séparation et une indépendance appropriées de la fonction de contrôle des risques TIC (art. 6).",
+   "Faux : c'est l'inverse, mener des tests d'intrusion et un audit indépendant fait partie des bénéfices ; DORA impose d'ailleurs des tests de résilience.",
+   "Juste : la réputation et les avantages financiers (moindres pertes, meilleure confiance des clients et des partenaires) figurent parmi les bénéfices."
   ],
-  "source": "Vidéo DORA, vers 10:45"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 6 et 28"
  },
  {
   "id": "dora-11",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
-  "question": "Qui contrôle la conformité à DORA et quelles sanctions la vidéo mentionne-t-elle ?",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Qui contrôle la conformité à DORA et quelles sanctions sont prévues ?",
   "options": [
    "L'ENISA contrôle directement chaque entité et inflige des amendes fixées à 4 % du chiffre d'affaires mondial",
    "Aucune sanction n'est prévue, DORA étant un cadre volontaire de bonnes pratiques",
-   "L'autorité compétente de l'entité contrôle la conformité, et les États membres peuvent imposer des sanctions pénales en cas de manquement",
+   "L'autorité compétente de l'entité contrôle la conformité ; les États membres prévoient des sanctions administratives et des mesures correctrices, et peuvent aussi prévoir des sanctions pénales",
    "La Commission européenne contrôle seule la conformité et ne peut prononcer que des avertissements"
   ],
   "answers": [
    2
   ],
-  "explanation": "La diapositive de présentation indique que la conformité est assurée par l'autorité compétente de l'entité et que les États membres de l'UE auront le droit d'imposer des sanctions pénales pour manquement aux obligations.",
+  "explanation": "Le respect de DORA est contrôlé par l'autorité compétente de chaque entité financière (art. 46, en France notamment l'ACPR et l'AMF). Les États membres fixent les sanctions administratives et mesures correctrices (art. 50) et peuvent prévoir des sanctions pénales pour certains manquements (art. 52).",
   "options_explanations": [
-   "Faux : l'ENISA n'est pas citée comme contrôleur, et le plafond de 4 % du chiffre d'affaires mondial est une confusion avec le RGPD.",
-   "Faux : DORA est un règlement contraignant, assorti de sanctions possibles.",
-   "Juste : c'est exactement ce que dit la diapositive (autorité compétente et sanctions pénales possibles décidées par les États membres).",
-   "Faux : la vidéo désigne l'autorité compétente de l'entité, et les sanctions peuvent aller jusqu'au pénal."
+   "Faux : l'ENISA n'est pas l'autorité de contrôle de DORA, et le plafond de 4 % du chiffre d'affaires mondial est une confusion avec le RGPD.",
+   "Faux : DORA est un règlement contraignant, assorti de sanctions.",
+   "Juste : contrôle par l'autorité compétente, sanctions administratives fixées par les États membres et sanctions pénales possibles.",
+   "Faux : le contrôle est assuré par les autorités compétentes, et les prestataires TIC critiques par un superviseur principal issu des autorités européennes de surveillance ; les sanctions vont bien au-delà de simples avertissements."
   ],
-  "source": "Vidéo DORA, vers 03:00"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 46, 50 et 52"
  },
  {
   "id": "dora-12",
-  "category": "slides",
-  "theme": "Vidéo : DORA",
+  "category": "bases",
+  "theme": "DORA",
   "question": "La version finale de DORA a été publiée au Journal officiel de l'UE le 27 décembre 2022. Depuis quand le règlement s'applique-t-il aux entités concernées ?",
   "options": [
-   "Depuis septembre 2020, date de présentation du texte au Parlement européen",
+   "Depuis septembre 2020, date de la proposition du texte par la Commission européenne",
    "Depuis novembre 2021, date d'adoption du mandat de négociation par le Conseil",
    "Depuis le 17 janvier 2024",
    "Depuis le 17 janvier 2025"
@@ -2689,13 +2688,13 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    3
   ],
-  "explanation": "DORA s'applique depuis le 17 janvier 2025, comme l'annonce la diapositive de présentation (« approved in Dec. 2022 [...] expected to be enforced by early 2025 (24 months) ») ; en toute rigueur, ce délai de 24 mois court à partir de l'entrée en vigueur du règlement, le 16 janvier 2023. La frise chronologique de la vidéo indique « Janv 2024 » pour l'entrée en vigueur en droit français : c'est une erreur, la date d'application correcte est le 17 janvier 2025.",
+  "explanation": "DORA est entré en vigueur le 16 janvier 2023, vingt jours après sa publication, et s'applique depuis le 17 janvier 2025, à l'issue d'une période de mise en conformité de 24 mois (art. 64).",
   "options_explanations": [
-   "Faux : septembre 2020 est la présentation du texte, le début du processus législatif.",
-   "Faux : novembre 2021 correspond à l'adoption du mandat de négociation, avant les négociations entre colégislateurs de janvier 2022.",
-   "Faux : la frise de la vidéo affiche janvier 2024, mais c'est une erreur ; la diapositive suivante parle elle-même d'une application début 2025.",
-   "Juste : le règlement s'applique depuis le 17 janvier 2025, 24 mois après son entrée en vigueur (16 janvier 2023), soit le « early 2025 » annoncé par la diapositive."
+   "Faux : septembre 2020 est la date de la proposition de la Commission, le début du processus législatif.",
+   "Faux : novembre 2021 correspond à l'adoption du mandat de négociation, avant les négociations entre colégislateurs de 2022.",
+   "Faux : janvier 2024 ne correspond à aucune date clé de DORA ; c'est une confusion fréquente, l'application intervenant un an plus tard.",
+   "Juste : le règlement s'applique depuis le 17 janvier 2025, 24 mois après son entrée en vigueur (16 janvier 2023)."
   ],
-  "source": "Vidéo DORA, vers 00:45 (frise) et vers 03:00 (présentation générale)"
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 64"
  }
 ];

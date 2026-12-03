@@ -1,0 +1,351 @@
+[
+  {
+    "id": "m2-01",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Quelle affirmation décrit correctement la relation entre gouvernance IT et cybergouvernance ?",
+    "options": [
+      "La cybergouvernance englobe la gouvernance IT, car la sécurité concerne l'ensemble des activités de l'organisation.",
+      "Gouvernance IT et cybergouvernance sont deux termes synonymes qui désignent la gestion globale des systèmes d'information.",
+      "La cybergouvernance est un aspect spécifique de la gouvernance IT : la gouvernance IT couvre un périmètre plus large, la cybergouvernance se concentre sur la sécurité numérique et la résilience face aux cybermenaces.",
+      "La gouvernance IT est orientée vers la gestion des incidents de cybersécurité, alors que la cybergouvernance pilote les projets et la performance des services."
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "La cybergouvernance est un aspect spécifique de la gouvernance IT. La gouvernance IT vise l'alignement des SI, des infrastructures et des processus IT sur les objectifs stratégiques, et inclut la gestion des ressources, des projets et de la performance des services. La cybergouvernance est orientée vers la gestion des risques, des menaces et des incidents de cybersécurité.",
+    "options_explanations": [
+      "Faux : c'est l'inverse, la gouvernance IT englobe un périmètre plus large que la cybergouvernance.",
+      "Faux : les deux notions sont distinctes, la cybergouvernance n'étant qu'une partie de la gouvernance IT.",
+      "Juste : la cybergouvernance est la partie de la gouvernance IT qui garantit la sécurité informatique et la résilience face aux attaques.",
+      "Faux : les rôles sont inversés. La gestion des projets et de la performance des services relève de la gouvernance IT, la gestion des incidents de cybersécurité relève de la cybergouvernance."
+    ],
+    "source": ""
+  },
+  {
+    "id": "m2-02",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Parmi les propositions suivantes, laquelle ne fait pas partie des dix attributs couramment retenus pour une cybergouvernance efficace ?",
+    "options": [
+      "Gestion des identités et des accès",
+      "Collaboration externe et partenariats",
+      "Externalisation complète de la sécurité auprès d'un prestataire",
+      "Culture de la cybersécurité et sensibilisation"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Les dix attributs généralement cités sont : management de la cybersécurité, gestion des risques numériques, conformité et régulation, gestion des données et de la confidentialité, gestion des identités et des accès, sécurité des infrastructures et des systèmes, culture de la cybersécurité et sensibilisation, collaboration externe et partenariats, gestion de la résilience et de la continuité des activités, évaluation et amélioration continue. L'externalisation complète de la sécurité n'en fait pas partie.",
+    "options_explanations": [
+      "Fait partie des attributs : c'est l'attribut n°5.",
+      "Fait partie des attributs : c'est l'attribut n°8. On pourrait la confondre avec de l'externalisation, mais il s'agit de coopérer avec l'écosystème, pas de déléguer sa sécurité.",
+      "Ne fait pas partie des attributs : c'est la bonne réponse. Une cybergouvernance efficace implique au contraire de nombreux acteurs internes, la responsabilité ne se délègue pas en bloc.",
+      "Fait partie des attributs : c'est l'attribut n°7."
+    ],
+    "source": ""
+  },
+  {
+    "id": "m2-03",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Que prévoit l'article 20.1 de NIS2 concernant les organes de direction des entités essentielles et importantes ?",
+    "options": [
+      "Ils délèguent au RSSI l'approbation des mesures de gestion des risques et en sont ainsi déchargés.",
+      "Ils approuvent les mesures de gestion des risques en matière de cybersécurité prévues à l'article 21, supervisent leur mise en œuvre et peuvent être tenus responsables en cas de violation.",
+      "Ils doivent obtenir une certification ISO 27001 dans un délai de trois ans.",
+      "Ils sont uniquement informés a posteriori des incidents de cybersécurité significatifs."
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "L'article 20.1 de NIS2, consacré à la gouvernance et à l'implication des organes de direction, impose que les organes de direction approuvent les mesures de gestion des risques prises pour se conformer à l'article 21, supervisent leur mise en œuvre et puissent être tenus responsables de la violation de cet article. Cela illustre que la cybergouvernance engage la direction.",
+    "options_explanations": [
+      "Faux : la responsabilité reste aux organes de direction, qui doivent eux-mêmes approuver et superviser.",
+      "Juste : c'est le contenu de l'article 20.1 de NIS2.",
+      "Faux : l'article 20 ne mentionne aucune certification ; la durée de 3 ans correspond à la validité d'une certification ISO 27001, sans lien avec l'article 20.",
+      "Faux : l'article exige une implication active (approbation et supervision), pas une simple information."
+    ],
+    "source": "Directive (UE) 2022/2555 (NIS2), art. 20.1"
+  },
+  {
+    "id": "m2-04",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Que prévoit l'article 20.2 de NIS2 en matière de formation ? Plusieurs réponses possibles.",
+    "options": [
+      "Les membres des organes de direction des entités essentielles et importantes sont tenus de suivre une formation.",
+      "Les entités sont encouragées à offrir régulièrement une formation similaire aux membres de leur personnel.",
+      "Seul le RSSI est tenu de suivre une formation, les dirigeants en étant dispensés.",
+      "La formation doit permettre d'acquérir des connaissances et compétences suffisantes pour déterminer les risques et évaluer les pratiques de gestion des risques et leur impact sur les services."
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "L'article 20.2 de NIS2 impose aux membres des organes de direction des entités essentielles et importantes de suivre une formation, et prévoit que les entités soient encouragées à proposer régulièrement une formation similaire à leur personnel. L'objectif est que chacun acquière des connaissances et compétences suffisantes pour déterminer les risques et évaluer les pratiques de gestion des risques de cybersécurité ainsi que leur impact sur les services fournis.",
+    "options_explanations": [
+      "Juste : c'est l'obligation principale de l'article 20.2.",
+      "Juste : pour le personnel, la formulation est une incitation (les États membres encouragent les entités à offrir cette formation) et non une obligation, mais elle figure bien dans l'article.",
+      "Faux : l'article vise précisément les membres des organes de direction ; le RSSI n'est pas mentionné.",
+      "Juste : c'est la finalité de la formation telle que l'article 20.2 la décrit."
+    ],
+    "source": "Directive (UE) 2022/2555 (NIS2), art. 20.2"
+  },
+  {
+    "id": "m2-05",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Une organisation analyse la probabilité et l'impact des menaces potentielles, puis décide de segmenter ses réseaux et de durcir ses politiques de contrôle d'accès. Elle souhaite pouvoir s'adapter rapidement aux évolutions du cyberespace. Quelle approche de cybergouvernance applique-t-elle ?",
+    "options": [
+      "La cybergouvernance basée sur la conformité",
+      "La cybergouvernance collaborative",
+      "La cybergouvernance basée sur l'audit et le reporting",
+      "La cybergouvernance basée sur les risques"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "La cybergouvernance basée sur les risques se caractérise par l'évaluation proactive des risques (probabilité et impact), la planification de mesures de réduction (segmentation des réseaux, gestion des vulnérabilités, contrôle d'accès strict) et sa flexibilité face aux évolutions rapides du cyberespace. Le scénario reprend ces trois éléments.",
+    "options_explanations": [
+      "Faux : l'approche par la conformité est centrée sur le respect des lois et régulations (par exemple le RGPD), les audits et la responsabilité légale, pas sur l'analyse probabilité et impact.",
+      "Faux : l'approche collaborative repose sur le partage d'information et les partenariats entre acteurs de l'écosystème, absents du scénario.",
+      "Faux : l'audit et le reporting sont une caractéristique de l'approche par la conformité, ce n'est pas l'un des trois grands types d'approche (risques, conformité, collaborative).",
+      "Juste : évaluation proactive, mesures de réduction et flexibilité sont les trois marqueurs de l'approche par les risques."
+    ],
+    "source": ""
+  },
+  {
+    "id": "m2-06",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Quelles caractéristiques relèvent de la cybergouvernance collaborative ? Plusieurs réponses possibles.",
+    "options": [
+      "Le partage d'information entre gouvernements, entreprises et organisations de sécurité.",
+      "L'engagement des parties prenantes, qui permet une gestion des menaces plus efficace et une prise de décision plus rapide en cas de crise.",
+      "Des initiatives à l'échelle nationale ou internationale impliquant des partenariats public-privé.",
+      "La réalisation d'audits réguliers et de rapports détaillés sur le respect des normes de sécurité."
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "L'approche collaborative repose sur trois traits : partage de l'information, engagement des parties prenantes et approche collective de la cybersécurité via des partenariats public-privé. Les audits et rapports réguliers relèvent de l'approche basée sur la conformité. Chaque approche peut être utilisée selon les objectifs, les risques et le contexte législatif de l'organisation.",
+    "options_explanations": [
+      "Juste : c'est le premier point de l'approche collaborative.",
+      "Juste : c'est le deuxième point de l'approche collaborative.",
+      "Juste : c'est l'approche collective de la cybersécurité, à l'échelle nationale ou internationale.",
+      "Faux : audit et reporting caractérisent la cybergouvernance basée sur la conformité."
+    ],
+    "source": ""
+  },
+  {
+    "id": "m2-07",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Que signifie l'acronyme COBIT et quelle organisation l'a créé à l'origine ?",
+    "options": [
+      "Cybersecurity Objectives for Business and IT, créé par le NIST",
+      "Control Objectives for Information and Related Technologies, créé par l'ISACA",
+      "Control Objectives for Information and Related Technologies, créé par l'ISO",
+      "Common Baseline for IT, créé par l'ANSSI"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "COBIT signifie Control Objectives for Information and Related Technologies (le développé est parfois abrégé en « Control Objectives for Information and Technology ») et a été créé à l'origine par l'ISACA (Information Systems Audit and Control Association). Il aide surtout les responsables informatiques à mettre en œuvre des pratiques de gestion des risques liés à leurs processus informatiques, et reste un cadre de référence pour la gouvernance informatique.",
+    "options_explanations": [
+      "Faux : le développé est inventé, et le NIST est à l'origine du Cybersecurity Framework, pas de COBIT.",
+      "Juste : développé et organisation exacts.",
+      "Faux : le développé est correct, mais l'ISO publie la norme ISO 27001, pas COBIT.",
+      "Faux : développé inventé ; l'ANSSI publie notamment la méthode EBIOS Risk Manager, pas COBIT."
+    ],
+    "source": "ISACA, COBIT"
+  },
+  {
+    "id": "m2-08",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Parmi ces propositions, laquelle ne fait pas partie des cinq principes de COBIT 5 ?",
+    "options": [
+      "Fusionner la gouvernance et la gestion en une seule fonction",
+      "Couvrir l'entreprise de bout en bout",
+      "Appliquer un référentiel unique et intégré",
+      "Répondre aux besoins des parties prenantes"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Les cinq principes de COBIT 5 sont : répondre aux besoins des parties prenantes, couvrir l'entreprise de bout en bout, appliquer un référentiel unique et intégré, faciliter une approche globale et distinguer la gouvernance de la gestion. Fusionner gouvernance et gestion contredit directement le cinquième principe.",
+    "options_explanations": [
+      "Ne fait pas partie des principes : c'est la bonne réponse, COBIT demande au contraire de distinguer la gouvernance de la gestion.",
+      "Principe de COBIT 5 : il s'agit de couvrir l'ensemble de l'entreprise, pas seulement la fonction informatique.",
+      "Principe de COBIT 5 : un référentiel unique qui intègre les autres normes et cadres.",
+      "Principe de COBIT 5 : il s'agit de n'oublier aucun acteur de la chaîne."
+    ],
+    "source": "ISACA, COBIT 5, principes"
+  },
+  {
+    "id": "m2-09",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Sur quelles fonctions repose le NIST Cybersecurity Framework (CSF) 2.0 ?",
+    "options": [
+      "Cinq fonctions : Identifier, Protéger, Détecter, Répondre, Récupérer",
+      "Six fonctions : Planifier, Identifier, Protéger, Détecter, Répondre, Auditer",
+      "Quatre fonctions : Planifier, Déployer, Contrôler, Améliorer",
+      "Six fonctions : Gouverner, Identifier, Protéger, Détecter, Répondre, Récupérer"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Le NIST CSF 2.0 repose sur six fonctions : Gouverner, Identifier, Protéger, Détecter, Répondre et Récupérer. Le cadre est destiné aux organisations de toutes tailles et de tous secteurs, et il ne prescrit pas comment atteindre les objectifs : il fournit des ressources en ligne pour choisir outils et pratiques.",
+    "options_explanations": [
+      "Faux : il manque la fonction Gouverner, ajoutée dans la version 2.0, qui porte le total à six.",
+      "Faux : le nombre est correct, mais Planifier et Auditer ne sont pas des fonctions du CSF ; il manque Gouverner et Récupérer.",
+      "Faux : cette liste évoque une roue d'amélioration continue de type PDCA, pas les fonctions du CSF.",
+      "Juste : ce sont les six fonctions du CSF 2.0."
+    ],
+    "source": "NIST CSF 2.0"
+  },
+  {
+    "id": "m2-10",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Quelle est la durée de validité d'une certification ISO 27001 et comment est-elle suivie ?",
+    "options": [
+      "1 an, renouvelée par un audit complet chaque année",
+      "5 ans, sans contrôle intermédiaire",
+      "3 ans, avec un audit de contrôle effectué tous les ans",
+      "Elle est permanente une fois obtenue, sauf incident majeur"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Une certification ISO 27001, délivrée après audit par un organisme certificateur accrédité, est valable 3 ans, avec un audit de contrôle (surveillance) chaque année. Elle peut être exigée pour accéder à certains contrats, par exemple pour un organisme payeur d'aides agricoles européennes.",
+    "options_explanations": [
+      "Faux : l'audit est bien annuel, mais il s'agit d'un audit de contrôle et la certification vaut 3 ans.",
+      "Faux : la durée est de 3 ans et il existe un audit de contrôle annuel.",
+      "Juste : 3 ans de validité avec un audit de contrôle annuel.",
+      "Faux : la certification a une durée limitée et fait l'objet d'audits de contrôle."
+    ],
+    "source": "ISO/IEC 27001"
+  },
+  {
+    "id": "m2-11",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Dans le cycle de mise en œuvre d'un SMSI ISO 27001:2022, sur quelle norme s'appuie classiquement la première étape, l'évaluation des risques ?",
+    "options": [
+      "La méthode EBIOS Risk Manager de l'ANSSI",
+      "La norme ISO 27005:2022",
+      "Le NIST CSF 2.0",
+      "Le référentiel COBIT"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "La première étape est l'évaluation des risques via l'ISO 27005:2022 : identification des actifs critiques, analyse des menaces et vulnérabilités, évaluation de l'impact potentiel. Suivent la définition des politiques et procédures, la mise en œuvre des contrôles, le suivi et la surveillance, l'audit et l'évaluation, puis l'amélioration continue.",
+    "options_explanations": [
+      "Faux ici : EBIOS RM est une méthode d'analyse de risques de l'ANSSI qui peut être utilisée, mais la norme de la famille ISO 27000 dédiée à la gestion des risques du SMSI est l'ISO 27005.",
+      "Juste : l'ISO 27005 est la norme de gestion des risques associée à l'ISO 27001.",
+      "Faux : le NIST CSF est un autre référentiel, distinct de la famille ISO 27000.",
+      "Faux : COBIT est un référentiel de gouvernance informatique, pas l'outil d'évaluation des risques du SMSI."
+    ],
+    "source": "ISO/IEC 27001:2022 et ISO/IEC 27005:2022"
+  },
+  {
+    "id": "m2-12",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Parmi ces listes, laquelle ne contient que des acteurs internes de la cybergouvernance ?",
+    "options": [
+      "Les Dirigeants, les Achats, la Direction Juridique, les Responsables de la Sûreté",
+      "Les RSSI, la DSI, les agences de notation financière, les Métiers",
+      "La DSI, les Équipes Techniques, les actionnaires minoritaires, les Achats",
+      "Les Responsables de la conformité, les fournisseurs de cloud, les Dirigeants, les RSSI"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Les acteurs de la cybergouvernance sont : les Dirigeants, les RSSI, les Responsables de la conformité, la DSI, la Direction Juridique, les Métiers, les Achats, les Responsables de la Sûreté et les Équipes Techniques. La gouvernance mobilise un nombre inédit d'acteurs autour de la cybersécurité et actionne des leviers jusque-là souvent inaccessibles.",
+    "options_explanations": [
+      "Juste : les quatre sont des acteurs de la cybergouvernance. Les Achats et la Sûreté peuvent surprendre, mais ils en font bien partie.",
+      "Faux : les agences de notation financière sont externes et ne sont pas des acteurs de la cybergouvernance de l'organisation.",
+      "Faux : les actionnaires minoritaires ne sont pas des acteurs de la cybergouvernance.",
+      "Faux : les fournisseurs de cloud sont des tiers, pas des acteurs internes de la cybergouvernance."
+    ],
+    "source": ""
+  },
+  {
+    "id": "m2-13",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Dans le modèle des 3 lignes de défense appliqué à la cybersécurité, à quelle ligne appartient la fonction « Gestion de la conformité » ?",
+    "options": [
+      "À la 1re ligne, avec la cyberdéfense, l'IAM et la protection des données",
+      "À la 3e ligne, avec l'audit de cybersécurité",
+      "À aucune ligne : elle est rattachée directement au comité exécutif",
+      "À la 2e ligne, avec le Management Cyber et la gestion des risques"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "La 2e ligne regroupe les fonctions de supervision et de gestion des risques liés à la cybersécurité : Management Cyber, Gestion de la conformité, Gestion des risques. La 1re ligne réunit les fonctions opérationnelles (cyberdéfense, sécurité applicative, sécurité des infras, IAM, protection des données), et la 3e ligne assure l'indépendance avec l'audit de cybersécurité. Les trois lignes rendent compte aux cadres supérieurs et dirigeants, et les 2e et 3e lignes remontent aussi directement au comité exécutif.",
+    "options_explanations": [
+      "Faux : la 1re ligne regroupe les fonctions de maîtrise et de gestion des opérations, la conformité n'en fait pas partie.",
+      "Faux : la 3e ligne ne contient que l'audit de cybersécurité, qui assure l'indépendance ; la gestion de la conformité figure dans la 2e ligne.",
+      "Faux : le comité exécutif est au sommet du modèle, mais la conformité est bien positionnée dans une ligne.",
+      "Juste : la conformité fait partie de la 2e ligne, avec le Management Cyber et la gestion des risques."
+    ],
+    "source": ""
+  },
+  {
+    "id": "m2-14",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Dans une organisation de la cybersécurité, quelle fonction apporte un point de vue indépendant sur la conformité et l'efficacité des contrôles internes, et présente les non-conformités à la direction générale ?",
+    "options": [
+      "Le RSSI / CISO",
+      "Le Directeur ou la Directrice des opérations",
+      "L'Auditeur ou l'Auditrice",
+      "L'Architecte Sécurité"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "L'auditeur ou l'auditrice maintient la méthodologie d'audit de la cybersécurité, apporte un regard indépendant sur la conformité et l'efficacité des contrôles internes et présente les non-conformités à la direction générale et au comité de pilotage. Cette indépendance correspond au rôle de la 3e ligne (audit) dans le modèle des trois lignes.",
+    "options_explanations": [
+      "Faux : le RSSI approuve la politique de cybersécurité et présente la stratégie au comité de pilotage ou au conseil ; il pilote la sécurité et ne peut donc pas en être l'évaluateur indépendant.",
+      "Faux : la direction des opérations développe la stratégie et le budget cyber et gère la politique et les normes ; elle est partie prenante des contrôles qu'il s'agit d'évaluer.",
+      "Juste : l'indépendance de jugement sur la conformité et l'efficacité des contrôles est la mission propre de l'audit.",
+      "Faux : l'architecte sécurité possède et maintient le plan directeur de l'architecture de sécurité et conseille sur la conception, il n'évalue pas les contrôles de façon indépendante."
+    ],
+    "source": "IIA, modèle des trois lignes (2020)"
+  },
+  {
+    "id": "m2-15",
+    "category": "bases",
+    "theme": "Définitions et mise en œuvre",
+    "question": "Dans une matrice RACI, que signifie la lettre A, et qui la porte pour l'activité « Gouvernance de la cybersécurité » dans un RACI type de SMSI ?",
+    "options": [
+      "A = Approbateur (Accountable), « qui valide ? » ; elle est portée par la DG.",
+      "A = Acteur, « qui exécute ? » ; elle est portée par le RSSI.",
+      "A = Approbateur (Accountable), « qui valide ? » ; elle est portée par le RSSI.",
+      "A = Assistant, « qui conseille ? » ; elle est portée par le DPO."
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Le RACI distingue R (Réalisateur, « qui exécute ? »), A (Approbateur, « qui valide ? »), C (Consulté, « qui conseille ? ») et I (Informé, « qui doit être tenu au courant ? »). Dans un RACI type de SMSI, pour la gouvernance de la cybersécurité, la DG est A, le RSSI est R, et la DSI, le DPO et les RH sont C et I. Un RACI se construit en trois étapes : identifier les parties prenantes, définir les activités, tâches et livrables, puis définir les rôles et responsabilités.",
+    "options_explanations": [
+      "Juste : la DG valide (A), le RSSI réalise (R).",
+      "Faux : « qui exécute ? » correspond à R (Réalisateur) ; le RSSI est bien R pour cette activité, mais pas A.",
+      "Faux : la signification est correcte, mais pour cette activité le RSSI est Réalisateur (R) et c'est la DG qui valide (A).",
+      "Faux : « qui conseille ? » correspond à C (Consulté), et le DPO est C et I pour cette activité."
+    ],
+    "source": ""
+  }
+]

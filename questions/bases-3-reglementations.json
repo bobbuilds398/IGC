@@ -1,32 +1,32 @@
 [
   {
     "id": "m3-01",
-    "category": "slides",
-    "theme": "Module 3 : LPM",
-    "question": "Selon la frise de contexte de la LPM, en quelle année les mesures de cybersécurité de la loi de programmation militaire sont-elles entrées en vigueur ?",
+    "category": "bases",
+    "theme": "LPM",
+    "question": "En quelle année a été adoptée la loi de programmation militaire qui a imposé des obligations de cybersécurité aux opérateurs d'importance vitale (OIV) ?",
     "options": [
+      "2006",
       "2013",
-      "2014",
-      "2016",
-      "2017"
+      "2015",
+      "2016"
     ],
     "answers": [
-      3
+      1
     ],
-    "explanation": "La frise « LPM - Contexte » distingue quatre étapes : adoption de la loi en 2013, définition des modalités d'application en 2014, lancement des groupes de travail en 2016 et entrée en vigueur des mesures de cybersécurité en 2017. Le texte est ensuite révisé périodiquement, la période en cours couvrant 2024 à 2030.",
+    "explanation": "C'est l'article 22 de la loi n° 2013-1168 du 18 décembre 2013 (LPM 2013) qui a créé les obligations de cybersécurité des OIV sur leurs systèmes d'information d'importance vitale. Le décret n° 2015-351 en a précisé l'application, puis des arrêtés sectoriels sont entrés en vigueur progressivement à partir de 2016. La LPM est ensuite révisée périodiquement, la période en cours couvrant 2024 à 2030.",
     "options_explanations": [
-      "Faux : 2013 correspond à l'adoption de la loi, pas à l'entrée en vigueur de ses mesures cyber.",
-      "Faux : 2014 correspond à la définition des modalités d'application de la LPM.",
-      "Faux : 2016 correspond au lancement des groupes de travail, étape préparatoire.",
-      "Juste : la frise indique 2017 pour l'entrée en vigueur des mesures de cybersécurité."
+      "Faux : 2006 correspond à l'arrêté fixant la liste des secteurs d'activité d'importance vitale, avant toute obligation cyber.",
+      "Juste : la LPM du 18 décembre 2013, par son article 22, a imposé ces obligations aux OIV.",
+      "Faux : 2015 est l'année du décret d'application n° 2015-351 sur la sécurité des SI des OIV, pas celle de la loi.",
+      "Faux : 2016 marque l'entrée en vigueur des premiers arrêtés sectoriels (santé, eau, alimentation, énergie, transports), pas l'adoption de la loi."
     ],
-    "source": "Module 3, diapo 5 (LPM - Contexte)"
+    "source": "Loi n° 2013-1168 du 18 décembre 2013 (LPM), art. 22 ; code de la défense, art. L. 1332-6-1 et suivants"
   },
   {
     "id": "m3-02",
-    "category": "slides",
-    "theme": "Module 3 : LPM",
-    "question": "Plusieurs réponses possibles. Quelles affirmations sur les opérateurs d'importance vitale (OIV) en France sont exactes d'après le cours ?",
+    "category": "bases",
+    "theme": "LPM",
+    "question": "Plusieurs réponses possibles. Quelles affirmations sur les opérateurs d'importance vitale (OIV) en France sont exactes ?",
     "options": [
       "On compte plus de 200 OIV, publics ou privés, dont les activités sont indispensables au bon fonctionnement de la Nation.",
       "La liste des OIV est gardée confidentielle pour des questions de sécurité nationale.",
@@ -38,19 +38,19 @@
       1,
       2
     ],
-    "explanation": "La diapo sur la protection des OIV indique plus de 200 opérateurs publics ou privés, 12 secteurs d'activité rattachés à un ministère coordonnateur et à une directive nationale de sécurité, et une liste gardée confidentielle. Une publication de la liste contredirait directement ce caractère confidentiel.",
+    "explanation": "On compte plus de 200 OIV, publics ou privés, répartis dans 12 secteurs d'activité d'importance vitale, chacun rattaché à un ministère coordonnateur et à une directive nationale de sécurité. La liste des OIV est gardée confidentielle ; une publication contredirait directement ce caractère confidentiel.",
     "options_explanations": [
-      "Juste : c'est la définition chiffrée donnée sur la diapo.",
-      "Juste : la diapo précise que la liste est confidentielle pour des raisons de sécurité nationale.",
+      "Juste : c'est la définition chiffrée des OIV dans le dispositif de sécurité des activités d'importance vitale (SAIV).",
+      "Juste : la liste est confidentielle pour des raisons de sécurité nationale.",
       "Juste : le dispositif SAIV s'appuie sur 12 secteurs, chacun avec un ministère coordonnateur et une directive nationale de sécurité.",
       "Faux : la liste n'est pas publique, elle est justement tenue confidentielle."
     ],
-    "source": "Module 3, diapo 6 (Protection des OIV en France)"
+    "source": "Code de la défense, art. L. 1332-1 et suivants (dispositif SAIV) ; SGDSN"
   },
   {
     "id": "m3-03",
-    "category": "slides",
-    "theme": "Module 3 : LPM",
+    "category": "bases",
+    "theme": "LPM",
     "question": "Parmi ces secteurs d'OIV, lequel appartient à la famille des « secteurs étatiques » ?",
     "options": [
       "Santé",
@@ -61,19 +61,19 @@
     "answers": [
       2
     ],
-    "explanation": "La diapo répartit les secteurs en trois familles. Les secteurs étatiques regroupent les activités judiciaires, la recherche spatiale, les activités civiles de l'État et les activités militaires de l'État. La santé et la gestion de l'eau relèvent de la protection des citoyens, les finances de la vie économique et sociale de la Nation.",
+    "explanation": "Les 12 secteurs d'importance vitale se répartissent en trois familles. Les secteurs étatiques regroupent les activités judiciaires, la recherche spatiale, les activités civiles de l'État et les activités militaires de l'État. La santé et la gestion de l'eau relèvent de la protection des citoyens, les finances de la vie économique et sociale de la Nation.",
     "options_explanations": [
       "Faux : la santé est classée dans les secteurs de protection des citoyens.",
       "Faux : les finances relèvent des secteurs de la vie économique et sociale de la Nation, avec les transports, les communications, l'énergie et les industries.",
       "Juste : la recherche spatiale figure dans les secteurs étatiques.",
       "Faux : la gestion de l'eau est un secteur de protection des citoyens, avec la santé et l'alimentation."
     ],
-    "source": "Module 3, diapo 7 (Les secteurs des OIV en France)"
+    "source": "Arrêté du 2 juin 2006 fixant la liste des secteurs d'activités d'importance vitale ; SGDSN"
   },
   {
     "id": "m3-04",
-    "category": "slides",
-    "theme": "Module 3 : LPM",
+    "category": "bases",
+    "theme": "LPM",
     "question": "Dans les 20 règles applicables aux OIV, à quel domaine se rattachent la journalisation, la détection, les sondes qualifiées et la réaction (PRIS) ?",
     "options": [
       "Gouvernance",
@@ -91,13 +91,13 @@
       "Faux : la protection des systèmes (règles 11 à 19) couvre l'identification, l'authentification, les droits d'accès, le cloisonnement, le filtrage ou le durcissement.",
       "Juste : ces éléments sont listés sous la gestion des incidents de sécurité, règles 5 à 10."
     ],
-    "source": "Module 3, diapo 8 (Les obligations des OIV en France)"
+    "source": "Arrêtés sectoriels pris en application de l'art. L. 1332-6-1 du code de la défense (règles de sécurité des OIV)"
   },
   {
     "id": "m3-05",
-    "category": "slides",
-    "theme": "Module 3 : LPM",
-    "question": "Lequel de ces documents ne fait pas partie du dossier d'homologation d'un OIV présenté dans le cours ?",
+    "category": "bases",
+    "theme": "LPM",
+    "question": "Lequel de ces documents ne fait pas partie du dossier d'homologation des systèmes d'information d'importance vitale (SIIV) d'un OIV ?",
     "options": [
       "La PSSI et la stratégie d'homologation",
       "La déclaration UE de conformité et le marquage CE",
@@ -114,13 +114,13 @@
       "Faux : la liste des risques résiduels et la cartographie des SIIV sont toutes deux listées.",
       "Faux : le rapport de l'audit PASSI (configuration, architecture, organisationnel et physique) fait partie du dossier."
     ],
-    "source": "Module 3, diapo 9 (Cycle d'homologation des OIV) ; diapo 31 pour le CRA"
+    "source": "Arrêtés sectoriels OIV (règle relative à l'homologation des SIIV) ; Règlement (UE) 2024/2847 (CRA), art. 13 et 28"
   },
   {
     "id": "m3-06",
-    "category": "slides",
-    "theme": "Module 3 : réglementations",
-    "question": "Selon le tableau des réglementations européennes, quels textes ont été adoptés le même jour, le 14/12/2022 ?",
+    "category": "bases",
+    "theme": "Réglementations",
+    "question": "Quels textes européens ont été adoptés le même jour, le 14/12/2022 ?",
     "options": [
       "NIS2, REC et DORA",
       "NIS2, DSA et DMA",
@@ -130,20 +130,20 @@
     "answers": [
       0
     ],
-    "explanation": "Le tableau indique la même date d'adoption, le 14/12/2022, pour NIS2, REC et DORA, regroupés sous l'enjeu « renforcement global de la cybersécurité et harmonisation des niveaux de sécurité au niveau européen ». NIS2 et REC entrent en application le 18/10/2024, DORA le 17/01/2025.",
+    "explanation": "NIS2, REC et DORA partagent la même date d'adoption, le 14/12/2022, et poursuivent un même enjeu : le renforcement global de la cybersécurité et l'harmonisation des niveaux de sécurité au niveau européen. NIS2 et REC entrent en application le 18/10/2024, DORA le 17/01/2025.",
     "options_explanations": [
       "Juste : ces trois textes partagent la date d'adoption du 14/12/2022.",
       "Faux : le DSA est adopté le 19/10/2022 et le DMA le 14/09/2022.",
       "Faux : le RGPD date du 27/04/2016 et la DSP2 du 25/11/2015.",
       "Faux : le Data Act est adopté le 13/12/2023 et le CRA le 23/10/2024 ; seul DORA date du 14/12/2022."
     ],
-    "source": "Module 3, diapo 10 (Tour d'horizon des réglementations européennes)"
+    "source": "Directive (UE) 2022/2555 (NIS2) ; Directive (UE) 2022/2557 (REC) ; Règlement (UE) 2022/2554 (DORA)"
   },
   {
     "id": "m3-07",
-    "category": "slides",
-    "theme": "Module 3 : NIS2",
-    "question": "Quel événement concernant la transposition de NIS2 en France est daté du 9 juillet 2026 dans le cours ?",
+    "category": "bases",
+    "theme": "NIS2",
+    "question": "Quel événement concernant la transposition de NIS2 en France est daté du 9 juillet 2026 ?",
     "options": [
       "Le dépôt du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
       "La saisine de la CJUE par la Commission européenne contre la France pour défaut de transposition, avec demande de sanctions financières",
@@ -153,19 +153,19 @@
     "answers": [
       1
     ],
-    "explanation": "La frise « NIS2 en France » place au 9 juillet 2026 la saisine de la CJUE par la Commission européenne contre la France pour défaut de transposition de NIS2, avec demande de sanctions financières. La date limite de transposition pour tous les États membres était le 17 octobre 2024.",
+    "explanation": "Le 9 juillet 2026, la Commission européenne a saisi la CJUE contre la France pour défaut de transposition de NIS2, avec demande de sanctions financières. La date limite de transposition pour tous les États membres était le 17 octobre 2024.",
     "options_explanations": [
       "Faux : le projet de loi a été déposé le 15 octobre 2024.",
-      "Juste : c'est l'événement daté du 9 juillet 2026 sur la frise.",
+      "Juste : c'est l'événement daté du 9 juillet 2026.",
       "Faux : la publication du ReCyF par l'ANSSI est datée du 17 mars 2026.",
       "Faux : le vote solennel à l'Assemblée nationale est daté du 17 novembre 2026."
     ],
-    "source": "Module 3, diapo 15 (NIS2 en France)"
+    "source": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité ; Directive (UE) 2022/2555 (NIS2), art. 41"
   },
   {
     "id": "m3-08",
-    "category": "slides",
-    "theme": "Module 3 : NIS2",
+    "category": "bases",
+    "theme": "NIS2",
     "question": "Quelles directives européennes le projet de loi français relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité vise-t-il à transposer ?",
     "options": [
       "NIS2 uniquement",
@@ -176,65 +176,65 @@
     "answers": [
       1
     ],
-    "explanation": "La diapo précise que l'objet du projet de loi est de transposer trois directives européennes du 14 décembre 2022 : la directive accompagnant le règlement DORA (directive (UE) 2022/2556), la directive NIS2 et la directive REC. Le CRA et l'AI Act sont des règlements, donc directement applicables et non transposés.",
+    "explanation": "Le projet de loi a pour objet de transposer trois directives européennes du 14 décembre 2022 : la directive accompagnant le règlement DORA (directive (UE) 2022/2556), la directive NIS2 et la directive REC. Le CRA et l'AI Act sont des règlements, donc directement applicables et non transposés.",
     "options_explanations": [
       "Faux : le projet de loi ne se limite pas à NIS2, il couvre trois directives.",
-      "Juste : c'est la formulation de la diapo ; il s'agit bien de trois directives distinctes adoptées le même jour.",
+      "Juste : il s'agit bien de trois directives distinctes adoptées le même jour.",
       "Faux : le RGPD n'est pas concerné par ce projet de loi.",
       "Faux : le CRA est un règlement directement applicable dans toute l'UE ; il n'a pas à être transposé, pas plus que l'AI Act."
     ],
-    "source": "Module 3, diapo 15 (NIS2 en France) ; diapo 25 pour la nature de règlement du CRA"
+    "source": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité ; Directives (UE) 2022/2555, 2022/2556 et 2022/2557"
   },
   {
     "id": "m3-09",
-    "category": "slides",
-    "theme": "Module 3 : NIS2",
+    "category": "bases",
+    "theme": "NIS2",
     "question": "Dans la gestion des incidents imposée par NIS2, quand le rapport final doit-il être remis au plus tard ?",
     "options": [
       "24 heures après la détection de l'incident",
-      "72 heures après la notification initiale",
-      "Un mois après la présentation de la notification initiale",
+      "72 heures après la prise de connaissance de l'incident",
+      "Un mois après la notification d'incident (celle des 72 heures)",
       "Six mois après la clôture de l'incident"
     ],
     "answers": [
       2
     ],
-    "explanation": "La diapo sur les obligations des entités décrit trois temps : la notification initiale de l'incident, un rapport intermédiaire avec les mises à jour pertinentes, puis un rapport final au plus tard un mois après la présentation de la notification initiale.",
+    "explanation": "L'article 23 §4 de NIS2 prévoit une alerte précoce sous 24 heures, une notification d'incident sous 72 heures, un rapport intermédiaire à la demande du CSIRT ou de l'autorité, puis un rapport final au plus tard un mois après la notification d'incident. Si l'incident est encore en cours à cette échéance, un rapport d'avancement est remis, puis le rapport final dans le mois qui suit la fin du traitement.",
     "options_explanations": [
-      "Faux : la diapo ne fixe pas 24 heures pour le rapport final ; dans le texte de NIS2, le délai de 24 heures correspond à l'alerte précoce, première étape du signalement.",
-      "Faux : 72 heures ne correspond pas au rapport final dans le cours.",
-      "Juste : le rapport final est dû au plus tard un mois après la notification initiale.",
-      "Faux : aucun délai de six mois n'est mentionné."
+      "Faux : le délai de 24 heures correspond à l'alerte précoce, première étape du signalement.",
+      "Faux : 72 heures est le délai de la notification d'incident, deuxième étape, pas celui du rapport final.",
+      "Juste : le rapport final est dû au plus tard un mois après la notification d'incident.",
+      "Faux : aucun délai de six mois n'est prévu par NIS2."
     ],
-    "source": "Module 3, diapo 18 (Quelles sont les obligations des entités ?)"
+    "source": "Directive (UE) 2022/2555 (NIS2), art. 23"
   },
   {
     "id": "m3-10",
-    "category": "slides",
-    "theme": "Module 3 : NIS2",
-    "question": "Comment la directive NIS2 est-elle composée selon la diapo « Composants de la directive » ?",
+    "category": "bases",
+    "theme": "NIS2",
+    "question": "Comment la directive NIS2 (directive (UE) 2022/2555) est-elle structurée ?",
     "options": [
-      "1 directive, 9 chapitres, 46 articles, 3 annexes, 20 objectifs de sécurité",
-      "1 directive, 12 chapitres, 46 articles, 2 annexes, 23 objectifs de sécurité",
-      "1 règlement, 9 chapitres, 64 articles, 3 annexes, 20 objectifs de sécurité",
-      "1 directive, 9 chapitres, 46 articles, 3 annexes, 10 objectifs de sécurité"
+      "Une directive de 9 chapitres, 46 articles et 3 annexes",
+      "Une directive de 12 chapitres, 46 articles et 2 annexes",
+      "Un règlement de 9 chapitres, 64 articles et 3 annexes",
+      "Une directive de 9 chapitres, 46 articles et 1 annexe"
     ],
     "answers": [
       0
     ],
-    "explanation": "La diapo présente une directive commune comprenant 9 chapitres, 46 articles et 3 annexes, 20 objectifs de sécurité et 27 États membres, au service d'un seul objectif : un niveau commun élevé de cybersécurité à travers l'Union européenne.",
+    "explanation": "NIS2 est une directive de 9 chapitres, 46 articles et 3 annexes, qui s'adresse aux 27 États membres avec un seul objectif : un niveau commun élevé de cybersécurité dans l'Union. Les 20 objectifs de sécurité souvent associés à NIS2 en France ne figurent pas dans la directive : ils viennent du ReCyF, le référentiel de l'ANSSI.",
     "options_explanations": [
-      "Juste : ce sont exactement les chiffres de la diapo.",
-      "Faux : le nombre de chapitres, d'annexes et d'objectifs est erroné.",
+      "Juste : c'est la structure du texte.",
+      "Faux : le nombre de chapitres et d'annexes est erroné.",
       "Faux : NIS2 est une directive, pas un règlement, et elle compte 46 articles.",
-      "Faux : la diapo et le ReCyF comptent 20 objectifs de sécurité, pas 10."
+      "Faux : la directive compte 3 annexes : l'annexe I (secteurs hautement critiques), l'annexe II (autres secteurs critiques) et l'annexe III (tableau de correspondance)."
     ],
-    "source": "Module 3, diapo 17 (Présentation NIS2 : composants de la directive)"
+    "source": "Directive (UE) 2022/2555 (NIS2)"
   },
   {
     "id": "m3-11",
-    "category": "slides",
-    "theme": "Module 3 : NIS2",
+    "category": "bases",
+    "theme": "NIS2",
     "question": "Parmi ces objectifs de sécurité du ReCyF, lequel s'applique aux seules entités essentielles (EE) ?",
     "options": [
       "Audit de la sécurité des systèmes d'information",
@@ -252,12 +252,12 @@
       "Faux : la continuité et reprise d'activité (objectif 13) concerne toutes les entités.",
       "Faux : la gestion des identités et des accès (objectif 10) s'applique à toutes les entités."
     ],
-    "source": "Module 3, diapo 22 (Liste des objectifs de sécurité NIS2 issus de ReCyF)"
+    "source": "ANSSI, ReCyF (Référentiel Cyber France), objectifs de sécurité"
   },
   {
     "id": "m3-12",
-    "category": "slides",
-    "theme": "Module 3 : NIS2",
+    "category": "bases",
+    "theme": "NIS2",
     "question": "Parmi les parties prenantes de NIS2, laquelle soutient les États membres dans l'élaboration d'une stratégie nationale et d'indicateurs clés de performance pour l'évaluer ?",
     "options": [
       "Le Groupe de Coopération",
@@ -268,23 +268,23 @@
     "answers": [
       3
     ],
-    "explanation": "Le tableau des parties prenantes attribue à l'ENISA le soutien aux États membres pour élaborer une stratégie nationale et des indicateurs clés de performance. Le Groupe de Coopération fournit des lignes directrices et facilite l'échange d'expériences, le CSIRT est informé des incidents importants.",
+    "explanation": "L'ENISA soutient les États membres pour élaborer une stratégie nationale de cybersécurité et des indicateurs clés de performance pour l'évaluer. Le Groupe de Coopération fournit des lignes directrices et facilite l'échange d'expériences, le CSIRT est informé des incidents importants.",
     "options_explanations": [
       "Faux : le Groupe de Coopération aide à fournir des lignes directrices et facilite le partage de recommandations ; il ne porte pas ce rôle d'appui à la stratégie et aux KPI.",
       "Faux : le CSIRT est l'autorité informée en cas d'incident de cybersécurité important.",
       "Faux : les entités essentielles sont responsables de la mise en œuvre des mesures de sécurité, pas du soutien aux États.",
-      "Juste : c'est le rôle attribué à l'ENISA sur la diapo."
+      "Juste : c'est le rôle attribué à l'ENISA."
     ],
-    "source": "Module 3, diapo 20 (Les parties-prenantes NIS2)"
+    "source": "Directive (UE) 2022/2555 (NIS2)"
   },
   {
     "id": "m3-13",
-    "category": "slides",
-    "theme": "Module 3 : comparaison NIS2 / CRA",
+    "category": "bases",
+    "theme": "Réglementations",
     "question": "Plusieurs réponses possibles. Quelles affirmations comparant NIS2 et le CRA sont exactes ?",
     "options": [
       "NIS2 est une directive qui doit être transposée, alors que le CRA est un règlement directement applicable dans toute l'UE.",
-      "NIS2 concerne plus de 400 000 entreprises en Europe couvrant 18 secteurs.",
+      "NIS2 couvre 18 secteurs d'activité : 11 secteurs hautement critiques (annexe I) et 7 autres secteurs critiques (annexe II).",
       "Pour un fabricant soumis aux deux textes, les obligations du CRA remplacent celles de NIS2.",
       "Le CRA s'appuie sur la surveillance du marché, les organismes notifiés et l'ENISA, tandis que NIS2 s'appuie sur les autorités nationales compétentes et les CSIRT."
     ],
@@ -293,20 +293,20 @@
       1,
       3
     ],
-    "explanation": "La diapo résume : NIS2 régit l'entité, le CRA régit le produit. Les deux textes partagent des objectifs (gestion des risques, gestion des vulnérabilités, signalement, chaîne d'approvisionnement), mais leurs obligations se cumulent sans s'annuler. Les instruments et les autorités diffèrent.",
+    "explanation": "NIS2 régit l'entité, le CRA régit le produit. Les deux textes partagent des objectifs (gestion des risques, gestion des vulnérabilités, signalement, chaîne d'approvisionnement), mais leurs obligations se cumulent sans s'annuler. Les instruments et les autorités diffèrent.",
     "options_explanations": [
-      "Juste : c'est la ligne « Instrument » de la comparaison.",
-      "Juste : c'est la ligne « Qui ? » côté NIS2.",
-      "Faux : la diapo insiste sur le fait que les obligations se cumulent sans s'annuler.",
-      "Juste : c'est la ligne « Autorité » pour chacun des deux textes."
+      "Juste : NIS2 est une directive à transposer, le CRA un règlement d'application directe.",
+      "Juste : les annexes I et II de NIS2 listent 11 et 7 secteurs, soit 18 au total.",
+      "Faux : les obligations des deux textes se cumulent sans s'annuler.",
+      "Juste : ce sont les autorités respectives de chacun des deux textes."
     ],
-    "source": "Module 3, diapo 25 (NIS 2 régit l'entité, le CRA régit le produit)"
+    "source": "Directive (UE) 2022/2555 (NIS2), annexes I et II ; Règlement (UE) 2024/2847 (CRA)"
   },
   {
     "id": "m3-14",
-    "category": "slides",
-    "theme": "Module 3 : CRA",
-    "question": "Selon le calendrier du CRA, à partir de quelle date s'appliquent les obligations de signalement des vulnérabilités activement exploitées et des incidents graves ?",
+    "category": "bases",
+    "theme": "CRA",
+    "question": "À partir de quelle date s'appliquent les obligations du CRA relatives au signalement des vulnérabilités activement exploitées et des incidents graves ?",
     "options": [
       "10 décembre 2024",
       "11 juin 2026",
@@ -316,19 +316,19 @@
     "answers": [
       2
     ],
-    "explanation": "La frise du CRA place les obligations de signalement au 11 septembre 2026, avant la date limite générale de mise en conformité fixée au 11 décembre 2027. Le règlement est entré en vigueur le 10 décembre 2024 et la notification des organismes d'évaluation de la conformité intervient le 11 juin 2026.",
+    "explanation": "L'article 71 du CRA fixe l'application des obligations de signalement (art. 14) au 11 septembre 2026, avant la date d'application générale du 11 décembre 2027. Le règlement est entré en vigueur le 10 décembre 2024 et les dispositions sur la notification des organismes d'évaluation de la conformité s'appliquent depuis le 11 juin 2026.",
     "options_explanations": [
       "Faux : le 10 décembre 2024 est la date d'entrée en vigueur du règlement, pas celle des obligations de signalement.",
       "Faux : le 11 juin 2026 correspond à la notification des organismes d'évaluation de la conformité.",
-      "Juste : c'est la date des obligations de signalement sur la frise.",
+      "Juste : c'est la date d'application de l'article 14.",
       "Faux : le 11 décembre 2027 est la date limite de mise en conformité pour l'ensemble des autres exigences."
     ],
-    "source": "Module 3, diapo 27 (Synthèse CRA : historique et futures échéances)"
+    "source": "Règlement (UE) 2024/2847 (CRA), art. 71"
   },
   {
     "id": "m3-15",
-    "category": "slides",
-    "theme": "Module 3 : CRA",
+    "category": "bases",
+    "theme": "CRA",
     "question": "Au titre du CRA, pendant combien de temps le fabricant doit-il gérer les vulnérabilités d'un produit et maintenir disponible chaque mise à jour de sécurité ?",
     "options": [
       "Gérer les vulnérabilités pendant au moins 2 ans et maintenir les mises à jour 5 ans",
@@ -339,19 +339,19 @@
     "answers": [
       1
     ],
-    "explanation": "La diapo sur le fabricant (art. 13, § 8 et 9) indique une gestion des vulnérabilités pendant au moins 5 ans, sauf durée d'utilisation prévue plus courte, et le maintien de chaque mise à jour de sécurité pendant au moins 10 ans. La date de fin de période d'assistance doit être communiquée au moment de l'achat.",
+    "explanation": "L'article 13 du CRA (§ 8 et 9) impose une gestion des vulnérabilités pendant au moins 5 ans, sauf durée d'utilisation prévue plus courte, et le maintien de chaque mise à jour de sécurité pendant au moins 10 ans ou pendant le reste de la période d'assistance si elle est plus longue. La date de fin de période d'assistance doit être communiquée au moment de l'achat.",
     "options_explanations": [
       "Faux : les deux durées sont sous-estimées.",
       "Juste : 5 ans minimum pour la période d'assistance et 10 ans pour la disponibilité des mises à jour.",
       "Faux : les durées sont inversées.",
       "Faux : le CRA fixe bien une durée minimale de 5 ans, avec une exception si la durée d'utilisation prévue est plus courte."
     ],
-    "source": "Module 3, diapo 31 (Fabricant : le rôle central)"
+    "source": "Règlement (UE) 2024/2847 (CRA), art. 13, § 8, 9 et 19"
   },
   {
     "id": "m3-16",
-    "category": "slides",
-    "theme": "Module 3 : CRA",
+    "category": "bases",
+    "theme": "CRA",
     "question": "À qui le fabricant doit-il notifier les vulnérabilités activement exploitées et les incidents graves au titre de l'article 14 du CRA ?",
     "options": [
       "Au CSIRT désigné comme coordinateur et à l'ENISA, en informant les utilisateurs concernés",
@@ -362,19 +362,19 @@
     "answers": [
       0
     ],
-    "explanation": "La diapo sur le fabricant précise, pour le signalement (art. 14), une notification au CSIRT désigné comme coordinateur et à l'ENISA, ainsi que l'information des utilisateurs concernés. Le cours mentionne aussi une capacité de signalement 24 h / 72 h à prévoir côté PSIRT.",
+    "explanation": "L'article 14 du CRA prévoit une notification au CSIRT désigné comme coordinateur et à l'ENISA, via la plateforme unique de signalement, ainsi que l'information des utilisateurs concernés. Le fabricant doit donc disposer d'une capacité de signalement rapide : alerte précoce sous 24 heures, puis notification sous 72 heures.",
     "options_explanations": [
-      "Juste : c'est la formulation de la diapo pour l'article 14.",
+      "Juste : ce sont les destinataires prévus par l'article 14.",
       "Faux : l'organisme notifié intervient dans l'évaluation de la conformité, pas comme destinataire des signalements.",
       "Faux : c'est l'inverse, le distributeur informe le fabricant des vulnérabilités ; le fabricant reste responsable de la notification.",
       "Faux : la CNIL et le DPO relèvent de la protection des données personnelles (RGPD), pas du signalement CRA."
     ],
-    "source": "Module 3, diapo 31 (Fabricant : le rôle central) ; diapo 35 pour le 24 h / 72 h"
+    "source": "Règlement (UE) 2024/2847 (CRA), art. 14"
   },
   {
     "id": "m3-17",
-    "category": "slides",
-    "theme": "Module 3 : CRA",
+    "category": "bases",
+    "theme": "CRA",
     "question": "Quel est le plafond des amendes administratives prévues par le CRA en cas de non-respect des exigences essentielles (art. 13 et 14) ?",
     "options": [
       "Jusqu'à 10 M EUR ou 2 % du chiffre d'affaires annuel mondial",
@@ -385,19 +385,19 @@
     "answers": [
       1
     ],
-    "explanation": "La diapo des sanctions distingue trois cas. Le non-respect des exigences essentielles (art. 13 et 14) peut entraîner jusqu'à 15 M EUR ou 2,5 % du chiffre d'affaires annuel mondial. Les manquements aux obligations liées au cycle de vie du produit et aux demandes des autorités sont plafonnés, selon la diapo, à 10 M EUR ou 2 %. Écart avec le texte officiel : l'article 64 du CRA plafonne la fourniture d'informations inexactes, incomplètes ou trompeuses aux autorités et organismes notifiés à 5 M EUR ou 1 %, et non 10 M EUR ou 2 %. Ce point ne change pas la réponse à la question, qui porte sur les exigences essentielles.",
+    "explanation": "L'article 64 du CRA distingue trois plafonds. Le non-respect des exigences essentielles et des obligations des articles 13 et 14 peut entraîner jusqu'à 15 M EUR ou 2,5 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu. Les autres obligations du règlement sont plafonnées à 10 M EUR ou 2 %, et la fourniture d'informations inexactes, incomplètes ou trompeuses aux organismes notifiés ou aux autorités à 5 M EUR ou 1 %.",
     "options_explanations": [
-      "Faux : selon la diapo, ce plafond vise les obligations de cycle de vie du produit et les réponses aux demandes des autorités, pas les exigences essentielles.",
-      "Juste : c'est le plafond indiqué pour les exigences essentielles.",
-      "Faux : ces montants ne figurent pas dans la diapo du CRA ; c'est une confusion classique avec d'autres textes.",
-      "Faux : ce plafond ne concerne pas les exigences essentielles. La diapo ne le mentionne pas, mais l'article 64 du CRA l'applique à la fourniture d'informations inexactes ou trompeuses aux autorités."
+      "Faux : ce plafond (art. 64, § 3) vise les autres obligations du règlement, notamment celles des importateurs et distributeurs, pas les exigences essentielles.",
+      "Juste : c'est le plafond de l'article 64, § 2 pour les exigences essentielles et les articles 13 et 14.",
+      "Faux : ces montants ne figurent pas dans le CRA ; c'est une confusion classique avec le RGPD.",
+      "Faux : ce plafond (art. 64, § 4) vise la fourniture d'informations inexactes, incomplètes ou trompeuses aux organismes notifiés ou aux autorités."
     ],
-    "source": "Module 3, diapo 34 (Obligations et sanctions en cas de non-conformité)"
+    "source": "Règlement (UE) 2024/2847 (CRA), art. 64"
   },
   {
     "id": "m3-18",
-    "category": "slides",
-    "theme": "Module 3 : CRA",
+    "category": "bases",
+    "theme": "CRA",
     "question": "Une entreprise française achète des caméras connectées à un fabricant européen et les revend sur le marché de l'Union sous sa propre marque, sans autre modification. Quel rôle le CRA lui attribue-t-il pour ce produit ?",
     "options": [
       "Distributeur, car elle n'altère pas les propriétés du produit",
@@ -408,13 +408,13 @@
     "answers": [
       2
     ],
-    "explanation": "Selon la diapo « Quel est mon rôle ? », un importateur ou un distributeur qui met un produit sur le marché sous son propre nom ou sa propre marque, ou qui y apporte une modification substantielle, est considéré comme un fabricant (art. 21). Le rôle s'apprécie produit par produit, et le fabricant supporte les obligations les plus étendues.",
+    "explanation": "Un importateur ou un distributeur qui met un produit sur le marché sous son propre nom ou sa propre marque, ou qui y apporte une modification substantielle, est considéré comme un fabricant (art. 21 du CRA). Le rôle s'apprécie produit par produit, et le fabricant supporte les obligations les plus étendues.",
     "options_explanations": [
       "Faux : sans le changement de marque elle serait distributeur, mais la commercialisation sous sa propre marque la requalifie en fabricant.",
       "Faux : le mandataire agit sur mandat écrit du fabricant pour des tâches déterminées ; ce n'est pas le cas ici.",
       "Juste : c'est la règle de requalification en fabricant de l'article 21.",
       "Faux : l'intendant de logiciels ouverts est une personne morale qui soutient le développement de logiciels libres destinés à des activités commerciales, ce qui ne correspond pas à la situation."
     ],
-    "source": "Module 3, diapo 33 (Quel est mon rôle ?) ; diapo 30 (Opérateurs économiques définis par le CRA)"
+    "source": "Règlement (UE) 2024/2847 (CRA), art. 3 et 21"
   }
 ]
