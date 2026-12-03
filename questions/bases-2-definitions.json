@@ -162,7 +162,14 @@
       "Faux : le développé est correct, mais l'ISO publie la norme ISO 27001, pas COBIT.",
       "Faux : développé inventé ; l'ANSSI publie notamment la méthode EBIOS Risk Manager, pas COBIT."
     ],
-    "source": "ISACA, COBIT"
+    "source": "ISACA, COBIT",
+    "no_expand": [
+      "COBIT",
+      "ISACA",
+      "ISO",
+      "NIST",
+      "ANSSI"
+    ]
   },
   {
     "id": "m2-08",
@@ -346,6 +353,9 @@
       "Faux : la signification est correcte, mais pour cette activité le RSSI est Réalisateur (R) et c'est la DG qui valide (A).",
       "Faux : « qui conseille ? » correspond à C (Consulté), et le DPO est C et I pour cette activité."
     ],
-    "source": ""
+    "source": "",
+    "no_expand": [
+      "RACI"
+    ]
   }
 ]

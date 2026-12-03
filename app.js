@@ -6,7 +6,65 @@
   var COUNTS = [10, 20, 40, 0]; // 0 = toutes
   var LETTERS = ["1", "2", "3", "4", "5", "6"];
 
+  var GLOSSARY = window.QUIZ_GLOSSARY || {};
+
   var $ = function (id) { return document.getElementById(id); };
+
+  // ---------- Acronymes : sens entre parenthèses ----------
+  function norm(s) {
+    return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  }
+  function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\\/]/g, "\\$&"); }
+  var acronymRe = (function () {
+    var keys = Object.keys(GLOSSARY).sort(function (a, b) { return b.length - a.length; });
+    if (!keys.length) return null;
+    return new RegExp("(?<![\\p{L}\\p{N}_.\\-/])(" + keys.map(escapeRe).join("|") + ")(?![\\p{L}\\p{N}_\\-/])", "gu");
+  })();
+  // Le texte donne-t-il déjà le sens de ce sigle juste à côté ?
+  // Cas couverts : « Sens complet (SIGLE) », « SIGLE (sens complet) », « SIGLE signifie sens complet ».
+  function covers(chunk, meaning) {
+    var win = norm(chunk);
+    var words = norm(meaning.split(",")[0]).split(/[^a-z0-9]+/).filter(function (w) { return w.length > 3; });
+    if (!words.length) return false;
+    var hits = words.filter(function (w) { return win.indexOf(w) !== -1; }).length;
+    return hits / words.length >= 0.6;
+  }
+  function alreadyExplained(text, index, len, meaning) {
+    var before = text.slice(Math.max(0, index - meaning.length - 5), index);
+    var after = text.slice(index + len);
+    if (/\(\s*$/.test(before) && covers(before, meaning)) return true;
+    if (/^\s*(\(|:|=|signifie|désigne|veut dire|est l'acronyme|correspond)/i.test(after) && covers(after.slice(0, 160), meaning)) return true;
+    return false;
+  }
+  // Renvoie un fragment DOM où chaque sigle est suivi de son sens entre parenthèses.
+  function withAcronyms(text, q, skip) {
+    var frag = document.createDocumentFragment();
+    if (!text) return frag;
+    if (skip === true || !acronymRe) { frag.appendChild(document.createTextNode(text)); return frag; }
+    var local = (q && q.glossary) || {};
+    var last = 0;
+    text.replace(acronymRe, function (m, key, offset) {
+      var meaning = local[key] || GLOSSARY[key];
+      if (!meaning || (skip && skip.indexOf(key) !== -1) || alreadyExplained(text, offset, m.length, meaning)) return m;
+      frag.appendChild(document.createTextNode(text.slice(last, offset + m.length)));
+      var span = document.createElement("span");
+      span.className = "acr";
+      span.textContent = " (" + meaning + ")";
+      frag.appendChild(span);
+      last = offset + m.length;
+      return m;
+    });
+    frag.appendChild(document.createTextNode(text.slice(last)));
+    return frag;
+  }
+  function fill(el, text, q, skip) {
+    el.textContent = "";
+    el.appendChild(withAcronyms(text, q, skip));
+  }
+  // Dans l'énoncé et les propositions, on ne donne pas le sens quand il serait la réponse.
+  function stemSkip(q) {
+    return q.category === "acronymes" ? true : (q.no_expand || null);
+  }
   var state = {
     selectedCats: CATS.map(function (c) { return c.id; }),
     count: 20,
@@ -128,7 +186,7 @@
     $("progress-label").textContent = (state.index + 1) + " / " + state.queue.length;
     setBar(state.index / state.queue.length);
     $("q-theme").textContent = q.theme || "";
-    $("q-text").textContent = q.question;
+    fill($("q-text"), q.question, q, stemSkip(q));
     $("q-multi").hidden = q.answers.length < 2 || /plusieurs réponses/i.test(q.question);
     var ol = $("q-options");
     ol.innerHTML = "";
@@ -140,7 +198,7 @@
       li.dataset.orig = orig;
       li.innerHTML = '<span class="num"></span><span class="body"><span class="label"></span></span>';
       li.querySelector(".num").textContent = LETTERS[pos];
-      li.querySelector(".label").textContent = q.options[orig];
+      fill(li.querySelector(".label"), q.options[orig], q, stemSkip(q));
       var toggle = function () {
         if (state.answered) return;
         var k = state.picked.indexOf(orig);
@@ -190,7 +248,7 @@
       if (why) {
         var w = document.createElement("span");
         w.className = "why";
-        w.textContent = why;
+        w.appendChild(withAcronyms(why, q));
         body.appendChild(w);
       }
     });
@@ -198,8 +256,8 @@
     var v = $("q-verdict");
     v.textContent = ok ? "Bonne réponse" : "Pas tout à fait";
     v.className = "verdict " + (ok ? "ok" : "ko");
-    $("q-explanation").textContent = q.explanation || "";
-    $("q-source").textContent = q.source ? "Source : " + q.source : "";
+    fill($("q-explanation"), q.explanation || "", q);
+    fill($("q-source"), q.source ? "Source : " + q.source : "", q);
     $("q-feedback").hidden = false;
     $("btn-validate").hidden = true;
     $("btn-next").hidden = false;
@@ -226,10 +284,10 @@
     wrong.forEach(function (r) {
       var li = document.createElement("li");
       var p = document.createElement("div");
-      p.textContent = r.q.question;
+      p.appendChild(withAcronyms(r.q.question, r.q, stemSkip(r.q)));
       var a = document.createElement("div");
       a.className = "ans";
-      a.textContent = "Réponse : " + r.q.answers.map(function (i) { return r.q.options[i]; }).join(" ; ");
+      a.appendChild(withAcronyms("Réponse : " + r.q.answers.map(function (i) { return r.q.options[i]; }).join(" ; "), r.q, stemSkip(r.q)));
       li.appendChild(p);
       li.appendChild(a);
       ol.appendChild(li);

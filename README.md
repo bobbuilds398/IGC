@@ -12,6 +12,8 @@ Petit site de révision en mode quiz, pensé pour le téléphone. 116 questions 
 | Aller plus loin | Panoramas de la menace (ANSSI, ENISA, WEF), NIST CSF 2.0, modèle des trois lignes, EBIOS RM, détails de la LPM, de NIS2, du ReCyF et du CRA | 36 |
 | Acronymes | Les sigles de la cybergouvernance | 20 |
 
+Chaque acronyme est suivi de son sens entre parenthèses, sauf dans l'énoncé et les propositions quand ce sens serait la réponse. Les sens sont définis dans `data/glossaire.js`.
+
 À l'accueil, on choisit une ou plusieurs catégories et le nombre de questions. À la fin, le bouton « Revoir mes erreurs » relance uniquement les questions ratées.
 
 ## Fiabilité
@@ -22,6 +24,7 @@ Chaque question a été relue par un vérificateur indépendant, qui a contrôl�
 
 1. Déclarer la catégorie dans `data/categories.js` si elle est nouvelle.
 2. Ajouter un fichier `questions/<nom>.json` au même format que les autres. `category` reprend l'id de la catégorie, et `answers` donne les index des bonnes réponses, en partant de 0.
-3. Lancer `python3 tools/build.py`. Le script contrôle le format et régénère `data/questions.js`.
+3. Si la question utilise un nouveau sigle, l'ajouter dans `data/glossaire.js`. Champs facultatifs d'une question : `glossary` (sens propre à la question) et `no_expand` (sigles à ne pas développer dans l'énoncé et les propositions).
+4. Lancer `python3 tools/build.py`. Le script contrôle le format et régénère `data/questions.js`.
 
 Le site est statique (HTML, CSS et JS, sans dépendance). Il fonctionne aussi en ouvrant `index.html` directement.

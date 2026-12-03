@@ -602,7 +602,10 @@ window.QUIZ_QUESTIONS = [
    "Juste : la recherche d'automates exposés via Modbus, avec des scripts pour Schneider, Siemens et Rockwell, fait partie des techniques décrites.",
    "Faux : le rapport ne donne pas de recommandations."
   ],
-  "source": "CERT-FR, rapport du 9 novembre 2026 sur les acteurs iraniens liés au CGRI"
+  "source": "CERT-FR, rapport du 9 novembre 2026 sur les acteurs iraniens liés au CGRI",
+  "glossary": {
+   "DGA": "Direction générale de l'armement"
+  }
  },
  {
   "id": "apl-m1-07",
@@ -1814,7 +1817,14 @@ window.QUIZ_QUESTIONS = [
    "Faux : le développé est correct, mais l'ISO publie la norme ISO 27001, pas COBIT.",
    "Faux : développé inventé ; l'ANSSI publie notamment la méthode EBIOS Risk Manager, pas COBIT."
   ],
-  "source": "ISACA, COBIT"
+  "source": "ISACA, COBIT",
+  "no_expand": [
+   "COBIT",
+   "ISACA",
+   "ISO",
+   "NIST",
+   "ANSSI"
+  ]
  },
  {
   "id": "m2-08",
@@ -1998,7 +2008,10 @@ window.QUIZ_QUESTIONS = [
    "Faux : la signification est correcte, mais pour cette activité le RSSI est Réalisateur (R) et c'est la DG qui valide (A).",
    "Faux : « qui conseille ? » correspond à C (Consulté), et le DPO est C et I pour cette activité."
   ],
-  "source": ""
+  "source": "",
+  "no_expand": [
+   "RACI"
+  ]
  },
  {
   "id": "m3-01",

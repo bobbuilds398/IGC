@@ -137,7 +137,10 @@
       "Juste : la recherche d'automates exposés via Modbus, avec des scripts pour Schneider, Siemens et Rockwell, fait partie des techniques décrites.",
       "Faux : le rapport ne donne pas de recommandations."
     ],
-    "source": "CERT-FR, rapport du 9 novembre 2026 sur les acteurs iraniens liés au CGRI"
+    "source": "CERT-FR, rapport du 9 novembre 2026 sur les acteurs iraniens liés au CGRI",
+    "glossary": {
+      "DGA": "Direction générale de l'armement"
+    }
   },
   {
     "id": "apl-m1-07",
