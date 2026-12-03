@@ -326,5 +326,100 @@
    "Faux : la responsabilité ne s'externalise pas ; NIS2 la place sur les organes de direction."
   ],
   "source": "Directive (UE) 2022/2555 (NIS2), art. 20"
+ },
+ {
+  "id": "bases-c-15",
+  "category": "bases",
+  "theme": "Convaincre la direction",
+  "question": "Dans NIS2, quelle mesure l'autorité compétente peut-elle aller jusqu'à demander à l'égard d'un dirigeant d'une entité essentielle (EE) qui ne se conforme pas ?",
+  "options": [
+   "Lui infliger personnellement une peine de prison",
+   "Lui interdire temporairement d'exercer des fonctions de direction dans l'entité",
+   "Lui retirer définitivement le droit de diriger toute entreprise dans l'UE",
+   "Aucune : NIS2 ne vise que l'entité, jamais ses dirigeants"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "L'article 32, paragraphe 5, de NIS2 permet, pour une EE qui ne remédie pas aux manquements constatés, de demander aux organes ou juridictions compétents d'interdire temporairement à toute personne exerçant des responsabilités dirigeantes au niveau de directeur général ou de représentant légal d'exercer des fonctions de direction dans cette entité. Avec l'article 20, qui rend les organes de direction responsables des manquements, et l'article 32, paragraphe 6, c'est un argument fort pour impliquer la direction.",
+  "options_explanations": [
+   "Faux : NIS2 prévoit des sanctions administratives, pas de peine de prison.",
+   "Juste : l'article 32, paragraphe 5, prévoit une interdiction temporaire d'exercer des fonctions de direction dans l'entité, jusqu'à la mise en conformité.",
+   "Faux : l'interdiction est temporaire et limitée à l'entité concernée.",
+   "Faux : l'article 20 permet de tenir les organes de direction responsables, et l'article 32 (paragraphes 5 et 6) vise les dirigeants des EE."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 20 et 32"
+ },
+ {
+  "id": "bases-c-16",
+  "category": "bases",
+  "theme": "Convaincre la direction",
+  "question": "Selon DORA, qui porte la responsabilité ultime de la gestion du risque lié aux TIC dans une entité financière ?",
+  "options": [
+   "Le RSSI",
+   "Le DSI",
+   "L'organe de direction",
+   "Le prestataire tiers de services TIC"
+  ],
+  "answers": [
+   2
+  ],
+  "explanation": "L'article 5 de DORA confie à l'organe de direction la responsabilité ultime de la gestion du risque lié aux TIC. Ses membres doivent maintenir des connaissances et des compétences suffisantes, notamment par une formation régulière.",
+  "options_explanations": [
+   "Faux : le RSSI pilote la sécurité au quotidien, mais la responsabilité ultime reste à l'organe de direction.",
+   "Faux : le DSI gère le système d'information, mais ne porte pas la responsabilité ultime.",
+   "Juste : article 5 de DORA, l'organe de direction porte la responsabilité ultime.",
+   "Faux : l'entité financière reste pleinement responsable même quand elle externalise (article 28)."
+  ],
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 5 et 28"
+ },
+ {
+  "id": "bases-c-17",
+  "category": "bases",
+  "theme": "Convaincre la direction",
+  "question": "Plusieurs réponses possibles. Quelles pratiques aident à convaincre un comité de direction d'investir dans la cybersécurité ?",
+  "options": [
+   "Partir des enjeux métiers et de quelques scénarios de risque concrets",
+   "Chiffrer l'impact possible d'un incident et le comparer au coût des mesures proposées",
+   "Présenter en détail les vulnérabilités techniques et les outils de sécurité",
+   "Promettre qu'avec le budget demandé le risque sera ramené à zéro"
+  ],
+  "answers": [
+   0,
+   1
+  ],
+  "explanation": "Une direction décide sur des risques, des coûts et des obligations. On part des enjeux métiers et de scénarios concrets, on chiffre l'impact et le coût des mesures, on propose des options avec les décisions attendues. Le jargon technique et la promesse d'un risque nul desservent le message : le risque zéro n'existe pas, il faut décider du niveau de risque accepté.",
+  "options_explanations": [
+   "Juste : la direction raisonne en impact sur l'activité.",
+   "Juste : comparer le coût d'un incident à celui des mesures parle le langage de la direction.",
+   "Faux : le détail technique noie le message ; mieux vaut une cartographie des risques et peu de jargon.",
+   "Faux : le risque zéro n'existe pas ; la direction doit décider du niveau de risque accepté."
+  ],
+  "source": ""
+ },
+ {
+  "id": "bases-c-18",
+  "category": "bases",
+  "theme": "Convaincre la direction",
+  "question": "Plusieurs réponses possibles. Quels plafonds d'amende sont exacts ?",
+  "options": [
+   "RGPD : 20 M€ ou 4 % du chiffre d'affaires annuel mondial",
+   "CRA, non-respect des exigences essentielles : 15 M€ ou 2,5 % du chiffre d'affaires annuel mondial",
+   "NIS2, entité essentielle : 10 M€ ou 2 % du chiffre d'affaires annuel mondial",
+   "DORA : 10 M€ ou 2 % du chiffre d'affaires annuel mondial pour toute entité financière"
+  ],
+  "answers": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Les plafonds sont fixés par chaque texte, le montant le plus élevé étant retenu : RGPD art. 83 (20 M€ ou 4 %), CRA art. 64 (15 M€ ou 2,5 % pour les exigences essentielles), NIS2 art. 34 (10 M€ ou 2 % pour une EE, 7 M€ ou 1,4 % pour une EI). DORA ne fixe pas de plafond chiffré pour les entités financières : il laisse aux États membres le soin de prévoir les sanctions (art. 50) ; seule l'astreinte des prestataires tiers critiques de services TIC est chiffrée (jusqu'à 1 % du chiffre d'affaires quotidien moyen mondial, art. 35).",
+  "options_explanations": [
+   "Juste : RGPD, article 83.",
+   "Juste : CRA, article 64.",
+   "Juste : NIS2, article 34, pour une entité essentielle.",
+   "Faux : DORA laisse aux États membres le soin de fixer les sanctions des entités financières ; ce plafond est celui de NIS2 pour une EE."
+  ],
+  "source": "RGPD art. 83 ; règlement (UE) 2024/2847 (CRA) art. 64 ; directive (UE) 2022/2555 (NIS2) art. 34 ; règlement (UE) 2022/2554 (DORA) art. 35 et 50"
  }
 ]

@@ -15,7 +15,7 @@ Les fiches sont dans `fiches/<catégorie>--<NN>-<nom>.md` ; `tools/build.py` les
 
 | Catégorie | Contenu | Questions |
 | --- | --- | --- |
-| Bases de la gouvernance | Menace cyber, définitions, acteurs, référentiels, LPM, NIS2, CRA, DORA, cybergouvernance de groupe | 74 |
+| Bases de la gouvernance | Menace cyber, définitions, acteurs, référentiels, LPM, NIS2, CRA, DORA, cybergouvernance de groupe | 78 |
 | Aller plus loin | Panoramas de la menace (ANSSI, ENISA, WEF), NIST CSF 2.0, modèle des trois lignes, EBIOS RM, détails de la LPM, de NIS2, du ReCyF et du CRA ; cybercriminalité en 2025 (rapport du ministère de l'Intérieur) | 51 |
 | Acronymes | Les sigles de la cybergouvernance, dont COBIT et GRC | 30 |
 

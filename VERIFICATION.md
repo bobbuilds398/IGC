@@ -1,6 +1,6 @@
 # Rapport de vérification
 
-Chaque lot de questions a été rédigé par un agent, puis contrôlé question par question par un agent vérificateur indépendant : exactitude et complétude des bonnes réponses, distracteurs réellement faux, explications justes et alignées sur chaque proposition, référence citée. Bilan : 155 questions, 131 validées telles quelles, 24 corrigées, aucune supprimée.
+Chaque lot de questions a été rédigé par un agent, puis contrôlé question par question par un agent vérificateur indépendant : exactitude et complétude des bonnes réponses, distracteurs réellement faux, explications justes et alignées sur chaque proposition, référence citée. Bilan : 159 questions, 133 validées telles quelles, 26 corrigées, aucune supprimée.
 
 ## questions/bases-1-contexte-menace.json
 
