@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5b3fd1">
+  <title>Quiz gouvernance cyber</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <button id="btn-home" class="icon-btn" aria-label="Accueil" hidden>&#8592;</button>
+    <h1>Quiz gouvernance cyber</h1>
+    <span id="progress-label" class="progress-label"></span>
+  </header>
+  <div class="progress"><div id="progress-bar"></div></div>
+
+  <main id="app">
+    <!-- Accueil -->
+    <section id="screen-home" class="screen">
+      <p class="intro">Choisis une ou plusieurs catégories, le nombre de questions, puis lance le quiz. Certaines questions ont plusieurs bonnes réponses : coche tout ce qui est juste, puis valide.</p>
+      <h2>Catégories</h2>
+      <div id="category-list" class="cards"></div>
+      <h2>Nombre de questions</h2>
+      <div id="count-list" class="chips"></div>
+      <label class="toggle"><input type="checkbox" id="opt-shuffle" checked> Mélanger les questions et les propositions</label>
+      <button id="btn-start" class="primary">Commencer</button>
+      <p id="best-score" class="muted"></p>
+    </section>
+
+    <!-- Question -->
+    <section id="screen-quiz" class="screen" hidden>
+      <p id="q-theme" class="theme"></p>
+      <h2 id="q-text" class="question"></h2>
+      <p id="q-multi" class="muted" hidden>Plusieurs réponses possibles.</p>
+      <ol id="q-options" class="options"></ol>
+      <div id="q-feedback" class="feedback" hidden>
+        <p id="q-verdict" class="verdict"></p>
+        <p id="q-explanation"></p>
+        <p id="q-source" class="muted"></p>
+      </div>
+      <div class="actions">
+        <button id="btn-validate" class="primary" disabled>Valider</button>
+        <button id="btn-next" class="primary" hidden>Question suivante</button>
+      </div>
+    </section>
+
+    <!-- Résultat -->
+    <section id="screen-result" class="screen" hidden>
+      <h2>Résultat</h2>
+      <p id="r-score" class="score"></p>
+      <p id="r-detail" class="muted"></p>
+      <div class="actions">
+        <button id="btn-retry-wrong" class="primary">Revoir mes erreurs</button>
+        <button id="btn-restart" class="secondary">Nouveau quiz</button>
+      </div>
+      <h3 id="r-wrong-title">Questions ratées</h3>
+      <ol id="r-wrong" class="wrong-list"></ol>
+    </section>
+  </main>
+
+  <script src="data/categories.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

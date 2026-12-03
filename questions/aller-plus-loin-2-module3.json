@@ -1,0 +1,468 @@
+[
+  {
+    "id": "apl-m3-01",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : LPM",
+    "question": "Quel texte a créé les obligations de cybersécurité des opérateurs d'importance vitale (OIV) sur leurs systèmes d'information d'importance vitale (SIIV) ?",
+    "options": [
+      "L'article 64 de la loi n° 2023-703 du 1er août 2023 (LPM 2024-2030)",
+      "L'arrêté du 2 juin 2006 fixant la liste des secteurs d'activité d'importance vitale",
+      "L'article 22 de la loi n° 2013-1168 du 18 décembre 2013 (LPM 2013), codifié aux articles L. 1332-6-1 et suivants du code de la défense",
+      "Le décret n° 2015-350 du 27 mars 2015"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "C'est l'article 22 de la LPM 2013 qui a ajouté au dispositif SAIV l'obligation de sécuriser les SIIV. Ses dispositions sont codifiées aux articles L. 1332-6-1 et suivants du code de la défense, et le décret n° 2015-351 en précise l'application.",
+    "options_explanations": [
+      "Faux : l'article 64 de la LPM 2024-2030 porte sur le filtrage et le blocage de noms de domaine par l'ANSSI, pas sur les obligations des OIV.",
+      "Faux : l'arrêté de 2006 fixe la liste des secteurs du dispositif SAIV, qui existait avant l'obligation cyber. Il ne crée pas les obligations sur les SIIV.",
+      "Juste : c'est l'apport de l'article 22 de la LPM 2013, codifié dans la partie législative du code de la défense.",
+      "Faux : le décret n° 2015-350 porte sur la qualification des produits de sécurité et des prestataires de confiance. Le décret d'application sur la sécurité des SI des OIV est le n° 2015-351."
+    ],
+    "source": "fiches-aller-plus-loin/01-LPM.md, section B (LPM 2013, article 22)"
+  },
+  {
+    "id": "apl-m3-02",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : LPM",
+    "question": "Selon la FAQ de l'ANSSI, quel délai minimal d'exécution s'applique à une demande de blocage ou de redirection d'un nom de domaine fondée sur l'article 64 de la LPM 2024-2030 (art. L. 2321-2-3 du code de la défense) ?",
+    "options": [
+      "Au moins 2 jours ouvrés, hors temps de propagation DNS",
+      "24 heures au maximum, propagation DNS comprise",
+      "Au moins 48 heures, comme pour la qualification d'une vulnérabilité signalée par l'ANSSI",
+      "Au moins 10 jours ouvrables, sauf urgence"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "La FAQ ANSSI indique un délai d'exécution d'au moins 2 jours ouvrés pour les résolveurs DNS et les registres et bureaux d'enregistrement, hors propagation DNS qui peut prendre jusqu'à 24 h. Les demandes passent par des canaux sécurisés convenus à l'avance.",
+    "options_explanations": [
+      "Juste : c'est le délai minimal prévu pour l'article 64.",
+      "Faux : les 24 heures correspondent à la durée possible de la propagation DNS, qui s'ajoute au délai d'exécution et n'en fait pas partie.",
+      "Faux : le délai d'au moins 48 h concerne l'article 66, quand l'ANSSI a elle-même signalé une faille à un éditeur et fixe le délai de qualification.",
+      "Faux : le délai d'au moins 10 jours ouvrables concerne l'information des utilisateurs que l'ANSSI peut imposer à un éditeur (article 66)."
+    ],
+    "source": "fiches-aller-plus-loin/01-LPM.md, section C (tableau, article 64)"
+  },
+  {
+    "id": "apl-m3-03",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : LPM",
+    "question": "L'article 65 de la LPM 2024-2030 permet à l'ANSSI d'obtenir des fournisseurs de résolveurs DNS les enregistrements DNS en cache. Quelles données sont exclues de cette communication ?",
+    "options": [
+      "Les noms de domaine résolus",
+      "Les journaux complémentaires et les données qui identifient la source de la connexion, comme l'adresse IP",
+      "Les copies horodatées des enregistrements",
+      "Les enregistrements postérieurs à la notification de la mesure"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "La FAQ ANSSI précise que l'article 65 exclut les journaux complémentaires et les données qui identifient la source de la connexion (adresse IP). La mesure n'est pas rétroactive : elle court à partir de la notification, et les copies sont horodatées.",
+    "options_explanations": [
+      "Faux : les noms de domaine résolus sont précisément le contenu des enregistrements DNS en cache visés par la mesure.",
+      "Juste : ces données sont exclues, ce qui limite l'atteinte à la vie privée des utilisateurs.",
+      "Faux : les copies horodatées ne sont pas exclues, elles sont au contraire la forme prévue de la communication.",
+      "Faux : c'est l'inverse. La mesure court à partir de la notification, donc ce sont les données antérieures qui ne sont pas couvertes, faute d'effet rétroactif."
+    ],
+    "source": "fiches-aller-plus-loin/01-LPM.md, section C (tableau, article 65)"
+  },
+  {
+    "id": "apl-m3-04",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : LPM",
+    "question": "Plusieurs réponses possibles. Quels garde-fous encadrent les marqueurs techniques et le recueil de données que l'ANSSI peut déployer chez les opérateurs au titre de l'article 67 de la LPM 2024-2030 ?",
+    "options": [
+      "L'avis conforme de l'ARCEP est requis pour le recueil de données",
+      "Les données utiles sont conservées 2 ans au maximum",
+      "Les données non utiles sont détruites sous 1 jour ouvré",
+      "Chaque mesure doit être autorisée au préalable par un juge des libertés et de la détention"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "La FAQ ANSSI décrit un contrôle par l'ARCEP (décision communiquée sans délai, demande de suspension possible, saisine du Conseil d'État, avis conforme pour le recueil), un contrôle de la CNIL, une conservation de 2 ans au maximum pour les données utiles et la destruction des autres sous 1 jour ouvré. Aucune autorisation judiciaire préalable n'est mentionnée.",
+    "options_explanations": [
+      "Juste : l'avis conforme de l'ARCEP est exigé pour le recueil de données.",
+      "Juste : la durée maximale de conservation des données utiles est de 2 ans.",
+      "Juste : les données qui ne sont pas utiles sont détruites sous 1 jour ouvré.",
+      "Faux : le contrôle est confié à une autorité administrative indépendante, l'ARCEP, avec possibilité de saisir le Conseil d'État. La fiche ne mentionne pas d'autorisation par un juge judiciaire."
+    ],
+    "source": "fiches-aller-plus-loin/01-LPM.md, section C (tableau, article 67)"
+  },
+  {
+    "id": "apl-m3-05",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : LPM",
+    "question": "L'article 66 de la LPM 2024-2030 (art. L. 2321-4-1 du code de la défense) impose un signalement à l'ANSSI. Qui est visé et que peut ensuite exiger l'ANSSI ?",
+    "options": [
+      "Les opérateurs de centres de données, qui doivent ensuite héberger des marqueurs techniques de l'ANSSI",
+      "Les OIV, qui doivent notifier sans délai les incidents sur leurs SIIV",
+      "Les fournisseurs de services SaaS en tant que tels, qui doivent informer leurs clients sous 72 heures",
+      "Les éditeurs de logiciels, y compris pour leurs produits fournis en SaaS ; l'ANSSI peut leur imposer d'informer les utilisateurs dans un délai d'au moins 10 jours ouvrables, sauf urgence"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "L'article 66 oblige les éditeurs de logiciels à signaler les vulnérabilités et incidents significatifs, y compris pour les produits en SaaS et les incidents sur leurs environnements de développement. L'ANSSI peut ensuite imposer l'information des utilisateurs dans un délai d'au moins 10 jours ouvrables, sauf urgence.",
+    "options_explanations": [
+      "Faux : les marqueurs techniques chez les hébergeurs et centres de données relèvent de l'article 67.",
+      "Faux : la notification des incidents des OIV sur leurs SIIV vient de la LPM 2013 (article 22), pas de l'article 66 de la LPM 2024.",
+      "Faux : la FAQ précise que les services eux-mêmes ne sont pas visés, seuls les produits logiciels le sont, même fournis en SaaS. Le délai de 72 heures n'est pas celui de l'article 66.",
+      "Juste : ce sont les destinataires et le délai d'information prévus par l'article 66."
+    ],
+    "source": "fiches-aller-plus-loin/01-LPM.md, section C (tableau, article 66)"
+  },
+  {
+    "id": "apl-m3-06",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : NIS2",
+    "question": "Selon l'article 23 §4 de NIS2, quand l'entité doit-elle remettre le rapport final sur un incident important ?",
+    "options": [
+      "1 mois après la prise de connaissance de l'incident",
+      "14 jours après la mise à disposition d'une mesure corrective",
+      "72 heures après la prise de connaissance de l'incident",
+      "1 mois après la notification d'incident (celle des 72 heures)"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Le calendrier de l'article 23 §4 est : alerte précoce sous 24 h, notification d'incident sous 72 h, puis rapport final 1 mois après cette notification. Si l'incident est encore en cours, un rapport d'avancement est remis à cette échéance, puis un rapport final dans le mois qui suit la fin du traitement.",
+    "options_explanations": [
+      "Faux : le point de départ du mois est la notification d'incident, pas la prise de connaissance.",
+      "Faux : ce délai est celui du rapport final du CRA pour une vulnérabilité activement exploitée, pas celui de NIS2.",
+      "Faux : 72 heures est le délai de la notification d'incident, deuxième étape.",
+      "Juste : le rapport final est dû 1 mois après la notification prévue au point b)."
+    ],
+    "source": "fiches-aller-plus-loin/02-NIS2.md, section 4 (Notification des incidents, art. 23)"
+  },
+  {
+    "id": "apl-m3-07",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : NIS2",
+    "question": "Quelles entités doivent notifier sous 24 heures, et non sous 72 heures, les incidents importants qui touchent leurs services, selon l'article 23 de NIS2 ?",
+    "options": [
+      "Les registres de noms de domaine de premier niveau (TLD)",
+      "Les prestataires de services de confiance, pour les incidents touchant leurs services de confiance",
+      "Les fournisseurs de services d'informatique en nuage",
+      "Les administrations publiques centrales"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "La fiche relève une seule exception de délai : les prestataires de services de confiance notifient sous 24 h, au lieu de 72 h, les incidents qui touchent leurs services de confiance. Les autres entités suivent le calendrier 24 h, 72 h, 1 mois.",
+    "options_explanations": [
+      "Faux : les registres de TLD sont couverts quelle que soit leur taille et sont des entités essentielles, mais ils suivent le calendrier général.",
+      "Juste : c'est l'exception prévue par l'article 23.",
+      "Faux : les fournisseurs de cloud ont des seuils propres dans le règlement 2024/2690 (indisponibilité de plus de 30 minutes), mais pas de délai de notification raccourci.",
+      "Faux : les administrations centrales sont couvertes quelle que soit leur taille, sans délai raccourci."
+    ],
+    "source": "fiches-aller-plus-loin/02-NIS2.md, section 4 (Notification des incidents, art. 23) et questions d'auto-évaluation n° 2"
+  },
+  {
+    "id": "apl-m3-08",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : NIS2",
+    "question": "Une entité essentielle réalise 800 M€ de chiffre d'affaires annuel mondial. Quel est, selon l'article 34 de NIS2, le plafond minimal de l'amende pour un manquement à l'article 21 ?",
+    "options": [
+      "10 M€, montant fixe applicable à toutes les entités essentielles",
+      "11,2 M€, soit 1,4 % du chiffre d'affaires",
+      "16 M€, soit 2 % du chiffre d'affaires, car ce montant dépasse 10 M€",
+      "20 M€, soit 2,5 % du chiffre d'affaires"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Pour une entité essentielle, le plafond est d'au moins 10 M€ ou 2 % du CA annuel mondial de l'exercice précédent, le montant le plus élevé étant retenu. 2 % de 800 M€ font 16 M€, ce qui dépasse 10 M€.",
+    "options_explanations": [
+      "Faux : 10 M€ n'est que l'un des deux termes. On retient le plus élevé, ici les 2 % du CA.",
+      "Faux : 1,4 % est le taux des entités importantes (avec 7 M€), pas celui des entités essentielles.",
+      "Juste : 16 M€ est supérieur à 10 M€, c'est donc le plafond minimal applicable.",
+      "Faux : 2,5 % est le taux du Cyber Resilience Act pour les exigences essentielles et les articles 13 et 14, pas celui de NIS2."
+    ],
+    "source": "fiches-aller-plus-loin/02-NIS2.md, section 6 (Sanctions, art. 34) et questions d'auto-évaluation n° 4"
+  },
+  {
+    "id": "apl-m3-09",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : NIS2",
+    "question": "Plusieurs réponses possibles. Quelles mesures d'exécution l'article 32 de NIS2 prévoit-il pour les entités essentielles mais que l'article 33 n'ouvre pas pour les entités importantes ?",
+    "options": [
+      "La désignation d'un responsable du contrôle",
+      "La suspension temporaire d'une certification ou d'une autorisation",
+      "L'interdiction temporaire pour le dirigeant d'exercer des fonctions de direction",
+      "Les amendes administratives"
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "L'article 33 reprend la liste des mesures d'exécution de l'article 32, sauf la désignation d'un responsable du contrôle, la suspension de certification et l'interdiction de diriger. Les entités importantes relèvent d'un régime ex post, déclenché par des éléments de preuve ou indications de manquement.",
+    "options_explanations": [
+      "Juste : cette mesure de l'article 32 §4 n'est pas reprise pour les entités importantes.",
+      "Juste : c'est une mesure d'escalade de l'article 32 §5, réservée aux entités essentielles.",
+      "Juste : l'interdiction temporaire de diriger (article 32 §5) est réservée aux entités essentielles.",
+      "Faux : les entités importantes encourent aussi des amendes, jusqu'à au moins 7 M€ ou 1,4 % du CA mondial (article 34)."
+    ],
+    "source": "fiches-aller-plus-loin/02-NIS2.md, section 5 (Supervision et exécution, art. 32 et 33)"
+  },
+  {
+    "id": "apl-m3-10",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : NIS2",
+    "question": "Un fournisseur de cloud subit une perte financière directe de 300 000 € pour un chiffre d'affaires annuel de 4 M€. Selon l'article 3 du règlement d'exécution 2024/2690, cet incident est-il important ?",
+    "options": [
+      "Non, car le seuil est de 500 000 € dans tous les cas",
+      "Non, car seule une indisponibilité totale de plus de 30 minutes rend un incident important pour un fournisseur de cloud",
+      "Oui, mais seulement si l'incident se répète au moins deux fois en 6 mois",
+      "Oui, car le seuil est le plus faible de 500 000 € et de 5 % du chiffre d'affaires, soit 200 000 €"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "L'article 3 retient une perte financière directe supérieure à 500 000 € ou à 5 % du CA annuel total, en prenant le montant le plus faible. Ici 5 % de 4 M€ font 200 000 €, seuil dépassé par la perte de 300 000 €. Un seul critère suffit.",
+    "options_explanations": [
+      "Faux : on retient le plus faible des deux montants, donc 200 000 € pour cette entreprise.",
+      "Faux : l'indisponibilité totale de plus de 30 minutes (article 7) est un critère supplémentaire propre au cloud, qui ne remplace pas les critères communs de l'article 3.",
+      "Faux : la règle de récurrence de l'article 4 sert à agréger des incidents qui, seuls, n'atteignent pas le seuil. Elle n'est pas nécessaire ici.",
+      "Juste : la perte dépasse le seuil le plus faible des deux, l'incident est donc important."
+    ],
+    "source": "fiches-aller-plus-loin/02-NIS2.md, section 7 (Règlement d'exécution 2024/2690, art. 3, 4 et 7) et questions d'auto-évaluation n° 5"
+  },
+  {
+    "id": "apl-m3-11",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : ENISA et ReCyF",
+    "question": "Dans le guide technique de l'ENISA (juin 2025), quelles rubriques accompagnent chaque exigence reprise du règlement d'exécution 2024/2690 ?",
+    "options": [
+      "Exigence, contrôle ISO 27002 équivalent, niveau de maturité",
+      "Guidance (conseils), Examples of evidence (exemples de preuves) et Tips (astuces)",
+      "Objectif, moyens acceptables de conformité (MAC), applicabilité EE ou EI",
+      "Risque, mesure, indicateur de performance"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Le guide reprend l'exigence du règlement dans un encadré, puis la complète par trois rubriques : Guidance, Examples of evidence et Tips. Ces rubriques sont indicatives : les remplir ne vaut pas conformité.",
+    "options_explanations": [
+      "Faux : la correspondance avec ISO 27002 figure dans une table Excel séparée, et elle n'indique pas d'équivalence. Le guide ne donne pas de niveau de maturité.",
+      "Juste : ce sont les trois rubriques de présentation de chaque exigence.",
+      "Faux : objectifs, MAC et applicabilité EE ou EI sont la structure de ReCyF, le référentiel de l'ANSSI, pas celle du guide ENISA.",
+      "Faux : cette structure n'est pas celle décrite pour le guide ENISA."
+    ],
+    "source": "fiches-aller-plus-loin/03-ENISA-ReCyF.md, section 1.3 (Présentation de chaque exigence)"
+  },
+  {
+    "id": "apl-m3-12",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : ENISA et ReCyF",
+    "question": "Une entreprise certifiée ISO/IEC 27001 affirme que la table de correspondance de l'ENISA prouve sa conformité NIS2. Que faut-il lui répondre ?",
+    "options": [
+      "Elle a raison, car la table établit une équivalence entre les contrôles ISO et les exigences du règlement 2024/2690",
+      "Elle a raison, car la certification ISO 27001 vaut présomption de conformité à NIS2",
+      "Elle a tort : la table indique seulement qu'une exigence et un contrôle portent sur le même sujet, sans équivalence ni couverture complète ; il faut analyser les écarts",
+      "Elle a tort, car la table ne couvre que le NIST CSF 2.0 et pas ISO 27001"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "Le guide ENISA précise qu'une correspondance signifie que l'exigence et le contrôle portent sur le même sujet, pas qu'ils sont équivalents ni que la norme couvre tout le règlement. Une certification ISO 27001 ne vaut donc pas automatiquement conformité NIS2 ; ReCyF l'admet comme un moyen possible de démontrer sa conformité, sans automatisme.",
+    "options_explanations": [
+      "Faux : c'est précisément ce que le guide exclut, la correspondance n'est pas une équivalence.",
+      "Faux : la fiche NIS2 rapporte que l'ISO 27001 peut servir d'outil, mais sans présomption de conformité.",
+      "Juste : c'est la limite expressément posée par l'ENISA.",
+      "Faux : la table couvre ISO/IEC 27001:2022 et 27002:2022, le NIST CSF 2.0, l'ETSI EN 319 401 et le CEN/TS 18026:2024."
+    ],
+    "source": "fiches-aller-plus-loin/03-ENISA-ReCyF.md, section 1.8 (Correspondances avec les normes)"
+  },
+  {
+    "id": "apl-m3-13",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : ENISA et ReCyF",
+    "question": "Comment les 20 objectifs de sécurité de ReCyF (Référentiel Cyber France de l'ANSSI) se répartissent-ils entre entités essentielles (EE) et entités importantes (EI) ?",
+    "options": [
+      "Les objectifs 1 à 15 s'appliquent aux EI et aux EE ; les objectifs 16 à 20 s'appliquent aux EE seulement",
+      "Les objectifs 1 à 10 s'appliquent aux EI, les objectifs 11 à 20 aux EE",
+      "Tous les objectifs s'appliquent de la même façon aux EE et aux EI ; seule l'intensité des contrôles diffère",
+      "Les objectifs 1 à 15 s'appliquent aux EE seulement ; les objectifs 16 à 20 sont facultatifs pour tous"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "ReCyF compte 20 objectifs. Les objectifs 1 à 15 (gouvernance, maîtrise des SI, protection, défense) valent pour les EI et les EE. Les objectifs 16 à 20 (approche par les risques, audit, configuration, administration depuis des ressources dédiées, supervision) sont réservés aux EE, par proportionnalité.",
+    "options_explanations": [
+      "Juste : c'est la répartition indiquée dans le document de suivi des modifications de ReCyF.",
+      "Faux : le découpage n'est pas 10/10, et les EE sont soumises aussi aux objectifs communs.",
+      "Faux : la différence ne tient pas qu'aux contrôles. Cinq objectifs sont réservés aux EE, et de nombreux MAC des objectifs communs le sont aussi.",
+      "Faux : c'est inversé. Les objectifs 1 à 15 sont communs, et les objectifs 16 à 20 sont obligatoires pour les EE."
+    ],
+    "source": "fiches-aller-plus-loin/03-ENISA-ReCyF.md, sections 2.2 et 2.3 (Structure de ReCyF ; EE et EI)"
+  },
+  {
+    "id": "apl-m3-14",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : ENISA et ReCyF",
+    "question": "Dans ReCyF, qu'est-ce qui est obligatoire pour une entité ?",
+    "options": [
+      "Les moyens acceptables de conformité (MAC), sans possibilité de démontrer la conformité autrement",
+      "Uniquement la certification ISO/IEC 27001:2022",
+      "Rien, car ReCyF n'est qu'un guide européen non contraignant",
+      "Les objectifs, alors que les MAC ne le sont pas, sauf exceptions ; l'entité peut démontrer sa conformité autrement, par exemple par une certification ISO 27001 ou une prestation qualifiée ANSSI"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "Dans ReCyF, les objectifs sont obligatoires et les MAC ne le sont pas, sauf exceptions. Une entité peut atteindre les objectifs par d'autres moyens, par exemple une certification ISO/IEC 27001:2022 ou le recours à une prestation qualifiée par l'ANSSI (PASSI, PACS).",
+    "options_explanations": [
+      "Faux : les MAC sont des moyens recommandés, pas des obligations générales, et d'autres moyens de démonstration sont admis.",
+      "Faux : l'ISO 27001 est une option parmi d'autres pour démontrer la conformité, pas une obligation.",
+      "Faux : ReCyF est un référentiel français de l'ANSSI, pas un guide européen. C'est le guide de l'ENISA qui est non contraignant. ReCyF reste certes un document de travail tant que la transposition n'est pas achevée.",
+      "Juste : c'est la logique objectifs obligatoires et MAC recommandés décrite dans la fiche."
+    ],
+    "source": "fiches-aller-plus-loin/03-ENISA-ReCyF.md, section 2.3 (Entités essentielles et entités importantes)"
+  },
+  {
+    "id": "apl-m3-15",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : ENISA et ReCyF",
+    "question": "Quel exemple de seuil d'alerte le guide ENISA donne-t-il pour la surveillance et la journalisation (exigence 3.2.4) ?",
+    "options": [
+      "3 verrouillages de compte ou plus en 15 minutes",
+      "Une indisponibilité totale du service de plus de 30 minutes",
+      "Une perte financière directe supérieure à 500 000 €",
+      "10 tentatives de connexion échouées en 24 heures"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Le guide ENISA illustre l'exigence 3.2.4 par des seuils chiffrés : 3 verrouillages de compte ou plus en 15 minutes, ou un pic de trafic de plus de 50 % au-dessus de la normale sur 10 minutes. Ce sont des exemples indicatifs.",
+    "options_explanations": [
+      "Juste : c'est l'un des deux exemples cités par le guide.",
+      "Faux : c'est un critère d'incident important pour les fournisseurs de cloud dans le règlement 2024/2690 (article 7), pas un seuil d'alerte de surveillance.",
+      "Faux : c'est un critère d'incident important de l'article 3 du règlement 2024/2690.",
+      "Faux : ce n'est pas l'exemple retenu par le guide. Pour les verrouillages de compte, il donne un seuil de 3 verrouillages ou plus en 15 minutes, sur une fenêtre bien plus courte que 24 heures."
+    ],
+    "source": "fiches-aller-plus-loin/03-ENISA-ReCyF.md, section 1.6 (Zoom : preuve opérationnelle, seuils d'alerte 3.2.4)"
+  },
+  {
+    "id": "apl-m3-16",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : CRA",
+    "question": "Un fabricant a connaissance d'une vulnérabilité activement exploitée dans son produit un lundi. Le correctif est publié dix jours plus tard. Selon l'article 14 du CRA, quand doit-il remettre le rapport final ?",
+    "options": [
+      "1 mois après la notification de 72 heures",
+      "Au plus tard 14 jours après la mise à disposition du correctif, soit environ 24 jours après la prise de connaissance",
+      "14 jours après la prise de connaissance, soit avant même la publication du correctif",
+      "72 heures après la publication du correctif"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Pour une vulnérabilité activement exploitée, l'article 14(2) prévoit une alerte précoce sous 24 h, une notification sous 72 h, puis un rapport final au plus tard 14 jours après la mise à disposition d'une mesure corrective ou d'atténuation. Les signalements vont au CSIRT coordinateur et à l'ENISA via la plateforme unique.",
+    "options_explanations": [
+      "Faux : le délai d'un mois après la notification concerne les incidents graves dans le CRA (et les incidents importants dans NIS2), pas les vulnérabilités activement exploitées.",
+      "Juste : les 14 jours courent à partir de la disponibilité du correctif.",
+      "Faux : le point de départ n'est pas la découverte mais la mise à disposition du correctif.",
+      "Faux : 72 heures est le délai de la notification, calculé depuis la prise de connaissance."
+    ],
+    "source": "fiches-aller-plus-loin/04-CRA.md, section 4 (Signalement, art. 14) et questions d'auto-évaluation Q1"
+  },
+  {
+    "id": "apl-m3-17",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : CRA",
+    "question": "Plusieurs réponses possibles. Quelles affirmations sur les obligations du fabricant (article 13 du CRA) sont exactes ?",
+    "options": [
+      "La période de support dure au moins 5 ans, sauf si la durée d'utilisation prévue du produit est plus courte",
+      "Chaque mise à jour de sécurité reste disponible 10 ans après sa publication, ou pendant le reste de la période de support si celle-ci est plus longue",
+      "Le fabricant doit rendre public le SBOM (nomenclature logicielle) de chaque produit",
+      "La date de fin du support, au moins le mois et l'année, est indiquée clairement au moment de l'achat"
+    ],
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "L'article 13 fixe une période de support d'au moins 5 ans (13(8)), la disponibilité de chaque mise à jour de sécurité pendant 10 ans ou le reste du support (13(9)) et l'indication de la date de fin de support au moment de l'achat (13(19)). Le SBOM peut être demandé par les autorités mais n'a pas à être rendu public.",
+    "options_explanations": [
+      "Juste : c'est la règle de l'article 13(8).",
+      "Juste : c'est la règle de l'article 13(9).",
+      "Faux : selon le considérant 77, le SBOM n'a pas à être rendu public ; les autorités peuvent le demander (13(24)-(25)).",
+      "Juste : c'est l'obligation de l'article 13(19)."
+    ],
+    "source": "fiches-aller-plus-loin/04-CRA.md, section 3 (Obligations du fabricant, art. 13)"
+  },
+  {
+    "id": "apl-m3-18",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : CRA",
+    "question": "Lequel de ces produits relève des produits critiques de l'annexe IV du CRA, selon le règlement d'exécution 2025/2392 ?",
+    "options": [
+      "Un pare-feu applicatif",
+      "Un gestionnaire de mots de passe",
+      "Un terminal de paiement",
+      "Un hyperviseur de type 1"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "L'annexe IV (produits critiques) compte trois catégories : dispositifs matériels avec boîtier de sécurité (terminaux de paiement, HSM, tachygraphes), passerelles de compteurs intelligents et autres dispositifs de sécurité avancée, cartes à puce et éléments sécurisés. La Commission peut leur imposer une certification européenne de niveau au moins substantiel.",
+    "options_explanations": [
+      "Faux : les pare-feu, y compris applicatifs, sont des produits importants de classe II.",
+      "Faux : les gestionnaires de mots de passe sont des produits importants de classe I (point 3).",
+      "Juste : le terminal de paiement est cité comme dispositif matériel avec boîtier de sécurité, première catégorie de l'annexe IV.",
+      "Faux : les hyperviseurs et moteurs de conteneurs sont des produits importants de classe II."
+    ],
+    "source": "fiches-aller-plus-loin/04-CRA.md, section 5 (Produits importants et critiques, classes et exemples du RE 2025/2392)"
+  },
+  {
+    "id": "apl-m3-19",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : CRA",
+    "question": "Quel est le plafond d'amende prévu par l'article 64 du CRA pour un manquement aux obligations de signalement de l'article 14 ?",
+    "options": [
+      "10 000 000 € ou 2 % du chiffre d'affaires annuel mondial",
+      "5 000 000 € ou 1 % du chiffre d'affaires annuel mondial",
+      "7 000 000 € ou 1,4 % du chiffre d'affaires annuel mondial",
+      "15 000 000 € ou 2,5 % du chiffre d'affaires annuel mondial, le montant le plus élevé s'appliquant"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "L'article 64(2) fixe le plafond le plus haut, 15 M€ ou 2,5 % du CA annuel mondial, pour les exigences essentielles et les obligations des articles 13 et 14. L'article 64(10) exempte toutefois les micro et petites entreprises qui manquent seulement l'alerte de 24 h, ainsi que les stewards de logiciels libres.",
+    "options_explanations": [
+      "Faux : ce plafond (64(3)) vise les autres obligations, notamment celles des mandataires, importateurs et distributeurs. C'est aussi le montant de NIS2 pour les entités essentielles, d'où la confusion.",
+      "Faux : ce plafond (64(4)) vise les informations inexactes, incomplètes ou trompeuses fournies aux organismes notifiés ou aux autorités.",
+      "Faux : ce sont les montants de NIS2 pour les entités importantes, pas ceux du CRA.",
+      "Juste : c'est le plafond de l'article 64(2), qui couvre l'article 14."
+    ],
+    "source": "fiches-aller-plus-loin/04-CRA.md, section 7 (Sanctions, art. 64)"
+  },
+  {
+    "id": "apl-m3-20",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : CRA",
+    "question": "Depuis quelle date les obligations de signalement de l'article 14 du CRA s'appliquent-elles ?",
+    "options": [
+      "Le 10 décembre 2024, date d'entrée en vigueur du règlement",
+      "Le 11 juin 2026",
+      "Le 11 septembre 2026",
+      "Le 11 décembre 2027"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "L'article 71(2) fixe l'application de l'article 14 au 11 septembre 2026. Ces obligations visent aussi les produits mis sur le marché avant le 11 décembre 2027 (article 69(3)), alors que le reste du CRA ne vise ces produits qu'en cas de modification substantielle.",
+    "options_explanations": [
+      "Faux : le 10 décembre 2024 est la date d'entrée en vigueur, pas celle d'application des obligations.",
+      "Faux : le 11 juin 2026 est la date d'application du chapitre IV sur la notification des organismes d'évaluation de la conformité.",
+      "Juste : c'est la date d'application de l'article 14.",
+      "Faux : le 11 décembre 2027 est la date d'application générale du règlement."
+    ],
+    "source": "fiches-aller-plus-loin/04-CRA.md, section 8 (Calendrier, art. 71 et 69)"
+  }
+]

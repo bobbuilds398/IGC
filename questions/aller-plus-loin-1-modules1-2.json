@@ -1,0 +1,374 @@
+[
+  {
+    "id": "apl-m1-01",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : panorama de la menace",
+    "question": "Selon le Panorama de la cybermenace 2025 de l'ANSSI, combien d'incidents confirmés l'agence a-t-elle traités en 2025 ?",
+    "options": [
+      "3 586",
+      "1 366",
+      "831",
+      "8 257"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "L'ANSSI a traité 1 366 incidents confirmés en 2025, un niveau proche de 2024 (1 361) et nettement supérieur à 2022 (831). Le chiffre de 3 586 correspond à l'ensemble des événements de sécurité traités, pas aux seuls incidents confirmés.",
+    "options_explanations": [
+      "Faux : 3 586 est le nombre d'événements de sécurité traités (en baisse de 18 % par rapport à 2024, effet JO 2024), qui englobe plus que les incidents confirmés.",
+      "Juste : c'est le nombre d'incidents confirmés en 2025 indiqué dans le tableau des chiffres clés.",
+      "Faux : 831 est le nombre d'incidents confirmés en 2022, cité pour montrer la hausse sur quatre ans.",
+      "Faux : 8 257 est le nombre d'incidents analysés par l'ENISA dans toute l'UE pour 2025, pas un chiffre de l'ANSSI."
+    ],
+    "source": "Fiche Module 1 aller plus loin, section 1 « Panorama de la cybermenace 2025 (ANSSI) », chiffres clés 2025"
+  },
+  {
+    "id": "apl-m1-02",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : panorama de la menace",
+    "question": "D'après l'ENISA Threat Landscape 2026, quel est le secteur le plus visé en Europe et par quel type d'attaque principalement ?",
+    "options": [
+      "La finance, surtout par des rançongiciels",
+      "Les transports, surtout par l'exploitation de vulnérabilités",
+      "L'administration publique, surtout par des DDoS hacktivistes",
+      "L'éducation et la recherche, surtout par du phishing"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "L'ENISA place l'administration publique en tête avec 31,8 % des incidents, surtout à cause des attaques DDoS menées par des hacktivistes. Les autres secteurs cités par l'ENISA pèsent beaucoup moins.",
+    "options_explanations": [
+      "Faux : la finance ne représente que 5,6 % des incidents dans le rapport ENISA.",
+      "Faux : les transports pèsent 8 %, loin derrière l'administration publique.",
+      "Juste : l'administration publique concentre 31,8 % des incidents, principalement des DDoS hacktivistes.",
+      "Faux : l'éducation et la recherche est le secteur n°1 en France selon l'ANSSI (34 %), pas en Europe selon l'ENISA. C'est une confusion classique entre les deux rapports."
+    ],
+    "source": "Fiche Module 1 aller plus loin, section 2 « ENISA Threat Landscape 2026 », points Secteurs ; L'essentiel, point 5"
+  },
+  {
+    "id": "apl-m1-03",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : panorama de la menace",
+    "question": "Dans le Global Risks Report 2026 du World Economic Forum, quelle place occupent la désinformation et la cyber-insécurité dans le classement des risques à 2 ans ?",
+    "options": [
+      "Cyber-insécurité n°1, désinformation n°2",
+      "Désinformation n°1, cyber-insécurité n°4",
+      "Désinformation n°5, cyber-insécurité n°30",
+      "Désinformation n°2, cyber-insécurité n°6"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "À 2 ans, le WEF classe la confrontation géoéconomique en n°1, la désinformation et mésinformation en n°2 et la cyber-insécurité en n°6. Le cyber apparaît ainsi comme un risque systémique discuté au niveau des dirigeants et des États.",
+    "options_explanations": [
+      "Faux : la première place à 2 ans revient à la confrontation géoéconomique, pas à la cyber-insécurité.",
+      "Faux : la désinformation est n°2 et non n°1, et la 4e place est occupée par les phénomènes météo extrêmes.",
+      "Faux : ces rangs (n°5 et n°30) concernent les effets négatifs de l'IA, n°5 à 10 ans et n°30 à 2 ans.",
+      "Juste : c'est le classement à 2 ans indiqué dans la fiche."
+    ],
+    "source": "Fiche Module 1 aller plus loin, section 3 « Global Risks Report 2026 (WEF) » ; L'essentiel, point 8"
+  },
+  {
+    "id": "apl-m1-04",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : panorama de la menace",
+    "question": "Pour adhérer à InterCERT France, une équipe doit notamment fournir une RFC 2350. De quoi s'agit-il ?",
+    "options": [
+      "De la fiche d'identité d'un CERT",
+      "De la grille d'auto-évaluation de maturité d'un CERT",
+      "Des règles de partage de l'information entre membres",
+      "De la plateforme de partage d'indicateurs de compromission"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "La RFC 2350 est la fiche d'identité d'un CERT, demandée lors de l'adhésion à InterCERT France. Les autres conditions d'adhésion et outils de l'association portent d'autres noms : SIM3, TLP et MISP.",
+    "options_explanations": [
+      "Juste : la fiche présente la RFC 2350 comme la fiche d'identité d'un CERT.",
+      "Faux : l'auto-évaluation de maturité se fait avec SIM3, une autre condition d'adhésion.",
+      "Faux : les règles de partage sont les règles TLP.",
+      "Faux : le partage d'indicateurs passe par l'instance MISP, qui est un outil et non une condition d'adhésion."
+    ],
+    "source": "Fiche Module 1 aller plus loin, section 4 « InterCERT France », points Adhésion et Outils"
+  },
+  {
+    "id": "apl-m1-05",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : panorama de la menace",
+    "question": "Un poste de travail est compromis par un rançongiciel. Que recommande l'ANSSI dans son Panorama 2025 pour la conduite de crise ?",
+    "options": [
+      "Débrancher immédiatement tout le système d'information pour stopper la propagation",
+      "Attendre la fin de l'analyse technique avant toute action",
+      "Ne pas débrancher brutalement, mais isoler et révoquer les accès sur arbitrage de la cellule de crise",
+      "Payer la rançon pour récupérer rapidement les données"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "L'ANSSI recommande de ne pas débrancher brutalement un système compromis : il faut isoler et révoquer les accès, sur décision de la cellule de crise. Cette recommandation s'ajoute à l'existence d'un PCA et d'un PRA, jugés indispensables.",
+    "options_explanations": [
+      "Faux : c'est précisément le réflexe que l'ANSSI déconseille ; un débranchement brutal n'est pas la méthode recommandée.",
+      "Faux : la fiche ne recommande pas l'attente, elle prévoit d'isoler et de révoquer les accès.",
+      "Juste : c'est la recommandation de gouvernance reprise dans la fiche, avec l'arbitrage de la cellule de crise.",
+      "Faux : la fiche ne mentionne pas le paiement de rançon parmi les recommandations ; elle insiste sur le PCA, le PRA et la coopération avec les forces de l'ordre et les CERT."
+    ],
+    "source": "Fiche Module 1 aller plus loin, section 1, « Recommandations utiles en gouvernance »"
+  },
+  {
+    "id": "apl-m1-06",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : panorama de la menace",
+    "question": "Plusieurs réponses possibles. Que dit le rapport CERT-FR du 9 novembre 2026 sur les acteurs iraniens liés au CGRI ciblant la France ?",
+    "options": [
+      "L'attribution a été faite par le C4, qui réunit notamment l'ANSSI, le COMCYBER, la DGSE et la DGSI.",
+      "Les attaquants revendiquent sous des noms comme CyberAveng3rs ou Soldiers of Solomon, une façade hacktiviste qui masque l'origine étatique.",
+      "Ils recherchent massivement des automates industriels exposés sur Internet via le protocole Modbus.",
+      "Le rapport se conclut par une liste détaillée de recommandations pour les exploitants de supermarchés."
+    ],
+    "answers": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Le rapport attribue les attaques au CGRI via le C4, décrit une façade hacktiviste destinée à masquer l'origine étatique et détaille la recherche d'automates exposés (Modbus). En revanche, la fiche précise que le rapport ne donne pas de recommandations.",
+    "options_explanations": [
+      "Juste : le C4 (ANSSI, COMCYBER, DGA, DGSE, DGSI) est l'auteur de l'attribution.",
+      "Juste : c'est la définition de la façade hacktiviste donnée dans la fiche.",
+      "Juste : la recherche d'automates exposés via Modbus, avec des scripts pour Schneider, Siemens et Rockwell, fait partie des techniques décrites.",
+      "Faux : la fiche indique explicitement que le rapport ne donne pas de recommandations."
+    ],
+    "source": "Fiche Module 1 aller plus loin, section 8 « Acteurs iraniens liés au CGRI ciblant la France (CERT-FR) »"
+  },
+  {
+    "id": "apl-m1-07",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : panorama de la menace",
+    "question": "Selon l'ANSSI, quelle souche de rançongiciel est en tête des compromissions connues en France en 2025 ?",
+    "options": [
+      "LockBit 3.0",
+      "Qilin",
+      "Akira",
+      "NoName057(16)"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "Sur 128 compromissions par rançongiciel connues de l'ANSSI en 2025, Qilin arrive en tête avec 21 % des souches. L'ANSSI note aussi une tendance à l'exfiltration de données plutôt qu'au chiffrement.",
+    "options_explanations": [
+      "Faux : LockBit 3.0 ne représente que 5 % des souches en 2025.",
+      "Juste : Qilin représente 21 % des souches observées.",
+      "Faux : Akira arrive en deuxième position avec 9 %.",
+      "Faux : NoName057(16) est un groupe hacktiviste pro-russe connu pour ses DDoS, cité par l'ENISA, pas une souche de rançongiciel."
+    ],
+    "source": "Fiche Module 1 aller plus loin, section 1, chiffres clés 2025 (Rançongiciels, Souches) ; L'essentiel, point 3"
+  },
+  {
+    "id": "apl-m1-08",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : panorama de la menace",
+    "question": "Quel lien l'ENISA établit-elle entre les incidents qu'elle a analysés et la directive NIS2 ?",
+    "options": [
+      "Aucun : l'ENISA n'analyse que des incidents hors du périmètre de NIS2",
+      "Environ 31,8 % des incidents touchent des entités régulées par NIS2",
+      "NIS2 n'est citée que pour les incidents d'origine étatique",
+      "Environ 73 % des incidents touchent des entités essentielles ou importantes au sens de NIS2"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "L'ENISA indique qu'environ 73 % des incidents recensés touchent des entités essentielles ou importantes au sens de NIS2. Elle mentionne aussi 1 954 événements déclarés au titre de NIS2 par les États membres entre 2025 et juillet 2026.",
+    "options_explanations": [
+      "Faux : au contraire, la grande majorité des incidents concerne des entités relevant de NIS2.",
+      "Faux : 31,8 % est la part du secteur de l'administration publique, pas la part des entités NIS2.",
+      "Faux : la fiche ne fait pas ce lien ; le lien NIS2 porte sur l'ensemble des incidents.",
+      "Juste : c'est le chiffre donné dans la fiche (point Lien NIS2 et point 6 de L'essentiel)."
+    ],
+    "source": "Fiche Module 1 aller plus loin, section 2 « ENISA Threat Landscape 2026 », point Lien NIS2 ; L'essentiel, point 6"
+  },
+  {
+    "id": "apl-m2-01",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : référentiels et 3 lignes",
+    "question": "En combien de piliers l'ANSSI range-t-elle les mesures de sécurité dans sa page « Structurer ses mesures de sécurité », et lesquels ?",
+    "options": [
+      "3 piliers : identifier, protéger, réagir",
+      "6 piliers : gouverner, identifier, protéger, détecter, répondre, récupérer",
+      "4 piliers : gouvernance, protection, défense, résilience",
+      "4 piliers : prévention, détection, réponse, audit"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "L'ANSSI structure les mesures de sécurité en 4 piliers : gouvernance, protection, défense et résilience. Ils sont décrits dans la PSSI et suivis dans le PACS.",
+    "options_explanations": [
+      "Faux : l'ANSSI ne propose pas 3 piliers, et ces termes ne sont pas les siens.",
+      "Faux : ce sont les 6 fonctions du NIST CSF 2.0, un autre référentiel. Confusion classique entre les deux cadres.",
+      "Juste : ce sont les 4 piliers de l'ANSSI repris dans la fiche.",
+      "Faux : le nombre est bon mais les noms sont faux ; l'audit n'est pas un pilier, il figure parmi les thèmes du pilier gouvernance."
+    ],
+    "source": "Fiche Module 2 aller plus loin, section « ANSSI : structurer ses mesures de sécurité »"
+  },
+  {
+    "id": "apl-m2-02",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : référentiels et 3 lignes",
+    "question": "Dans le cadre ANSSI, quelle est la différence entre la PSSI et le PACS ?",
+    "options": [
+      "La PSSI décrit les mesures de sécurité, le PACS en assure le suivi dans un plan d'amélioration continue",
+      "La PSSI est obligatoire pour tous, le PACS seulement pour les opérateurs régulés",
+      "La PSSI concerne les fournisseurs, le PACS les équipes internes",
+      "Ce sont deux noms du même document"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Les mesures des 4 piliers sont décrites dans la PSSI (politique de sécurité) et suivies dans le PACS (plan d'amélioration continue de la sécurité). L'une fixe le contenu, l'autre organise le suivi dans le temps.",
+    "options_explanations": [
+      "Juste : c'est la répartition indiquée dans la fiche.",
+      "Faux : ce cadre est recommandé à tous et obligatoire pour les opérateurs régulés par la LPM et NIS, sans distinction de ce type entre PSSI et PACS.",
+      "Faux : la fiche ne fait pas cette répartition ; les fournisseurs relèvent du pilier gouvernance.",
+      "Faux : la fiche distingue clairement les deux, la politique et le plan de suivi."
+    ],
+    "source": "Fiche Module 2 aller plus loin, section « ANSSI : structurer ses mesures de sécurité »"
+  },
+  {
+    "id": "apl-m2-03",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : référentiels et 3 lignes",
+    "question": "Quelle est la grande nouveauté de la version 2.0 du NIST Cybersecurity Framework ?",
+    "options": [
+      "La fonction Detect, qui remplace l'ancienne fonction Respond",
+      "La transformation du CSF en réglementation obligatoire",
+      "La suppression des sous-catégories au profit des seules fonctions",
+      "La fonction Govern, qui reprend et élargit l'ancienne catégorie ID.GV de la version 1.1"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "La version 2.0 ajoute la fonction Govern (GV), qui reprend et élargit l'ancienne catégorie ID.GV. Le CSF compte ainsi 6 fonctions : Govern, Identify, Protect, Detect, Respond, Recover.",
+    "options_explanations": [
+      "Faux : Detect et Respond coexistent toutes les deux dans les 6 fonctions de la version 2.0.",
+      "Faux : le CSF reste un cadre volontaire, pas une réglementation.",
+      "Faux : le CSF garde ses 3 niveaux (fonctions, catégories, sous-catégories).",
+      "Juste : c'est la nouveauté décrite dans la fiche."
+    ],
+    "source": "Fiche Module 2 aller plus loin, section « NIST Cybersecurity Framework 2.0 »"
+  },
+  {
+    "id": "apl-m2-04",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : référentiels et 3 lignes",
+    "question": "Quelle catégorie de la fonction Govern du NIST CSF 2.0 compte le plus de sous-catégories ?",
+    "options": [
+      "GV.RM Risk Management Strategy",
+      "GV.SC Supply Chain Risk Management",
+      "GV.OC Organizational Context",
+      "GV.OV Oversight"
+    ],
+    "answers": [
+      1
+    ],
+    "explanation": "La chaîne d'approvisionnement (GV.SC) est la catégorie la plus fournie, avec 10 sous-catégories sur les 31 de la fonction Govern. C'est aussi un thème central de NIS2 et de DORA.",
+    "options_explanations": [
+      "Faux : GV.RM est la deuxième catégorie la plus fournie avec 7 sous-catégories.",
+      "Juste : GV.SC compte 10 sous-catégories sur les 31 de la fonction Govern.",
+      "Faux : GV.OC n'en compte que 5.",
+      "Faux : GV.OV, catégorie nouvelle, n'en compte que 3."
+    ],
+    "source": "Fiche Module 2 aller plus loin, section « NIST Cybersecurity Framework 2.0 », tableau des catégories GV"
+  },
+  {
+    "id": "apl-m2-05",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : référentiels et 3 lignes",
+    "question": "Dans le modèle des trois lignes de l'IIA (2020), à qui la 3e ligne (audit interne) est-elle directement rattachée ?",
+    "options": [
+      "À la direction opérationnelle",
+      "Aux fonctions risques et conformité",
+      "À l'organe de gouvernance, dont elle est les « yeux et oreilles »",
+      "Aux prestataires externes d'assurance"
+    ],
+    "answers": [
+      2
+    ],
+    "explanation": "L'audit interne fournit une assurance et des conseils indépendants et rend compte directement à l'organe de gouvernance, qui l'institue. Ce rattachement garantit son indépendance vis-à-vis de la direction.",
+    "options_explanations": [
+      "Faux : la direction opérationnelle correspond à la 1re ligne ; l'audit doit rester indépendant d'elle.",
+      "Faux : les fonctions risques, conformité et sécurité forment la 2e ligne.",
+      "Juste : c'est le rattachement décrit par l'IIA et repris dans la fiche.",
+      "Faux : les prestataires externes apportent une assurance complémentaire, ils ne sont pas la hiérarchie de l'audit interne."
+    ],
+    "source": "Fiche Module 2 aller plus loin, section « IIA : le modèle des trois lignes (2020) »"
+  },
+  {
+    "id": "apl-m2-06",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : référentiels et 3 lignes",
+    "question": "Plusieurs réponses possibles. Qu'est-ce qui change dans le modèle des trois lignes de 2020 par rapport aux « trois lignes de défense » ?",
+    "options": [
+      "Les lignes ne sont plus vues comme une séquence.",
+      "L'audit interne est fusionné avec la 2e ligne pour gagner en efficacité.",
+      "La gouvernance devient un acteur à part entière.",
+      "L'objectif est la création de valeur, pas seulement la défense."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Le modèle 2020 décrit des rôles et non plus une séquence, fait de la gouvernance un acteur à part entière et vise la création de valeur. Il conserve en revanche une 3e ligne indépendante, rattachée à l'organe de gouvernance, avec la formule « indépendance ne signifie pas isolement ».",
+    "options_explanations": [
+      "Juste : la fiche indique que les lignes ne sont pas une séquence.",
+      "Faux : l'audit interne reste une 3e ligne indépendante, rattachée à l'organe de gouvernance.",
+      "Juste : la gouvernance devient un acteur à part entière.",
+      "Juste : l'objectif affiché est la création de valeur, pas seulement la défense."
+    ],
+    "source": "Fiche Module 2 aller plus loin, section « IIA : le modèle des trois lignes (2020) », paragraphe « Ce qui change »"
+  },
+  {
+    "id": "apl-m2-07",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : référentiels et 3 lignes",
+    "question": "Dans quel atelier d'EBIOS Risk Manager étudie-t-on les chemins d'attaque passant par l'écosystème (fournisseurs, partenaires) ?",
+    "options": [
+      "Atelier 1 : cadrage et socle de sécurité",
+      "Atelier 2 : sources de risque",
+      "Atelier 4 : scénarios opérationnels",
+      "Atelier 3 : scénarios stratégiques"
+    ],
+    "answers": [
+      3
+    ],
+    "explanation": "L'atelier 3, scénarios stratégiques, étudie les chemins d'attaque via l'écosystème et leur gravité. La fiche le relie à GV.SC du NIST et aux exigences de NIS2 et DORA sur la chaîne d'approvisionnement.",
+    "options_explanations": [
+      "Faux : l'atelier 1 fixe le périmètre, les événements redoutés et la conformité au socle.",
+      "Faux : l'atelier 2 identifie qui attaque et pour quel objectif (couples SR/OV).",
+      "Faux : l'atelier 4 détaille les modes opératoires techniques et leur vraisemblance, pas l'écosystème.",
+      "Juste : ce sont les scénarios stratégiques qui passent par l'écosystème."
+    ],
+    "source": "Fiche Module 2 aller plus loin, section « ANSSI : la méthode EBIOS Risk Manager » et « Faire le lien avec le cours »"
+  },
+  {
+    "id": "apl-m2-08",
+    "category": "aller-plus-loin",
+    "theme": "Aller plus loin : référentiels et 3 lignes",
+    "question": "Quel est le statut du NIST Cybersecurity Framework ?",
+    "options": [
+      "Un cadre volontaire, né de l'Executive Order 13636 (2013) et du Cybersecurity Enhancement Act (2014), qui vise toute organisation",
+      "Un règlement européen directement applicable aux entités essentielles",
+      "Un cadre obligatoire pour les opérateurs régulés par la LPM",
+      "Une norme certifiable publiée par l'ISO"
+    ],
+    "answers": [
+      0
+    ],
+    "explanation": "Le CSF est un cadre volontaire et non une réglementation. Il est né de l'Executive Order 13636 et du Cybersecurity Enhancement Act pour les infrastructures critiques américaines, mais il vise toute organisation.",
+    "options_explanations": [
+      "Juste : c'est le statut et l'origine décrits dans la fiche.",
+      "Faux : le CSF est américain (NIST) et volontaire, ce n'est pas un texte européen.",
+      "Faux : c'est le cadre ANSSI des 4 piliers qui est obligatoire pour les opérateurs régulés par la LPM et NIS, pas le CSF.",
+      "Faux : le CSF est publié par le NIST, pas par l'ISO, et la fiche ne le présente pas comme certifiable."
+    ],
+    "source": "Fiche Module 2 aller plus loin, section « NIST Cybersecurity Framework 2.0 »"
+  }
+]
