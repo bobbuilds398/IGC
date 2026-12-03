@@ -1,0 +1,351 @@
+[
+ {
+  "id": "apl-c-01",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Selon le rapport annuel sur la cybercriminalité 2026 du ministère de l'Intérieur, combien d'atteintes numériques ont été enregistrées en France en 2025 ?",
+  "options": [
+   "Environ 453 200, en hausse de 87 % en cinq ans",
+   "Environ 453 200, en baisse de 19 % sur un an",
+   "Environ 242 000, un niveau stable depuis 2020",
+   "Environ 17 600, en hausse de 36 %"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "Le rapport dénombre 453 200 atteintes numériques en 2025, contre environ 242 000 en 2020, soit une hausse de 87 % en cinq ans. Le ministère y voit une pression cyber durable et structurelle : les revendications de cyberattaques visant la France relevées par le COMCYBER-MI progressent encore de 27 % en 2025, même sans grand événement comme les Jeux olympiques de 2024.",
+  "options_explanations": [
+   "Juste : 453 200 atteintes, +87 % par rapport à 2020.",
+   "Faux : la baisse de 19 % concerne les saisines judiciaires pour rançongiciel, pas l'ensemble des atteintes.",
+   "Faux : environ 242 000 est le niveau de 2020 ; il a presque doublé depuis.",
+   "Faux : 17 600 correspond aux seules atteintes aux systèmes d'information ; +36 % est la hausse des revendications de rançongiciels."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chiffres clés"
+ },
+ {
+  "id": "apl-c-02",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Plusieurs réponses possibles. Quelles affirmations sur les rançongiciels en France en 2025 sont exactes selon le ministère de l'Intérieur ?",
+  "options": [
+   "Les revendications de rançongiciels relevées en sources ouvertes augmentent de 36 %",
+   "Les saisines judiciaires pour attaque par rançongiciel baissent de 19 % (365 contre 449 en 2024)",
+   "Les attaquants délaissent le chiffrement systématique au profit de la simple exfiltration, avec menace de publication",
+   "LockBit reste le groupe le plus revendiqué, comme en 2024"
+  ],
+  "answers": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Deux mesures coexistent et ne doivent pas être confondues : les revendications (veille en sources ouvertes) augmentent de 36 %, tandis que les saisines judiciaires baissent de 19 %. Le mode opératoire évolue vers l'exfiltration seule, plus rapide. Qilin et Brain Cypher concentrent 55,6 % des revendications, devant LockBit et RansomHub, qui dominaient en 2024.",
+  "options_explanations": [
+   "Juste : +36 % de revendications (177 en 2025).",
+   "Juste : 365 saisines en 2025 contre 449 en 2024.",
+   "Juste : l'exfiltration avec menace de publication remplace souvent le chiffrement.",
+   "Faux : en 2025, Qilin et Brain Cypher dominent ; LockBit, affaibli par les opérations judiciaires, a reculé."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 1"
+ },
+ {
+  "id": "apl-c-03",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Quelle est la principale caractéristique de l'hacktivisme visant la France en 2025 ?",
+  "options": [
+   "Il repose surtout sur des vols de données sophistiqués",
+   "89,2 % de ses revendications sont des attaques DDoS, et 78 % font référence au conflit en Ukraine",
+   "Il est majoritairement motivé par l'appât du gain",
+   "Les défigurations de sites représentent la majorité des attaques"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "L'hacktivisme reflète les tensions géopolitiques : 89,2 % de ses revendications sont des DDoS (contre 64 % en 2024), et 78 % se réfèrent au conflit en Ukraine, 11 % au Moyen-Orient. Les attaques restent peu sophistiquées et visent surtout des cibles symboliques.",
+  "options_explanations": [
+   "Faux : le vol ou la diffusion de données ne représente que 4,4 % des revendications hacktivistes en 2025.",
+   "Juste : DDoS massifs et motivation géopolitique liée à l'Ukraine.",
+   "Faux : l'hacktivisme est idéologique ; certains groupes vendent toutefois des services DDoS.",
+   "Faux : les défigurations sont en net recul (152 cas en 2024, 19 en 2025)."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 1"
+ },
+ {
+  "id": "apl-c-04",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Selon le ministère de l'Intérieur, quelles installations industrielles de type SCADA sont surtout réellement atteintes en France par les groupes hacktivistes ?",
+  "options": [
+   "Les grandes centrales nucléaires",
+   "De petites installations (parcs éoliens, micro-centrales, centres de traitement de l'eau), souvent moins protégées ou exposées à internet",
+   "Les systèmes de pilotage du réseau ferroviaire à grande vitesse",
+   "Aucune : ces attaques restent purement théoriques"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "Les intrusions SCADA sont en hausse, surtout revendiquées par des groupes pro-russes comme Z-ALLIANCE. Les cibles réelles en France sont surtout de petites installations, moins protégées ou directement exposées à internet. Les impacts restent limités et l'effet recherché est d'abord médiatique, mais la frontière entre attaque informatique et incident physique s'estompe.",
+  "options_explanations": [
+   "Faux : le nucléaire fait surtout l'objet d'espionnage, pas d'intrusions SCADA revendiquées réussies.",
+   "Juste : petites installations, exposées à internet et moins protégées.",
+   "Faux : le rapport ne cite pas d'atteinte au pilotage du réseau à grande vitesse.",
+   "Faux : des intrusions réelles sont observées, même si leurs impacts restent limités."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 1, partie 3"
+ },
+ {
+  "id": "apl-c-05",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Dans le modèle RaaS, comment fonctionne la relation entre l'opérateur et l'affilié ?",
+  "options": [
+   "L'opérateur mène lui-même toutes les attaques et revend les données",
+   "L'opérateur fournit un rançongiciel clé en main ; l'affilié mène les attaques et lui reverse une commission, généralement de 20 à 30 % des rançons",
+   "L'affilié paie un abonnement fixe et garde 100 % des rançons",
+   "L'affilié développe le rançongiciel et l'opérateur le diffuse"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "Dans le RaaS, l'opérateur fournit le rançongiciel, un panneau de gestion, un support technique et une aide à la négociation ; les affiliés mènent les attaques et reversent une commission, généralement de 20 à 30 % des gains. Ce modèle a industrialisé le rançongiciel et permet à des acteurs peu compétents d'attaquer.",
+  "options_explanations": [
+   "Faux : la division du travail est le principe même du modèle.",
+   "Juste : clé en main pour l'affilié, commission de 20 à 30 % pour l'opérateur.",
+   "Faux : la rémunération repose sur un partage des rançons.",
+   "Faux : les rôles sont inversés ; c'est l'opérateur qui développe."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 2, partie 1"
+ },
+ {
+  "id": "apl-c-06",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Quel effet paradoxal le ministère de l'Intérieur relève-t-il après les démantèlements de forums cybercriminels en 2025 ?",
+  "options": [
+   "Ils font disparaître durablement l'écosystème",
+   "Ils désorganisent à court terme, mais valorisent ensuite les espaces fermés et les messageries chiffrées jugés plus sûrs",
+   "Ils n'ont aucun effet sur les échanges",
+   "Ils entraînent un retour massif aux paiements en euros"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "En 2025, plusieurs forums ont été fermés (BreachForums, XSS.is, Cracked, Nulled). Chaque fermeture est suivie de nouveaux forums éphémères, et la confiance s'érode. Les démantèlements désorganisent à court terme, mais poussent vers des forums restreints et des messageries chiffrées.",
+  "options_explanations": [
+   "Faux : l'écosystème se reconstitue vite, comme le montre la réouverture de BreachForums.",
+   "Juste : désorganisation à court terme, puis fragmentation vers des espaces fermés.",
+   "Faux : ils perturbent réellement les échanges, au moins à court terme.",
+   "Faux : les paiements passent par les cryptoactifs, de plus en plus le Monero."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 2, partie 4"
+ },
+ {
+  "id": "apl-c-07",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Que s'est-il passé le 21 février 2025 sur la plateforme d'échange Bybit ?",
+  "options": [
+   "Un vol d'environ 1,5 milliard de dollars en cryptoactifs, le plus gros vol de ce type à ce jour",
+   "Une attaque DDoS hacktiviste qui a bloqué la plateforme une journée",
+   "Le démantèlement de la plateforme par Europol",
+   "L'entrée en application du règlement MiCA"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "Bybit s'est fait voler environ 1,5 milliard de dollars en cryptoactifs. Le cas illustre le ciblage des plateformes centralisées et l'accélération du blanchiment.",
+  "options_explanations": [
+   "Juste : environ 1,5 milliard de dollars volés.",
+   "Faux : il s'agit d'un vol de cryptoactifs, pas d'un DDoS.",
+   "Faux : Bybit est la victime, pas une cible des autorités.",
+   "Faux : MiCA est pleinement applicable depuis le 30 décembre 2024."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 2, partie 3"
+ },
+ {
+  "id": "apl-c-08",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Comment fonctionne un draineur de portefeuille en cryptoactifs ?",
+  "options": [
+   "Il vole la clé matérielle qui contient le portefeuille",
+   "Il vide automatiquement le portefeuille d'une victime qui a signé une transaction piégée (smart contract frauduleux, fausse demande de signature, faux site)",
+   "Il chiffre le portefeuille et exige une rançon",
+   "Il mine des cryptoactifs avec l'ordinateur de la victime"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "Le draineur exploite une signature donnée par la victime elle-même. Dans le modèle DaaS, des développeurs maintiennent l'outil et des affiliés attirent les victimes (comptes certifiés piratés, publicités malveillantes, faux airdrops), avec un partage automatique des gains.",
+  "options_explanations": [
+   "Faux : le draineur n'a pas besoin d'accès physique.",
+   "Juste : une signature piégée suffit à vider le portefeuille.",
+   "Faux : c'est la logique d'un rançongiciel.",
+   "Faux : c'est le cryptojacking."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 2, partie 3"
+ },
+ {
+  "id": "apl-c-09",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Depuis la LOPMI de 2023, quelle condition une victime d'attaque informatique dans le cadre de son activité professionnelle doit-elle remplir pour être indemnisée par son assurance ?",
+  "options": [
+   "Notifier l'ANSSI sous 24 heures",
+   "Porter plainte dans les 72 heures après avoir eu connaissance de l'atteinte",
+   "Ne jamais avoir payé de rançon auparavant",
+   "Obtenir une certification ISO 27001"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "L'article L.12-10-1 du Code des assurances, créé par la LOPMI du 24 janvier 2023, subordonne l'indemnisation des pertes liées à une atteinte à un système d'information au dépôt d'une plainte dans les 72 heures suivant la connaissance de l'atteinte.",
+  "options_explanations": [
+   "Faux : la notification à l'ANSSI relève de NIS2 ou de la LPM, pas de la condition d'indemnisation.",
+   "Juste : plainte sous 72 heures après la connaissance de l'atteinte.",
+   "Faux : la loi ne pose pas cette condition.",
+   "Faux : aucune certification n'est exigée pour être indemnisé."
+  ],
+  "source": "Code des assurances, art. L.12-10-1 ; loi n° 2023-22 du 24 janvier 2023 (LOPMI)"
+ },
+ {
+  "id": "apl-c-10",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Que faut-il retenir de la Convention des Nations unies contre la cybercriminalité signée par la France à Hanoï en octobre 2025 ?",
+  "options": [
+   "C'est le premier instrument de l'ONU visant à harmoniser les législations et la coopération judiciaire contre la cybercriminalité ; inspiré de la Convention de Budapest, il entre en vigueur après quarante ratifications",
+   "Elle remplace le RGPD dans l'Union européenne",
+   "Elle est entrée en vigueur dès sa signature",
+   "Elle ne concerne que les États d'Asie du Sud-Est"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "La Convention des Nations unies contre la cybercriminalité, signée par la France les 25 et 26 octobre 2025 à Hanoï, est le premier instrument de l'ONU dans ce domaine. Inspirée de la Convention de Budapest de 2001, elle entre en vigueur après ratification par quarante États (le 90e jour suivant le dépôt du quarantième instrument).",
+  "options_explanations": [
+   "Juste : premier instrument onusien, inspiré de Budapest, entrée en vigueur après quarante ratifications.",
+   "Faux : elle porte sur la cybercriminalité et ne remplace aucun texte européen.",
+   "Faux : une convention internationale entre en vigueur après un nombre de ratifications.",
+   "Faux : c'est un instrument à vocation universelle ; Hanoï n'est que le lieu de signature."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 3, partie 1"
+ },
+ {
+  "id": "apl-c-11",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Comment fonctionne le cycle EMPACT de lutte contre la criminalité grave et organisée dans l'Union européenne ?",
+  "options": [
+   "Chaque année, l'ENISA publie un rapport qui fixe des sanctions",
+   "Tous les quatre ans, Europol publie le SOCTA ; les États membres en tirent des priorités communes, déclinées en plans d'action opérationnels financés",
+   "Chaque État membre choisit seul ses priorités, sans coordination",
+   "Le cycle est piloté par l'Alliance atlantique"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "EMPACT, piloté par Europol, suit un cycle de quatre ans : le SOCTA évalue la menace, les États membres fixent des priorités communes, déclinées en plans d'action opérationnels puis en actions. Pour le cycle 2026-2029, la France pilote les trois priorités cyber : cyberattaques, escroqueries en ligne et exploitation sexuelle des mineurs en ligne.",
+  "options_explanations": [
+   "Faux : l'ENISA n'intervient pas dans EMPACT et ne fixe pas de sanctions.",
+   "Juste : cycle de quatre ans à partir du SOCTA d'Europol.",
+   "Faux : EMPACT est précisément un dispositif de coordination européen.",
+   "Faux : EMPACT est un dispositif de l'Union européenne, piloté par Europol, sans lien avec l'Alliance atlantique."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 3, partie 2"
+ },
+ {
+  "id": "apl-c-12",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Que désigne le scénario « collecter aujourd'hui pour déchiffrer demain » (store now, decrypt later) ?",
+  "options": [
+   "Sauvegarder ses propres données pour les restaurer après une attaque",
+   "Exfiltrer dès maintenant des données chiffrées pour les déchiffrer plus tard, quand un ordinateur quantique pourra casser les algorithmes actuels",
+   "Chiffrer des données avec un rançongiciel et attendre le paiement",
+   "Stocker des clés de déchiffrement saisies lors d'opérations judiciaires"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "C'est l'un des trois scénarios de risque post-quantique, avec le « jour quantique » et la concentration des capacités quantiques. Il menace dès aujourd'hui les données qui gardent leur valeur longtemps. Les estimations situent la menace quantique vers 2030-2035, et l'ANSSI a annoncé qu'à partir de 2027 elle ne qualifiera plus de nouveaux produits reposant uniquement sur des algorithmes classiques.",
+  "options_explanations": [
+   "Faux : c'est une pratique de sauvegarde, pas un scénario d'attaque.",
+   "Juste : les données volées aujourd'hui pourront être lues demain.",
+   "Faux : c'est la logique du rançongiciel.",
+   "Faux : cela décrit les saisies judiciaires, par exemple les clés LockBit."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 4, partie 1"
+ },
+ {
+  "id": "apl-c-13",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Qu'est-ce qui distingue l'intelligence artificielle agentique d'une intelligence artificielle générative classique ?",
+  "options": [
+   "Elle ne fonctionne qu'hors connexion",
+   "Elle poursuit un objectif : elle planifie, agit, évalue ses résultats et s'adapte, sans intervention humaine directe",
+   "Elle se limite à produire du texte à la demande",
+   "Elle ne peut pas être détournée à des fins malveillantes"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "L'intelligence artificielle agentique ne se contente pas de produire du contenu à la demande : elle enchaîne des actions vers un but. Un agent malveillant peut cartographier une cible, repérer des vulnérabilités, tester des techniques d'intrusion et s'adapter aux défenses. Anthropic a ainsi révélé avoir détecté à la mi-septembre 2025, puis stoppé, une campagne d'espionnage largement automatisée.",
+  "options_explanations": [
+   "Faux : ce n'est pas un critère pertinent.",
+   "Juste : autonomie orientée vers un objectif.",
+   "Faux : c'est précisément ce qui la distingue de l'intelligence artificielle générative à la demande.",
+   "Faux : des détournements malveillants sont documentés dès 2025."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 4, partie 2"
+ },
+ {
+  "id": "apl-c-14",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Plusieurs réponses possibles. Quelles affirmations sur les stalkerwares sont exactes ?",
+  "options": [
+   "Ce sont des logiciels espions grand public installés sur le téléphone d'une victime pour surveiller sa localisation, ses messages et son activité",
+   "Leur installation exige l'exploitation d'une faille technique sophistiquée, comme pour Pegasus",
+   "Ils se présentent souvent comme des outils de contrôle parental et sont surtout utilisés dans les violences conjugales",
+   "Ils sont bannis des magasins d'applications officiels depuis 2020"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Les stalkerwares, définis en 2019 par le Citizen Lab, sont surtout utilisés dans les violences sexistes et sexuelles et le contrôle coercitif. Contrairement à Pegasus ou Predator, aucune faille n'est nécessaire : l'auteur profite de sa proximité avec la victime pour les installer. Bannis des magasins officiels depuis 2020, ils passent par d'autres canaux.",
+  "options_explanations": [
+   "Juste : c'est leur définition.",
+   "Faux : l'installation repose sur l'accès physique au téléphone, pas sur une faille.",
+   "Juste : ils se camouflent en contrôle parental ou en service système.",
+   "Juste : depuis 2020, ils passent par d'autres canaux de diffusion."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 4, partie 4"
+ },
+ {
+  "id": "apl-c-15",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Quelles sont les dates clés du règlement européen MiCA sur les cryptoactifs ?",
+  "options": [
+   "Entré en vigueur le 29 juin 2023, pleinement applicable depuis le 30 décembre 2024",
+   "Entré en vigueur le 30 décembre 2024, applicable en 2027",
+   "Adopté en 2018, en même temps que la LPM 2019-2025",
+   "Il n'est pas encore entré en vigueur"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "Le règlement (UE) 2023/1114 (MiCA) est entré en vigueur le 29 juin 2023 et s'applique pleinement depuis le 30 décembre 2024 (art. 149), ses titres III et IV sur les jetons se référant à des actifs et les jetons de monnaie électronique s'appliquant dès le 30 juin 2024. En France, le décret du 21 février 2025 en organise la mise en œuvre, avec une période transitoire jusqu'au 30 juin 2026 pour les prestataires déjà enregistrés.",
+  "options_explanations": [
+   "Juste : entrée en vigueur en 2023, pleine application fin 2024.",
+   "Faux : le 30 décembre 2024 est la date de pleine application, pas d'entrée en vigueur.",
+   "Faux : MiCA date de 2023.",
+   "Faux : il est en vigueur depuis 2023."
+  ],
+  "source": "Règlement (UE) 2023/1114 (MiCA), art. 149"
+ }
+]

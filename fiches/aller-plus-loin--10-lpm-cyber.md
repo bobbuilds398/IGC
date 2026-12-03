@@ -9,6 +9,16 @@
 - **LPM (loi de programmation militaire) 2024-2030** (loi n° 2023-703 du 1er août 2023) : **413 Md€** (milliards d'euros) sur 7 ans, soit +40 % par rapport à 2019-2025 (295 Md€). Elle a été adoptée définitivement par le Parlement le 13 juillet 2023.
 - Une LPM (loi de programmation militaire) sert aussi de véhicule pour des mesures cyber.
 
+## Les cycles récents de LPM
+
+| Période | Durée | Loi | Remarque |
+| --- | --- | --- | --- |
+| 2003-2008 | 6 ans | Loi n° 2003-73 du 27 janvier 2003 | |
+| 2009-2014 | 6 ans | Loi n° 2009-928 du 29 juillet 2009 | |
+| 2014-2019 | 6 ans | Loi n° 2013-1168 du 18 décembre 2013 | Volet cyber (art. 22) ; actualisée par la loi n° 2015-917 du 28 juillet 2015 |
+| 2019-2025 | 7 ans | Loi n° 2018-607 du 13 juillet 2018 | |
+| 2024-2030 | 7 ans | Loi n° 2023-703 du 1er août 2023 | En vigueur ; actualisée par la loi n° 2026-791 du 16 août 2026 |
+
 ## LPM 2013, article 22 : la cybersécurité des OIV
 
 - **Texte** : article 22 de la loi n° 2013-1168 du 18 décembre 2013.

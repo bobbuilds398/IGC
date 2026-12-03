@@ -465,6 +465,236 @@ window.QUIZ_QUESTIONS = [
   "source": "ISO/IEC 27001"
  },
  {
+  "id": "acro-21",
+  "category": "acronymes",
+  "theme": "Acronymes : Référentiels",
+  "question": "Que signifie l'acronyme COBIT ?",
+  "options": [
+   "Control OBjectives for Information and related Technologies",
+   "Corporate Objectives for Business and Information Technology",
+   "Compliance Of Business Information Technologies",
+   "COntrol Baseline for IT"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "COBIT signifie Control OBjectives for Information and related Technologies. C'est le référentiel de gouvernance et de gestion des systèmes d'information publié par l'ISACA ; sa version actuelle est COBIT 2019.",
+  "options_explanations": [
+   "Juste : Control OBjectives for Information and related Technologies, référentiel de l'ISACA.",
+   "Faux : le « C » vient de Control, pas de Corporate, et COBIT ne parle pas d'objectifs « business ».",
+   "Faux : le sigle ne commence pas par Compliance ; COBIT est un référentiel de gouvernance, pas de conformité seule.",
+   "Faux : il ne s'agit pas d'une « baseline » ; le « OB » vient d'OBjectives."
+  ],
+  "source": "ISACA, COBIT 2019 Framework"
+ },
+ {
+  "id": "acro-22",
+  "category": "acronymes",
+  "theme": "Acronymes : Gouvernance",
+  "question": "Que signifie l'acronyme GRC ?",
+  "options": [
+   "Gestion des Risques Cyber",
+   "Gouvernance, Risques et Conformité",
+   "Groupe de Réponse aux Crises",
+   "Garantie de Résilience Continue"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "GRC signifie Gouvernance, Risques et Conformité (en anglais Governance, Risk and Compliance). Il désigne l'approche intégrée qui relie le pilotage par la direction, la gestion des risques et le respect des exigences légales et normatives. Dans le modèle des trois lignes, les fonctions GRC relèvent de la deuxième ligne.",
+  "options_explanations": [
+   "Faux : le « G » désigne la gouvernance, et le « C » la conformité, pas le cyber.",
+   "Juste : Gouvernance, Risques et Conformité (Governance, Risk and Compliance).",
+   "Faux : cette expression ne correspond pas au sigle GRC ; la réponse aux crises relève plutôt d'un CERT ou d'une cellule de crise.",
+   "Faux : expression inventée ; le « R » désigne les risques et le « C » la conformité."
+  ],
+  "source": "OCEG, GRC Capability Model"
+ },
+ {
+  "id": "acro-23",
+  "category": "acronymes",
+  "theme": "Acronymes : Acteurs",
+  "question": "Que signifie l'acronyme ANSSI ?",
+  "options": [
+   "Autorité Nationale de Sécurité des Systèmes Informatiques",
+   "Agence Nationale de la Sécurité des Systèmes d'Information",
+   "Agence Nationale de Surveillance et de Sécurité Informatique",
+   "Administration Nationale de la Sécurité des Services Internet"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "ANSSI signifie Agence Nationale de la Sécurité des Systèmes d'Information. Créée en 2009, elle est l'autorité nationale en matière de sécurité des systèmes d'information et est rattachée au SGDSN (Secrétariat Général de la Défense et de la Sécurité Nationale).",
+  "options_explanations": [
+   "Faux : le « A » désigne une agence (même si l'ANSSI joue le rôle d'autorité nationale), et le dernier « SI » les systèmes d'information, pas les systèmes informatiques.",
+   "Juste : Agence Nationale de la Sécurité des Systèmes d'Information, créée par le décret du 7 juillet 2009.",
+   "Faux : l'ANSSI n'est pas une agence de surveillance ; le dernier « SI » désigne les systèmes d'information.",
+   "Faux : ni administration ni services internet ; le sigle désigne une agence chargée de la sécurité des systèmes d'information."
+  ],
+  "source": "Décret n° 2009-834 du 7 juillet 2009"
+ },
+ {
+  "id": "acro-24",
+  "category": "acronymes",
+  "theme": "Acronymes : Acteurs",
+  "question": "Que signifie l'acronyme ENISA ?",
+  "options": [
+   "European Network and Information Security Agency",
+   "European National Information Security Authority",
+   "European Network Infrastructure Security Association",
+   "Euro-NATO Information Security Alliance"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "ENISA signifie European Network and Information Security Agency, nom d'origine de l'agence créée en 2004. Depuis le Cybersecurity Act de 2019, elle s'appelle Agence de l'Union européenne pour la cybersécurité, mais garde le sigle ENISA.",
+  "options_explanations": [
+   "Juste : European Network and Information Security Agency ; l'agence a gardé ce sigle en devenant l'Agence de l'Union européenne pour la cybersécurité.",
+   "Faux : le « N » désigne Network, pas National, et c'est une agence, pas une autorité.",
+   "Faux : le « I » désigne Information, pas Infrastructure, et le « A » une agence, pas une association.",
+   "Faux : l'ENISA est une agence de l'Union européenne, sans lien avec l'OTAN."
+  ],
+  "source": "Règlement (CE) n° 460/2004 ; règlement (UE) 2019/881 (Cybersecurity Act)"
+ },
+ {
+  "id": "acro-25",
+  "category": "acronymes",
+  "theme": "Acronymes : NIS2",
+  "question": "Que signifie l'acronyme NIS dans la directive NIS2 ?",
+  "options": [
+   "National Infrastructure Security",
+   "Network and Information Security",
+   "Network Integrity Standard",
+   "New Information Systems"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "NIS signifie Network and Information Security : la directive NIS de 2016 (directive (UE) 2016/1148) portait sur la sécurité des réseaux et des systèmes d'information ; NIS2 (directive (UE) 2022/2555) la remplace et garde ce sigle.",
+  "options_explanations": [
+   "Faux : le « N » désigne Network, pas National, et le « I » Information, pas Infrastructure.",
+   "Juste : Network and Information Security, sécurité des réseaux et des systèmes d'information.",
+   "Faux : il ne s'agit pas d'une norme d'intégrité ; le « S » désigne Security.",
+   "Faux : le « N » ne signifie pas New ; NIS2 est la deuxième version de la directive NIS."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2)"
+ },
+ {
+  "id": "acro-26",
+  "category": "acronymes",
+  "theme": "Acronymes : DORA",
+  "question": "Que signifie l'acronyme DORA ?",
+  "options": [
+   "Data and Operational Risk Assessment",
+   "Digital Operational Resilience Act",
+   "Directive on Operational Risk Assurance",
+   "Digital Oversight and Regulation Act"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "DORA signifie Digital Operational Resilience Act. C'est le règlement (UE) 2022/2554 sur la résilience opérationnelle numérique du secteur financier, applicable depuis le 17 janvier 2025.",
+  "options_explanations": [
+   "Faux : DORA n'est pas une méthode d'évaluation ; le « D » désigne Digital et le « A » Act.",
+   "Juste : Digital Operational Resilience Act, règlement (UE) 2022/2554.",
+   "Faux : DORA est un règlement, pas une directive, et le « R » désigne la résilience.",
+   "Faux : le « R » désigne Resilience, pas Regulation, et le « O » Operational."
+  ],
+  "source": "Règlement (UE) 2022/2554 (DORA)"
+ },
+ {
+  "id": "acro-27",
+  "category": "acronymes",
+  "theme": "Acronymes : Acteurs",
+  "question": "Que signifie l'acronyme RSSI ?",
+  "options": [
+   "Responsable de la Sécurité des Systèmes d'Information",
+   "Référent Sécurité des Services Informatiques",
+   "Responsable des Services et Systèmes Informatiques",
+   "Régulateur de la Sécurité des Systèmes d'Information"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "RSSI signifie Responsable de la Sécurité des Systèmes d'Information. Son équivalent anglais est le CISO (Chief Information Security Officer). Il définit et pilote la politique de sécurité et conseille la direction.",
+  "options_explanations": [
+   "Juste : Responsable de la Sécurité des Systèmes d'Information, équivalent du CISO (Chief Information Security Officer).",
+   "Faux : on parle de responsable, pas de référent, et de systèmes d'information, pas de services informatiques.",
+   "Faux : cette expression décrit plutôt un DSI (Directeur des Systèmes d'Information) ; le premier « S » désigne la sécurité.",
+   "Faux : le RSSI n'est pas un régulateur ; c'est un responsable interne à l'organisation."
+  ],
+  "source": ""
+ },
+ {
+  "id": "acro-28",
+  "category": "acronymes",
+  "theme": "Acronymes : Référentiels",
+  "question": "Que signifie l'acronyme EBIOS, dans la méthode EBIOS RM de l'ANSSI ?",
+  "options": [
+   "Évaluation des Biens, Impacts et Objectifs de Sécurité",
+   "Expression des Besoins et Identification des Objectifs de Sécurité",
+   "Étude des Besoins Informatiques et de l'Organisation de la Sécurité",
+   "Évaluation Basée sur l'Identification des Opérations Sensibles"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "EBIOS signifie Expression des Besoins et Identification des Objectifs de Sécurité. EBIOS RM (Risk Manager), publiée par l'ANSSI en 2018, est la méthode française d'appréciation et de traitement des risques numériques, organisée en 5 ateliers.",
+  "options_explanations": [
+   "Faux : le « E » désigne l'expression des besoins, pas une évaluation des biens.",
+   "Juste : Expression des Besoins et Identification des Objectifs de Sécurité ; RM signifie Risk Manager.",
+   "Faux : le « I » désigne l'identification, pas l'informatique, et le « O » les objectifs.",
+   "Faux : expression inventée ; le « B » désigne les besoins et le « S » la sécurité."
+  ],
+  "source": "ANSSI, guide EBIOS Risk Manager (2018)"
+ },
+ {
+  "id": "acro-29",
+  "category": "acronymes",
+  "theme": "Acronymes : LPM",
+  "question": "Que signifie l'acronyme SIIV ?",
+  "options": [
+   "Service d'Information des Infrastructures Vitales",
+   "Système d'Information d'Importance Vitale",
+   "Sécurité des Installations d'Intérêt Vital",
+   "Système Intégré d'Information Vitale"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "SIIV signifie Système d'Information d'Importance Vitale. Ce sont les systèmes d'information des OIV (Opérateurs d'Importance Vitale) dont l'atteinte affecterait gravement leurs activités vitales ; la LPM (Loi de Programmation Militaire) leur impose des règles de sécurité, une homologation et la déclaration des incidents à l'ANSSI.",
+  "options_explanations": [
+   "Faux : le « S » désigne un système, pas un service, et le deuxième « I » l'importance, pas les infrastructures.",
+   "Juste : Système d'Information d'Importance Vitale, au cœur du volet cyber de la LPM.",
+   "Faux : il ne s'agit pas d'installations ; le sigle désigne un système d'information.",
+   "Faux : le « I » après « Information » désigne l'importance, pas un système intégré."
+  ],
+  "source": "Code de la défense, art. L1332-6-1"
+ },
+ {
+  "id": "acro-30",
+  "category": "acronymes",
+  "theme": "Acronymes : Référentiels",
+  "question": "Que signifie l'acronyme NIST, éditeur du CSF 2.0 ?",
+  "options": [
+   "National Institute of Standards and Technology",
+   "National Information Security Taskforce",
+   "Network and Information Security Team",
+   "National Institute for Security and Trust"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "NIST signifie National Institute of Standards and Technology, l'agence américaine de normalisation rattachée au département du Commerce. Elle publie le CSF (CyberSecurity Framework), dont la version 2.0 date du 26 février 2024 et ajoute la fonction Govern.",
+  "options_explanations": [
+   "Juste : National Institute of Standards and Technology, éditeur du CSF 2.0.",
+   "Faux : le NIST est un institut, pas une task force, et le « S » désigne Standards.",
+   "Faux : expression proche de NIS (Network and Information Security), mais sans rapport avec le NIST.",
+   "Faux : le « S » désigne Standards et le « T » Technology, pas Security et Trust."
+  ],
+  "source": "NIST, Cybersecurity Framework 2.0 (26 février 2024)"
+ },
+ {
   "id": "apl-m1-01",
   "category": "aller-plus-loin",
   "theme": "Aller plus loin : panorama de la menace",
@@ -1304,6 +1534,355 @@ window.QUIZ_QUESTIONS = [
    "Faux : le 11 décembre 2027 est la date d'application générale du règlement."
   ],
   "source": "Règlement (UE) 2024/2847 (CRA), art. 69 et 71"
+ },
+ {
+  "id": "apl-c-01",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Selon le rapport annuel sur la cybercriminalité 2026 du ministère de l'Intérieur, combien d'atteintes numériques ont été enregistrées en France en 2025 ?",
+  "options": [
+   "Environ 453 200, en hausse de 87 % en cinq ans",
+   "Environ 453 200, en baisse de 19 % sur un an",
+   "Environ 242 000, un niveau stable depuis 2020",
+   "Environ 17 600, en hausse de 36 %"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "Le rapport dénombre 453 200 atteintes numériques en 2025, contre environ 242 000 en 2020, soit une hausse de 87 % en cinq ans. Le ministère y voit une pression cyber durable et structurelle : les revendications de cyberattaques visant la France relevées par le COMCYBER-MI progressent encore de 27 % en 2025, même sans grand événement comme les Jeux olympiques de 2024.",
+  "options_explanations": [
+   "Juste : 453 200 atteintes, +87 % par rapport à 2020.",
+   "Faux : la baisse de 19 % concerne les saisines judiciaires pour rançongiciel, pas l'ensemble des atteintes.",
+   "Faux : environ 242 000 est le niveau de 2020 ; il a presque doublé depuis.",
+   "Faux : 17 600 correspond aux seules atteintes aux systèmes d'information ; +36 % est la hausse des revendications de rançongiciels."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chiffres clés"
+ },
+ {
+  "id": "apl-c-02",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Plusieurs réponses possibles. Quelles affirmations sur les rançongiciels en France en 2025 sont exactes selon le ministère de l'Intérieur ?",
+  "options": [
+   "Les revendications de rançongiciels relevées en sources ouvertes augmentent de 36 %",
+   "Les saisines judiciaires pour attaque par rançongiciel baissent de 19 % (365 contre 449 en 2024)",
+   "Les attaquants délaissent le chiffrement systématique au profit de la simple exfiltration, avec menace de publication",
+   "LockBit reste le groupe le plus revendiqué, comme en 2024"
+  ],
+  "answers": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Deux mesures coexistent et ne doivent pas être confondues : les revendications (veille en sources ouvertes) augmentent de 36 %, tandis que les saisines judiciaires baissent de 19 %. Le mode opératoire évolue vers l'exfiltration seule, plus rapide. Qilin et Brain Cypher concentrent 55,6 % des revendications, devant LockBit et RansomHub, qui dominaient en 2024.",
+  "options_explanations": [
+   "Juste : +36 % de revendications (177 en 2025).",
+   "Juste : 365 saisines en 2025 contre 449 en 2024.",
+   "Juste : l'exfiltration avec menace de publication remplace souvent le chiffrement.",
+   "Faux : en 2025, Qilin et Brain Cypher dominent ; LockBit, affaibli par les opérations judiciaires, a reculé."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 1"
+ },
+ {
+  "id": "apl-c-03",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Quelle est la principale caractéristique de l'hacktivisme visant la France en 2025 ?",
+  "options": [
+   "Il repose surtout sur des vols de données sophistiqués",
+   "89,2 % de ses revendications sont des attaques DDoS, et 78 % font référence au conflit en Ukraine",
+   "Il est majoritairement motivé par l'appât du gain",
+   "Les défigurations de sites représentent la majorité des attaques"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "L'hacktivisme reflète les tensions géopolitiques : 89,2 % de ses revendications sont des DDoS (contre 64 % en 2024), et 78 % se réfèrent au conflit en Ukraine, 11 % au Moyen-Orient. Les attaques restent peu sophistiquées et visent surtout des cibles symboliques.",
+  "options_explanations": [
+   "Faux : le vol ou la diffusion de données ne représente que 4,4 % des revendications hacktivistes en 2025.",
+   "Juste : DDoS massifs et motivation géopolitique liée à l'Ukraine.",
+   "Faux : l'hacktivisme est idéologique ; certains groupes vendent toutefois des services DDoS.",
+   "Faux : les défigurations sont en net recul (152 cas en 2024, 19 en 2025)."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 1"
+ },
+ {
+  "id": "apl-c-04",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Selon le ministère de l'Intérieur, quelles installations industrielles de type SCADA sont surtout réellement atteintes en France par les groupes hacktivistes ?",
+  "options": [
+   "Les grandes centrales nucléaires",
+   "De petites installations (parcs éoliens, micro-centrales, centres de traitement de l'eau), souvent moins protégées ou exposées à internet",
+   "Les systèmes de pilotage du réseau ferroviaire à grande vitesse",
+   "Aucune : ces attaques restent purement théoriques"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "Les intrusions SCADA sont en hausse, surtout revendiquées par des groupes pro-russes comme Z-ALLIANCE. Les cibles réelles en France sont surtout de petites installations, moins protégées ou directement exposées à internet. Les impacts restent limités et l'effet recherché est d'abord médiatique, mais la frontière entre attaque informatique et incident physique s'estompe.",
+  "options_explanations": [
+   "Faux : le nucléaire fait surtout l'objet d'espionnage, pas d'intrusions SCADA revendiquées réussies.",
+   "Juste : petites installations, exposées à internet et moins protégées.",
+   "Faux : le rapport ne cite pas d'atteinte au pilotage du réseau à grande vitesse.",
+   "Faux : des intrusions réelles sont observées, même si leurs impacts restent limités."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 1, partie 3"
+ },
+ {
+  "id": "apl-c-05",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Dans le modèle RaaS, comment fonctionne la relation entre l'opérateur et l'affilié ?",
+  "options": [
+   "L'opérateur mène lui-même toutes les attaques et revend les données",
+   "L'opérateur fournit un rançongiciel clé en main ; l'affilié mène les attaques et lui reverse une commission, généralement de 20 à 30 % des rançons",
+   "L'affilié paie un abonnement fixe et garde 100 % des rançons",
+   "L'affilié développe le rançongiciel et l'opérateur le diffuse"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "Dans le RaaS, l'opérateur fournit le rançongiciel, un panneau de gestion, un support technique et une aide à la négociation ; les affiliés mènent les attaques et reversent une commission, généralement de 20 à 30 % des gains. Ce modèle a industrialisé le rançongiciel et permet à des acteurs peu compétents d'attaquer.",
+  "options_explanations": [
+   "Faux : la division du travail est le principe même du modèle.",
+   "Juste : clé en main pour l'affilié, commission de 20 à 30 % pour l'opérateur.",
+   "Faux : la rémunération repose sur un partage des rançons.",
+   "Faux : les rôles sont inversés ; c'est l'opérateur qui développe."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 2, partie 1"
+ },
+ {
+  "id": "apl-c-06",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Quel effet paradoxal le ministère de l'Intérieur relève-t-il après les démantèlements de forums cybercriminels en 2025 ?",
+  "options": [
+   "Ils font disparaître durablement l'écosystème",
+   "Ils désorganisent à court terme, mais valorisent ensuite les espaces fermés et les messageries chiffrées jugés plus sûrs",
+   "Ils n'ont aucun effet sur les échanges",
+   "Ils entraînent un retour massif aux paiements en euros"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "En 2025, plusieurs forums ont été fermés (BreachForums, XSS.is, Cracked, Nulled). Chaque fermeture est suivie de nouveaux forums éphémères, et la confiance s'érode. Les démantèlements désorganisent à court terme, mais poussent vers des forums restreints et des messageries chiffrées.",
+  "options_explanations": [
+   "Faux : l'écosystème se reconstitue vite, comme le montre la réouverture de BreachForums.",
+   "Juste : désorganisation à court terme, puis fragmentation vers des espaces fermés.",
+   "Faux : ils perturbent réellement les échanges, au moins à court terme.",
+   "Faux : les paiements passent par les cryptoactifs, de plus en plus le Monero."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 2, partie 4"
+ },
+ {
+  "id": "apl-c-07",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Que s'est-il passé le 21 février 2025 sur la plateforme d'échange Bybit ?",
+  "options": [
+   "Un vol d'environ 1,5 milliard de dollars en cryptoactifs, le plus gros vol de ce type à ce jour",
+   "Une attaque DDoS hacktiviste qui a bloqué la plateforme une journée",
+   "Le démantèlement de la plateforme par Europol",
+   "L'entrée en application du règlement MiCA"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "Bybit s'est fait voler environ 1,5 milliard de dollars en cryptoactifs. Le cas illustre le ciblage des plateformes centralisées et l'accélération du blanchiment.",
+  "options_explanations": [
+   "Juste : environ 1,5 milliard de dollars volés.",
+   "Faux : il s'agit d'un vol de cryptoactifs, pas d'un DDoS.",
+   "Faux : Bybit est la victime, pas une cible des autorités.",
+   "Faux : MiCA est pleinement applicable depuis le 30 décembre 2024."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 2, partie 3"
+ },
+ {
+  "id": "apl-c-08",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Comment fonctionne un draineur de portefeuille en cryptoactifs ?",
+  "options": [
+   "Il vole la clé matérielle qui contient le portefeuille",
+   "Il vide automatiquement le portefeuille d'une victime qui a signé une transaction piégée (smart contract frauduleux, fausse demande de signature, faux site)",
+   "Il chiffre le portefeuille et exige une rançon",
+   "Il mine des cryptoactifs avec l'ordinateur de la victime"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "Le draineur exploite une signature donnée par la victime elle-même. Dans le modèle DaaS, des développeurs maintiennent l'outil et des affiliés attirent les victimes (comptes certifiés piratés, publicités malveillantes, faux airdrops), avec un partage automatique des gains.",
+  "options_explanations": [
+   "Faux : le draineur n'a pas besoin d'accès physique.",
+   "Juste : une signature piégée suffit à vider le portefeuille.",
+   "Faux : c'est la logique d'un rançongiciel.",
+   "Faux : c'est le cryptojacking."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 2, partie 3"
+ },
+ {
+  "id": "apl-c-09",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Depuis la LOPMI de 2023, quelle condition une victime d'attaque informatique dans le cadre de son activité professionnelle doit-elle remplir pour être indemnisée par son assurance ?",
+  "options": [
+   "Notifier l'ANSSI sous 24 heures",
+   "Porter plainte dans les 72 heures après avoir eu connaissance de l'atteinte",
+   "Ne jamais avoir payé de rançon auparavant",
+   "Obtenir une certification ISO 27001"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "L'article L.12-10-1 du Code des assurances, créé par la LOPMI du 24 janvier 2023, subordonne l'indemnisation des pertes liées à une atteinte à un système d'information au dépôt d'une plainte dans les 72 heures suivant la connaissance de l'atteinte.",
+  "options_explanations": [
+   "Faux : la notification à l'ANSSI relève de NIS2 ou de la LPM, pas de la condition d'indemnisation.",
+   "Juste : plainte sous 72 heures après la connaissance de l'atteinte.",
+   "Faux : la loi ne pose pas cette condition.",
+   "Faux : aucune certification n'est exigée pour être indemnisé."
+  ],
+  "source": "Code des assurances, art. L.12-10-1 ; loi n° 2023-22 du 24 janvier 2023 (LOPMI)"
+ },
+ {
+  "id": "apl-c-10",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Que faut-il retenir de la Convention des Nations unies contre la cybercriminalité signée par la France à Hanoï en octobre 2025 ?",
+  "options": [
+   "C'est le premier instrument de l'ONU visant à harmoniser les législations et la coopération judiciaire contre la cybercriminalité ; inspiré de la Convention de Budapest, il entre en vigueur après quarante ratifications",
+   "Elle remplace le RGPD dans l'Union européenne",
+   "Elle est entrée en vigueur dès sa signature",
+   "Elle ne concerne que les États d'Asie du Sud-Est"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "La Convention des Nations unies contre la cybercriminalité, signée par la France les 25 et 26 octobre 2025 à Hanoï, est le premier instrument de l'ONU dans ce domaine. Inspirée de la Convention de Budapest de 2001, elle entre en vigueur après ratification par quarante États (le 90e jour suivant le dépôt du quarantième instrument).",
+  "options_explanations": [
+   "Juste : premier instrument onusien, inspiré de Budapest, entrée en vigueur après quarante ratifications.",
+   "Faux : elle porte sur la cybercriminalité et ne remplace aucun texte européen.",
+   "Faux : une convention internationale entre en vigueur après un nombre de ratifications.",
+   "Faux : c'est un instrument à vocation universelle ; Hanoï n'est que le lieu de signature."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 3, partie 1"
+ },
+ {
+  "id": "apl-c-11",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Comment fonctionne le cycle EMPACT de lutte contre la criminalité grave et organisée dans l'Union européenne ?",
+  "options": [
+   "Chaque année, l'ENISA publie un rapport qui fixe des sanctions",
+   "Tous les quatre ans, Europol publie le SOCTA ; les États membres en tirent des priorités communes, déclinées en plans d'action opérationnels financés",
+   "Chaque État membre choisit seul ses priorités, sans coordination",
+   "Le cycle est piloté par l'Alliance atlantique"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "EMPACT, piloté par Europol, suit un cycle de quatre ans : le SOCTA évalue la menace, les États membres fixent des priorités communes, déclinées en plans d'action opérationnels puis en actions. Pour le cycle 2026-2029, la France pilote les trois priorités cyber : cyberattaques, escroqueries en ligne et exploitation sexuelle des mineurs en ligne.",
+  "options_explanations": [
+   "Faux : l'ENISA n'intervient pas dans EMPACT et ne fixe pas de sanctions.",
+   "Juste : cycle de quatre ans à partir du SOCTA d'Europol.",
+   "Faux : EMPACT est précisément un dispositif de coordination européen.",
+   "Faux : EMPACT est un dispositif de l'Union européenne, piloté par Europol, sans lien avec l'Alliance atlantique."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 3, partie 2"
+ },
+ {
+  "id": "apl-c-12",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Que désigne le scénario « collecter aujourd'hui pour déchiffrer demain » (store now, decrypt later) ?",
+  "options": [
+   "Sauvegarder ses propres données pour les restaurer après une attaque",
+   "Exfiltrer dès maintenant des données chiffrées pour les déchiffrer plus tard, quand un ordinateur quantique pourra casser les algorithmes actuels",
+   "Chiffrer des données avec un rançongiciel et attendre le paiement",
+   "Stocker des clés de déchiffrement saisies lors d'opérations judiciaires"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "C'est l'un des trois scénarios de risque post-quantique, avec le « jour quantique » et la concentration des capacités quantiques. Il menace dès aujourd'hui les données qui gardent leur valeur longtemps. Les estimations situent la menace quantique vers 2030-2035, et l'ANSSI a annoncé qu'à partir de 2027 elle ne qualifiera plus de nouveaux produits reposant uniquement sur des algorithmes classiques.",
+  "options_explanations": [
+   "Faux : c'est une pratique de sauvegarde, pas un scénario d'attaque.",
+   "Juste : les données volées aujourd'hui pourront être lues demain.",
+   "Faux : c'est la logique du rançongiciel.",
+   "Faux : cela décrit les saisies judiciaires, par exemple les clés LockBit."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 4, partie 1"
+ },
+ {
+  "id": "apl-c-13",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Qu'est-ce qui distingue l'intelligence artificielle agentique d'une intelligence artificielle générative classique ?",
+  "options": [
+   "Elle ne fonctionne qu'hors connexion",
+   "Elle poursuit un objectif : elle planifie, agit, évalue ses résultats et s'adapte, sans intervention humaine directe",
+   "Elle se limite à produire du texte à la demande",
+   "Elle ne peut pas être détournée à des fins malveillantes"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "L'intelligence artificielle agentique ne se contente pas de produire du contenu à la demande : elle enchaîne des actions vers un but. Un agent malveillant peut cartographier une cible, repérer des vulnérabilités, tester des techniques d'intrusion et s'adapter aux défenses. Anthropic a ainsi révélé avoir détecté à la mi-septembre 2025, puis stoppé, une campagne d'espionnage largement automatisée.",
+  "options_explanations": [
+   "Faux : ce n'est pas un critère pertinent.",
+   "Juste : autonomie orientée vers un objectif.",
+   "Faux : c'est précisément ce qui la distingue de l'intelligence artificielle générative à la demande.",
+   "Faux : des détournements malveillants sont documentés dès 2025."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 4, partie 2"
+ },
+ {
+  "id": "apl-c-14",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Plusieurs réponses possibles. Quelles affirmations sur les stalkerwares sont exactes ?",
+  "options": [
+   "Ce sont des logiciels espions grand public installés sur le téléphone d'une victime pour surveiller sa localisation, ses messages et son activité",
+   "Leur installation exige l'exploitation d'une faille technique sophistiquée, comme pour Pegasus",
+   "Ils se présentent souvent comme des outils de contrôle parental et sont surtout utilisés dans les violences conjugales",
+   "Ils sont bannis des magasins d'applications officiels depuis 2020"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Les stalkerwares, définis en 2019 par le Citizen Lab, sont surtout utilisés dans les violences sexistes et sexuelles et le contrôle coercitif. Contrairement à Pegasus ou Predator, aucune faille n'est nécessaire : l'auteur profite de sa proximité avec la victime pour les installer. Bannis des magasins officiels depuis 2020, ils passent par d'autres canaux.",
+  "options_explanations": [
+   "Juste : c'est leur définition.",
+   "Faux : l'installation repose sur l'accès physique au téléphone, pas sur une faille.",
+   "Juste : ils se camouflent en contrôle parental ou en service système.",
+   "Juste : depuis 2020, ils passent par d'autres canaux de diffusion."
+  ],
+  "source": "Ministère de l'Intérieur, Rapport annuel sur la cybercriminalité 2026, chapitre 4, partie 4"
+ },
+ {
+  "id": "apl-c-15",
+  "category": "aller-plus-loin",
+  "theme": "Aller plus loin : cybercriminalité 2025",
+  "question": "Quelles sont les dates clés du règlement européen MiCA sur les cryptoactifs ?",
+  "options": [
+   "Entré en vigueur le 29 juin 2023, pleinement applicable depuis le 30 décembre 2024",
+   "Entré en vigueur le 30 décembre 2024, applicable en 2027",
+   "Adopté en 2018, en même temps que la LPM 2019-2025",
+   "Il n'est pas encore entré en vigueur"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "Le règlement (UE) 2023/1114 (MiCA) est entré en vigueur le 29 juin 2023 et s'applique pleinement depuis le 30 décembre 2024 (art. 149), ses titres III et IV sur les jetons se référant à des actifs et les jetons de monnaie électronique s'appliquant dès le 30 juin 2024. En France, le décret du 21 février 2025 en organise la mise en œuvre, avec une période transitoire jusqu'au 30 juin 2026 pour les prestataires déjà enregistrés.",
+  "options_explanations": [
+   "Juste : entrée en vigueur en 2023, pleine application fin 2024.",
+   "Faux : le 30 décembre 2024 est la date de pleine application, pas d'entrée en vigueur.",
+   "Faux : MiCA date de 2023.",
+   "Faux : il est en vigueur depuis 2023."
+  ],
+  "source": "Règlement (UE) 2023/1114 (MiCA), art. 149"
  },
  {
   "id": "m1-01",
@@ -2709,5 +3288,333 @@ window.QUIZ_QUESTIONS = [
    "Juste : le règlement s'applique depuis le 17 janvier 2025, 24 mois après son entrée en vigueur (16 janvier 2023)."
   ],
   "source": "Règlement (UE) 2022/2554 (DORA), art. 64"
+ },
+ {
+  "id": "bases-c-01",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Plusieurs réponses possibles. Parmi ces propositions, lesquelles sont des raisons de mettre en place une cybergouvernance ?",
+  "options": [
+   "Aligner les objectifs de l'entreprise et les objectifs de sécurité",
+   "Assurer la transparence et la surveillance de l'équipe dirigeante",
+   "Transférer la responsabilité des risques cyber de la direction vers le prestataire informatique",
+   "Mettre en place des organes de décision clés pour la sécurité"
+  ],
+  "answers": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Une cybergouvernance sert à aligner les objectifs d'entreprise et de sécurité, à assurer la transparence et la surveillance de l'équipe dirigeante, à garantir la bonne prise en compte des mesures de sécurité et à mettre en place des organes de décision clés. Elle ne décharge jamais la direction de sa responsabilité : NIS2 (art. 20) et DORA (art. 5) la placent au contraire au sommet.",
+  "options_explanations": [
+   "Juste : l'alignement des objectifs métiers et sécurité est la raison d'être de la cybergouvernance.",
+   "Juste : la cybergouvernance rend les décisions de la direction visibles et contrôlables.",
+   "Faux : on peut externaliser des tâches, pas la responsabilité. NIS2 (art. 20) rend les organes de direction responsables des manquements.",
+   "Juste : comités de sécurité, comité des risques et instances de pilotage sont des organes de décision clés."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 20"
+ },
+ {
+  "id": "bases-c-02",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Plusieurs réponses possibles. En l'absence de cybergouvernance, quels types d'impacts une organisation risque-t-elle de subir après une cyberattaque ?",
+  "options": [
+   "Des impacts financiers",
+   "Des impacts sur l'image et la réputation",
+   "Des impacts juridiques et réglementaires",
+   "Aucun impact organisationnel, car seule l'informatique est touchée"
+  ],
+  "answers": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "On distingue classiquement cinq types d'impacts : financiers, image et réputation, juridiques et réglementaires, organisationnels, et impacts sur les données. Une cyberattaque ne reste jamais confinée à l'informatique.",
+  "options_explanations": [
+   "Juste : rançon, arrêt d'activité, coûts de remédiation et amendes pèsent sur les finances.",
+   "Juste : une fuite ou une paralysie publique entame la confiance des clients et partenaires.",
+   "Juste : manquements au RGPD, à NIS2 ou à DORA, sanctions et contentieux.",
+   "Faux : les impacts organisationnels (désorganisation, mode dégradé, gestion de crise) font partie des cinq types d'impacts."
+  ],
+  "source": ""
+ },
+ {
+  "id": "bases-c-03",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Dans COBIT 2019, lequel des cinq domaines relève de la gouvernance, et non de la gestion ?",
+  "options": [
+   "Evaluate, Direct and Monitor",
+   "Align, Plan and Organise",
+   "Build, Acquire and Implement",
+   "Monitor, Evaluate and Assess"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "COBIT 2019 compte 40 objectifs répartis en 5 domaines. Seul le domaine Evaluate, Direct and Monitor relève de la gouvernance, portée par le conseil d'administration : évaluer, orienter et surveiller. Les quatre autres (Align, Plan and Organise ; Build, Acquire and Implement ; Deliver, Service and Support ; Monitor, Evaluate and Assess) relèvent de la gestion.",
+  "options_explanations": [
+   "Juste : c'est le seul domaine de gouvernance, qui regroupe les objectifs portés par l'organe de direction.",
+   "Faux : planifier et organiser relève de la gestion, exercée par la direction exécutive.",
+   "Faux : construire, acquérir et mettre en œuvre relève de la gestion.",
+   "Faux : malgré le mot « Monitor », ce domaine de suivi de la performance et de la conformité relève de la gestion."
+  ],
+  "source": "ISACA, COBIT 2019 Framework: Introduction and Methodology"
+ },
+ {
+  "id": "bases-c-04",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Une entreprise annonce vouloir « se faire certifier COBIT ». Qu'en est-il ?",
+  "options": [
+   "C'est possible, sur le modèle de la certification ISO 27001, après audit par un organisme accrédité",
+   "C'est impossible : COBIT est un cadre de bonnes pratiques, et seules des personnes peuvent obtenir une certification individuelle sur ce référentiel",
+   "C'est obligatoire pour les entités soumises à DORA",
+   "C'est possible uniquement pour les entreprises membres de l'ISACA"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "COBIT, publié par l'ISACA, est un cadre de bonnes pratiques de gouvernance et de gestion de l'information et des technologies. Il n'est pas certifiable pour une organisation, contrairement à ISO 27001. Des personnes peuvent en revanche passer des certifications individuelles (par exemple COBIT Foundation).",
+  "options_explanations": [
+   "Faux : c'est le cas d'ISO 27001, norme certifiable, pas de COBIT.",
+   "Juste : COBIT n'est pas une norme certifiable pour une organisation ; les certifications portent sur des personnes.",
+   "Faux : DORA n'impose aucun référentiel particulier, et encore moins une certification COBIT.",
+   "Faux : l'adhésion à l'ISACA ne permet pas de certifier une entreprise COBIT."
+  ],
+  "source": "ISACA, COBIT 2019"
+ },
+ {
+  "id": "bases-c-05",
+  "category": "bases",
+  "theme": "NIS2",
+  "question": "En principe, à partir de quelle taille une entreprise d'un secteur couvert par NIS2 entre-t-elle dans le champ de la directive ?",
+  "options": [
+   "Dès 250 salariés, ou plus de 50 M€ de chiffre d'affaires",
+   "Dès qu'elle est au moins une entreprise moyenne : 50 salariés ou plus, ou un chiffre d'affaires et un bilan annuels dépassant chacun 10 M€",
+   "Dès 10 salariés",
+   "Quelle que soit sa taille, dès lors qu'elle utilise internet"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "NIS2 s'applique aux entités des secteurs des annexes I et II qui sont au moins des entreprises moyennes au sens de la recommandation 2003/361/CE : 50 salariés ou plus, ou un chiffre d'affaires et un bilan annuels dépassant chacun 10 M€. Il existe des exceptions qui s'appliquent quelle que soit la taille (par exemple les fournisseurs de services DNS, les registres de noms de domaine de premier niveau ou les entités seules à fournir un service essentiel), prévues à l'article 2.",
+  "options_explanations": [
+   "Faux : 250 salariés correspond au seuil de la grande entreprise, qui sert à distinguer les entités essentielles, pas à entrer dans le champ.",
+   "Juste : c'est le seuil de l'entreprise moyenne, qui déclenche l'application de NIS2.",
+   "Faux : les petites et micro-entreprises sont en principe exclues, sauf exceptions de l'article 2.",
+   "Faux : NIS2 vise des secteurs précis et une taille minimale, pas toutes les entreprises connectées."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 2 ; recommandation 2003/361/CE"
+ },
+ {
+  "id": "bases-c-06",
+  "category": "bases",
+  "theme": "NIS2",
+  "question": "Quel est le plafond de l'amende administrative prévu par NIS2 pour une entité importante (EI) ?",
+  "options": [
+   "10 M€ ou 2 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu",
+   "7 M€ ou 1,4 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu",
+   "20 M€ ou 4 % du chiffre d'affaires annuel mondial",
+   "15 M€ ou 2,5 % du chiffre d'affaires annuel mondial"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "L'article 34 de NIS2 fixe pour les entités importantes un plafond d'au moins 7 M€ ou 1,4 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu. Pour les entités essentielles, il est de 10 M€ ou 2 %.",
+  "options_explanations": [
+   "Faux : c'est le plafond applicable aux entités essentielles (EE).",
+   "Juste : 7 M€ ou 1,4 % du chiffre d'affaires annuel mondial pour les EI (art. 34 §5).",
+   "Faux : c'est le plafond maximal du RGPD (art. 83).",
+   "Faux : c'est le plafond du CRA pour les exigences essentielles (art. 64)."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 34"
+ },
+ {
+  "id": "bases-c-07",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Selon DORA et ses normes techniques, dans quel délai une entité financière doit-elle envoyer la notification initiale d'un incident majeur lié aux TIC ?",
+  "options": [
+   "Dans les 4 heures suivant la classification de l'incident comme majeur, et au plus tard 24 heures après en avoir eu connaissance",
+   "Dans les 24 heures suivant la détection, puis une notification complète sous 72 heures, comme pour NIS2",
+   "Dans les 72 heures suivant la détection, comme pour une violation de données personnelles",
+   "Aucun délai n'est fixé : l'entité notifie quand elle a terminé son analyse"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "Pour les incidents majeurs liés aux TIC, DORA (art. 19) renvoie à des normes techniques. Le règlement délégué (UE) 2025/301 (art. 5) fixe la notification initiale dans les 4 heures suivant la classification comme majeur, et au plus tard 24 heures après que l'entité a eu connaissance de l'incident (si la classification intervient après ce délai, la notification est due dans les 4 heures suivant la classification) ; le rapport intermédiaire dans les 72 heures suivant la notification initiale ; le rapport final au plus tard un mois après le dernier rapport intermédiaire.",
+  "options_explanations": [
+   "Juste : 4 heures après la classification comme majeur, et au plus tard 24 heures après la prise de connaissance de l'incident.",
+   "Faux : c'est le schéma de NIS2 (art. 23), avec alerte précoce sous 24 heures et notification sous 72 heures.",
+   "Faux : 72 heures est le délai de notification d'une violation de données au titre du RGPD (art. 33).",
+   "Faux : DORA fixe des délais précis et courts."
+  ],
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 19 ; règlement délégué (UE) 2025/301, art. 5"
+ },
+ {
+  "id": "bases-c-08",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Quelle mesure DORA permet-elle d'imposer à un prestataire tiers critique de services TIC qui ne se conforme pas aux demandes de son superviseur principal ?",
+  "options": [
+   "Une astreinte journalière pouvant atteindre 1 % du chiffre d'affaires mondial quotidien moyen de l'année d'activité précédente, pendant 6 mois au plus",
+   "Une amende unique de 10 M€",
+   "Une interdiction définitive d'exercer dans l'Union, prononcée par l'ENISA",
+   "Aucune mesure : les prestataires tiers ne sont pas contrôlés par DORA"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "DORA crée un cadre de surveillance des prestataires tiers critiques de services TIC, confié à un superviseur principal (une des autorités européennes de surveillance). Il peut imposer une astreinte journalière d'au plus 1 % du chiffre d'affaires mondial quotidien moyen de l'année d'activité précédente, pendant 6 mois au plus (art. 35).",
+  "options_explanations": [
+   "Juste : astreinte de 1 % du chiffre d'affaires mondial quotidien moyen, pour 6 mois au maximum.",
+   "Faux : DORA ne prévoit pas d'amende forfaitaire de 10 M€ pour les prestataires critiques ; 10 M€ évoque NIS2.",
+   "Faux : l'ENISA n'est pas superviseur au titre de DORA ; ce rôle revient aux autorités européennes de surveillance : l'Autorité bancaire européenne, l'Autorité européenne des marchés financiers ou l'Autorité européenne des assurances et des pensions professionnelles.",
+   "Faux : la surveillance des prestataires tiers critiques est l'une des nouveautés de DORA (art. 31 à 44)."
+  ],
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 35"
+ },
+ {
+  "id": "bases-c-09",
+  "category": "bases",
+  "theme": "LPM",
+  "question": "Quelles sanctions le Code de la défense prévoit-il lorsqu'un OIV ne respecte pas ses obligations de sécurité de ses systèmes d'information ?",
+  "options": [
+   "Une amende de 150 000 € pour les dirigeants, portée jusqu'à 750 000 € pour la personne morale",
+   "10 M€ ou 2 % du chiffre d'affaires annuel mondial",
+   "Une amende de 45 000 € et 3 ans d'emprisonnement pour le RSSI",
+   "Aucune sanction : les règles de la LPM ne sont que des recommandations"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "L'article L.1332-7 du Code de la défense punit d'une amende de 150 000 € les dirigeants d'un OIV qui ne satisfont pas aux obligations de sécurité. Pour une personne morale, l'amende est quintuplée, soit jusqu'à 750 000 €.",
+  "options_explanations": [
+   "Juste : 150 000 € pour les dirigeants, 750 000 € pour la personne morale (quintuple).",
+   "Faux : c'est le plafond NIS2 pour une entité essentielle.",
+   "Faux : la sanction vise les dirigeants de l'opérateur, pas le RSSI, et ne prévoit pas ces montants.",
+   "Faux : les règles de sécurité des OIV sont obligatoires et sanctionnées."
+  ],
+  "source": "Code de la défense, art. L.1332-7 ; Code pénal, art. 131-38"
+ },
+ {
+  "id": "bases-c-10",
+  "category": "bases",
+  "theme": "LPM",
+  "question": "Pour quelle durée les lois de programmation militaire (LPM) récentes fixent-elles les orientations et les budgets de la défense ?",
+  "options": [
+   "1 an, comme une loi de finances",
+   "3 ans",
+   "6 à 7 ans",
+   "15 ans"
+  ],
+  "answers": [
+   2
+  ],
+  "explanation": "Les dernières LPM couvrent 6 à 7 ans : 2003-2008, 2009-2014 et 2014-2019 (6 ans), puis 2019-2025 et 2024-2030 (7 ans). Une LPM peut être actualisée à mi-parcours, comme celle de 2014-2019 en 2015 ou celle de 2024-2030 par la loi n° 2026-791 du 16 août 2026, et une nouvelle peut remplacer la précédente avant son terme, comme la LPM 2024-2030.",
+  "options_explanations": [
+   "Faux : c'est la loi de finances qui est annuelle ; la LPM programme sur plusieurs années.",
+   "Faux : 3 ans est trop court pour des programmes d'armement.",
+   "Juste : 6 ans pour les cycles 2003-2008 à 2014-2019, 7 ans pour 2019-2025 et 2024-2030.",
+   "Faux : aucune LPM récente ne couvre 15 ans."
+  ],
+  "source": "Loi n° 2023-703 du 1er août 2023 ; loi n° 2026-791 du 16 août 2026 ; loi n° 2018-607 du 13 juillet 2018 ; loi n° 2013-1168 du 18 décembre 2013"
+ },
+ {
+  "id": "bases-c-11",
+  "category": "bases",
+  "theme": "LPM",
+  "question": "Plusieurs réponses possibles. Quelles associations entre une LPM et la date de sa loi sont exactes ?",
+  "options": [
+   "LPM 2014-2019 : loi du 18 décembre 2013",
+   "LPM 2019-2025 : loi du 13 juillet 2018",
+   "LPM 2024-2030 : loi du 1er août 2023",
+   "LPM 2009-2014 : loi du 27 janvier 2003"
+  ],
+  "answers": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Les cinq derniers cycles sont : 2003-2008 (loi du 27 janvier 2003), 2009-2014 (loi du 29 juillet 2009), 2014-2019 (loi du 18 décembre 2013, qui crée le volet cyber des OIV à l'article 22, actualisée en 2015), 2019-2025 (loi du 13 juillet 2018) et 2024-2030 (loi du 1er août 2023, en vigueur, actualisée par la loi n° 2026-791 du 16 août 2026).",
+  "options_explanations": [
+   "Juste : loi n° 2013-1168 du 18 décembre 2013, qui crée le volet cyber des OIV.",
+   "Juste : loi n° 2018-607 du 13 juillet 2018.",
+   "Juste : loi n° 2023-703 du 1er août 2023, en vigueur et actualisée en 2026.",
+   "Faux : la loi du 27 janvier 2003 porte la LPM 2003-2008 ; la LPM 2009-2014 date du 29 juillet 2009."
+  ],
+  "source": "Lois n° 2003-73, 2009-928, 2013-1168, 2018-607 et 2023-703"
+ },
+ {
+  "id": "bases-c-12",
+  "category": "bases",
+  "theme": "Cybergouvernance de groupe",
+  "question": "Un groupe de plusieurs entités veut bâtir une cybergouvernance commune. Par quelle étape commence la démarche ?",
+  "options": [
+   "Rédiger immédiatement une politique de sécurité de groupe et l'imposer aux entités",
+   "Recenser l'existant (« As-Is ») : stratégies, risques et organisations de sécurité de chaque entité, complétés par un audit interne",
+   "Définir les KPI de suivi",
+   "Choisir un outil de GRC unique pour tout le groupe"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "La méthode part toujours de l'existant avant de définir la cible. Les huit étapes sont : recenser l'existant, analyser l'As-Is, analyser le contexte, analyser les écarts, identifier et consolider les risques, définir l'organisation globale, décliner en règles et mesures, contrôler l'efficacité.",
+  "options_explanations": [
+   "Faux : la politique de groupe vient après l'analyse de l'existant, du contexte et des écarts (étape 6).",
+   "Juste : c'est la première étape, sans laquelle on ne peut mesurer aucun écart.",
+   "Faux : le contrôle par les KPI est la dernière étape.",
+   "Faux : l'outil est un moyen, pas un point de départ ; il suppose une organisation définie."
+  ],
+  "source": ""
+ },
+ {
+  "id": "bases-c-13",
+  "category": "bases",
+  "theme": "Cybergouvernance de groupe",
+  "question": "Lors de l'analyse des écarts entre l'existant et la cible, quelle question faut-il toujours se poser ?",
+  "options": [
+   "« Par rapport à quoi ? » : le référentiel de comparaison (réglementation, ISO 27001, NIST CSF, politique du groupe) doit être précisé",
+   "« Combien cela coûte-t-il ? », car seul le budget compte",
+   "« Qui est coupable ? », pour identifier les entités fautives",
+   "Aucune : l'écart se mesure de façon intuitive"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "Un écart n'a de sens que par rapport à une référence. Il faut donc toujours préciser le référentiel de comparaison : une réglementation (NIS2, DORA, LPM, CRA), une norme (ISO 27001), un cadre (NIST CSF) ou la politique du groupe.",
+  "options_explanations": [
+   "Juste : sans référentiel explicite, l'analyse des écarts n'est ni reproductible ni défendable.",
+   "Faux : le coût intervient dans la priorisation du plan d'actions, pas dans la mesure de l'écart.",
+   "Faux : l'analyse des écarts n'est pas une recherche de responsables.",
+   "Faux : une analyse des écarts doit être objectivée par un référentiel."
+  ],
+  "source": ""
+ },
+ {
+  "id": "bases-c-14",
+  "category": "bases",
+  "theme": "Cybergouvernance de groupe",
+  "question": "Dans un groupe, la direction est censée piloter les risques cyber, mais chaque entité les gère encore seule. Que faut-il mettre en place en priorité pour résoudre ce problème de gouvernance ?",
+  "options": [
+   "Une matrice RACI et une politique de groupe, avec un seul approbateur (A) par activité",
+   "Un nouveau pare-feu commun",
+   "Une décentralisation complète, chaque entité restant libre de ses choix",
+   "Une externalisation de la sécurité à un prestataire, qui en devient responsable"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "L'écart entre l'organisation officielle et la réalité est le problème de gouvernance le plus fréquent dans un groupe, car il rend les rôles flous. Une matrice RACI, avec un seul approbateur (A) par activité, et une politique de groupe clarifient qui décide et qui fait. Selon l'article 20 de NIS2, la direction reste responsable.",
+  "options_explanations": [
+   "Juste : le RACI clarifie les rôles et la politique de groupe fixe le cadre commun.",
+   "Faux : un outil technique ne règle pas un problème de rôles et de responsabilités.",
+   "Faux : c'est la situation actuelle, celle qui pose problème.",
+   "Faux : la responsabilité ne s'externalise pas ; NIS2 la place sur les organes de direction."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 20"
  }
 ];

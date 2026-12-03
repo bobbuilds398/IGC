@@ -1,466 +1,696 @@
 [
-  {
-    "id": "acro-01",
-    "category": "acronymes",
-    "theme": "Acronymes : LPM",
-    "question": "Que signifie l'acronyme OIV ?",
-    "options": [
-      "Organisme d'Intérêt Vital",
-      "Opérateur d'Infrastructure Vitale",
-      "Opérateur d'Importance Vitale",
-      "Office d'Information Vitale"
-    ],
-    "answers": [
-      2
-    ],
-    "explanation": "OIV signifie Opérateur d'Importance Vitale. C'est une notion française du Code de la défense, dont les obligations cyber ont été renforcées par la LPM (Loi de Programmation Militaire) 2014-2019, à rapprocher des AIV (Activités d'Importance Vitale) et des SIIV (Systèmes d'Information d'Importance Vitale).",
-    "options_explanations": [
-      "Faux : le « O » désigne un opérateur, pas un organisme, et on parle d'importance vitale, pas d'intérêt vital.",
-      "Faux : la formule ressemble mais le « I » signifie Importance, pas Infrastructure.",
-      "Juste : Opérateur d'Importance Vitale, notion du Code de la défense renforcée par la LPM.",
-      "Faux : cette expression ne correspond à aucun acronyme du domaine ; le « O » désigne un opérateur."
-    ],
-    "source": "Code de la défense, art. L1332-1"
-  },
-  {
-    "id": "acro-02",
-    "category": "acronymes",
-    "theme": "Acronymes : NIS",
-    "question": "Que désigne l'acronyme OSE, et de quel texte est-il issu ?",
-    "options": [
-      "Opérateur de Services Essentiels, issu de la directive NIS (NIS1)",
-      "Opérateur de Services Essentiels, catégorie créée par NIS2",
-      "Opérateur de Sécurité Essentielle, issu de la LPM",
-      "Organisme de Supervision Européen, issu de DORA"
-    ],
-    "answers": [
-      0
-    ],
-    "explanation": "OSE signifie Opérateur de Services Essentiels, une catégorie de la première directive NIS (NIS1). Il ne faut pas le confondre avec l'OIV, qui relève de la LPM, ni avec les EE / EI (Entités Essentielles / Entités Importantes), qui sont les catégories de NIS2.",
-    "options_explanations": [
-      "Juste : l'OSE est la catégorie d'opérateurs définie par NIS1.",
-      "Faux : NIS2 ne parle plus d'OSE mais d'Entités Essentielles et d'Entités Importantes (EE / EI).",
-      "Faux : la signification est déformée, et la LPM utilise la notion d'OIV, pas d'OSE.",
-      "Faux : cette signification n'existe pas ; OSE n'est pas un acronyme de DORA."
-    ],
-    "source": "Directive (UE) 2016/1148 (NIS)"
-  },
-  {
-    "id": "acro-03",
-    "category": "acronymes",
-    "theme": "Acronymes : LPM",
-    "question": "Quel acronyme désigne un prestataire qualifié par l'ANSSI pour la réponse aux incidents de sécurité ?",
-    "options": [
-      "PASSI",
-      "PSIRT",
-      "CSIRT",
-      "PRIS"
-    ],
-    "answers": [
-      3
-    ],
-    "explanation": "PRIS signifie Prestataire de Réponse aux Incidents de Sécurité, qualifié par l'ANSSI. Le PASSI, également qualifié ANSSI, est un Prestataire d'Audit de la Sécurité des Systèmes d'Information : l'un répond aux incidents, l'autre audite.",
-    "options_explanations": [
-      "Faux : le PASSI est un prestataire qualifié ANSSI, mais pour l'audit de la sécurité des SI, pas pour la réponse aux incidents.",
-      "Faux : le PSIRT est une équipe de réponse aux incidents de sécurité des produits (CRA), pas un prestataire qualifié ANSSI.",
-      "Faux : le CSIRT est une équipe de réponse aux incidents de sécurité informatique (NIS2 / CRA), pas un statut de prestataire qualifié.",
-      "Juste : Prestataire de Réponse aux Incidents de Sécurité, qualifié ANSSI."
-    ],
-    "source": ""
-  },
-  {
-    "id": "acro-04",
-    "category": "acronymes",
-    "theme": "Acronymes : CRA",
-    "question": "Quelle proposition distingue correctement CSIRT et PSIRT ?",
-    "options": [
-      "CSIRT : Product Security Incident Response Team ; PSIRT : Computer Security Incident Response Team",
-      "CSIRT : Computer Security Incident Response Team ; PSIRT : Product Security Incident Response Team",
-      "CSIRT : Cyber Security Incident Reporting Tool ; PSIRT : Public Sector Incident Response Team",
-      "CSIRT et PSIRT sont deux noms de la même équipe nationale de réponse aux incidents"
-    ],
-    "answers": [
-      1
-    ],
-    "explanation": "CSIRT signifie Computer Security Incident Response Team (rencontré dans NIS2 et le CRA). PSIRT signifie Product Security Incident Response Team : c'est l'équipe qui traite les incidents et vulnérabilités des produits, notion rencontrée dans le CRA.",
-    "options_explanations": [
-      "Faux : les deux significations sont inversées ; le « P » de PSIRT renvoie à Product.",
-      "Juste : le « C » renvoie à Computer et le « P » à Product.",
-      "Faux : un CSIRT est une équipe (Team), pas un outil, et le « P » de PSIRT ne signifie pas Public Sector.",
-      "Faux : les deux acronymes ont des significations distinctes, l'un orienté sécurité informatique, l'autre sécurité des produits."
-    ],
-    "source": "Règlement (UE) 2024/2847 (CRA)"
-  },
-  {
-    "id": "acro-05",
-    "category": "acronymes",
-    "theme": "Acronymes : NIS2",
-    "question": "Dans la directive NIS2, que signifient les acronymes EE / EI ?",
-    "options": [
-      "Entité Européenne / Entité Internationale",
-      "Entité Essentielle / Entité d'Importance vitale",
-      "Entité Essentielle / Entité Importante",
-      "Établissement Essentiel / Établissement d'Intérêt"
-    ],
-    "answers": [
-      2
-    ],
-    "explanation": "EE / EI signifie Entité Essentielle / Entité Importante. Ce sont les deux catégories d'entités régulées par NIS2, qui remplacent la logique des OSE et DSP de NIS1.",
-    "options_explanations": [
-      "Faux : la classification NIS2 ne repose pas sur la géographie mais sur la criticité de l'entité.",
-      "Faux : la notion d'importance vitale relève de la LPM (OIV, AIV, SIIV), pas de NIS2.",
-      "Juste : Entité Essentielle / Entité Importante, les deux catégories de NIS2.",
-      "Faux : NIS2 parle d'entités, et le second terme est « Importante », pas « d'Intérêt »."
-    ],
-    "source": "Directive (UE) 2022/2555 (NIS2), art. 3"
-  },
-  {
-    "id": "acro-06",
-    "category": "acronymes",
-    "theme": "Acronymes : NIS",
-    "question": "Que désignent respectivement DSP et DSP2 ?",
-    "options": [
-      "DSP : Directive sur les Services de Paiement ; DSP2 : sa version révisée pour le cloud",
-      "DSP : Digital Service Provider (fournisseur de service numérique, NIS1) ; DSP2 : Directive sur les Services de Paiement 2",
-      "DSP : Digital Service Provider ; DSP2 : Digital Service Provider de NIS2",
-      "DSP : Délégué à la Sécurité des Paiements ; DSP2 : Digital Services Act 2"
-    ],
-    "answers": [
-      1
-    ],
-    "explanation": "Malgré leur ressemblance, les deux acronymes n'ont rien à voir. DSP signifie Digital Service Provider (fournisseur de service numérique), catégorie de NIS1 aux côtés des OSE. DSP2 désigne la Directive sur les Services de Paiement 2, un texte européen distinct.",
-    "options_explanations": [
-      "Faux : dans le contexte NIS, DSP désigne un fournisseur de service numérique, pas une directive sur les paiements.",
-      "Juste : DSP vient de NIS1, DSP2 est la directive européenne sur les services de paiement.",
-      "Faux : DSP2 n'est pas une déclinaison NIS2 de DSP ; NIS2 utilise les catégories EE / EI.",
-      "Faux : ces significations sont inventées ; le Digital Services Act a pour acronyme DSA."
-    ],
-    "source": "Directive (UE) 2016/1148 (NIS) ; Directive (UE) 2015/2366 (DSP2)"
-  },
-  {
-    "id": "acro-07",
-    "category": "acronymes",
-    "theme": "Acronymes : DORA",
-    "question": "Dans DORA, que signifie RTS ?",
-    "options": [
-      "Risk Tolerance Statement",
-      "Resilience Testing Scheme",
-      "Regulatory Technical Standards (normes techniques de réglementation)",
-      "Reporting of Threats and Security incidents"
-    ],
-    "answers": [
-      2
-    ],
-    "explanation": "RTS signifie Regulatory Technical Standards, c'est-à-dire normes techniques de réglementation. Ce sont les textes de niveau technique qui précisent la mise en œuvre de DORA.",
-    "options_explanations": [
-      "Faux : la tolérance au risque n'est pas ce que recouvre RTS dans DORA.",
-      "Faux : les tests de résilience fondés sur la menace sont désignés par TLPT, pas par RTS.",
-      "Juste : Regulatory Technical Standards, les normes techniques de réglementation associées à DORA.",
-      "Faux : cette signification est inventée ; RTS renvoie à des normes techniques."
-    ],
-    "source": "Règlement (UE) 2022/2554 (DORA)"
-  },
-  {
-    "id": "acro-08",
-    "category": "acronymes",
-    "theme": "Acronymes : DORA",
-    "question": "Quel acronyme DORA désigne les tests d'intrusion fondés sur la menace ?",
-    "options": [
-      "TLPT",
-      "RTS",
-      "APT",
-      "TIC"
-    ],
-    "answers": [
-      0
-    ],
-    "explanation": "TLPT signifie Threat-Led Penetration Testing, soit tests d'intrusion fondés sur la menace. Ce sont des tests avancés prévus par DORA.",
-    "options_explanations": [
-      "Juste : Threat-Led Penetration Testing, tests d'intrusion fondés sur la menace (DORA).",
-      "Faux : les RTS sont des normes techniques de réglementation (Regulatory Technical Standards), pas des tests.",
-      "Faux : une APT est une Advanced Persistent Threat, c'est-à-dire une menace persistante avancée, pas un test.",
-      "Faux : TIC (ICT) signifie Technologies de l'Information et de la Communication."
-    ],
-    "source": "Règlement (UE) 2022/2554 (DORA), art. 26"
-  },
-  {
-    "id": "acro-09",
-    "category": "acronymes",
-    "theme": "Acronymes : CRA",
-    "question": "Que signifie SBOM, notion rencontrée dans le Cyber Resilience Act ?",
-    "options": [
-      "Security Baseline Of Management",
-      "Software Bill of Materials (nomenclature logicielle)",
-      "System Backup and Operations Manual",
-      "Secure Boot Operating Mode"
-    ],
-    "answers": [
-      1
-    ],
-    "explanation": "SBOM signifie Software Bill of Materials, c'est-à-dire nomenclature logicielle : l'inventaire des composants d'un logiciel. La notion est rencontrée dans le CRA (Cyber Resilience Act).",
-    "options_explanations": [
-      "Faux : cette signification est inventée ; le « B » renvoie à Bill (nomenclature).",
-      "Juste : Software Bill of Materials, la nomenclature logicielle du CRA.",
-      "Faux : il ne s'agit pas d'un manuel de sauvegarde mais d'un inventaire des composants logiciels.",
-      "Faux : cette signification est inventée et sans rapport avec le CRA."
-    ],
-    "source": "Règlement (UE) 2024/2847 (CRA)"
-  },
-  {
-    "id": "acro-10",
-    "category": "acronymes",
-    "theme": "Acronymes : CRA",
-    "question": "Que désigne l'acronyme CVD dans le CRA ?",
-    "options": [
-      "Common Vulnerability Database",
-      "Critical Vulnerability Detection",
-      "Cyber Vulnerability Directive",
-      "Coordinated Vulnerability Disclosure (divulgation coordonnée des vulnérabilités)"
-    ],
-    "answers": [
-      3
-    ],
-    "explanation": "CVD signifie Coordinated Vulnerability Disclosure, c'est-à-dire divulgation coordonnée des vulnérabilités. Le CRA s'appuie sur ce processus pour la gestion des vulnérabilités des produits.",
-    "options_explanations": [
-      "Faux : il ne s'agit pas d'une base de données mais d'un processus de divulgation.",
-      "Faux : le « D » renvoie à Disclosure (divulgation), pas à la détection.",
-      "Faux : CVD n'est pas une directive ; le texte concerné est le CRA, un « Act ».",
-      "Juste : Coordinated Vulnerability Disclosure, divulgation coordonnée des vulnérabilités."
-    ],
-    "source": "Règlement (UE) 2024/2847 (CRA)"
-  },
-  {
-    "id": "acro-11",
-    "category": "acronymes",
-    "theme": "Acronymes : LPM",
-    "question": "Lequel de ces couples acronyme / signification est faux ?",
-    "options": [
-      "AIV : Activité d'Importance Vitale",
-      "SIIV : Système d'Information d'Importance Vitale",
-      "PSSI : Plan de Sécurité des Systèmes d'Information",
-      "SAIV : Sécurité des Activités d'Importance Vitale"
-    ],
-    "answers": [
-      2
-    ],
-    "explanation": "PSSI signifie Politique de Sécurité des Systèmes d'Information, et non Plan. Les trois autres couples sont exacts et relèvent du dispositif de sécurité des activités d'importance vitale (Code de la défense, LPM).",
-    "options_explanations": [
-      "Couple exact : AIV signifie Activité d'Importance Vitale (LPM), il n'est donc pas la réponse.",
-      "Couple exact : SIIV signifie Système d'Information d'Importance Vitale (LPM).",
-      "Couple faux, donc bonne réponse : le « P » de PSSI signifie Politique.",
-      "Couple exact : SAIV signifie Sécurité des Activités d'Importance Vitale (LPM)."
-    ],
-    "source": ""
-  },
-  {
-    "id": "acro-12",
-    "category": "acronymes",
-    "theme": "Acronymes : DORA",
-    "question": "Parmi ces acronymes, lesquels relèvent de DORA ? Plusieurs réponses possibles.",
-    "options": [
-      "RTS",
-      "SBOM",
-      "TLPT",
-      "CVD"
-    ],
-    "answers": [
-      0,
-      2
-    ],
-    "explanation": "RTS (Regulatory Technical Standards, normes techniques de réglementation) et TLPT (Threat-Led Penetration Testing, tests d'intrusion fondés sur la menace) relèvent de DORA. SBOM (Software Bill of Materials) et CVD (Coordinated Vulnerability Disclosure) relèvent du CRA.",
-    "options_explanations": [
-      "Juste : les RTS sont les normes techniques de réglementation de DORA.",
-      "Faux : la SBOM (Software Bill of Materials) est une notion du CRA, pas de DORA.",
-      "Juste : les TLPT sont les tests d'intrusion fondés sur la menace prévus par DORA.",
-      "Faux : la CVD (Coordinated Vulnerability Disclosure, divulgation coordonnée des vulnérabilités) est une notion du CRA, pas de DORA."
-    ],
-    "source": "Règlement (UE) 2022/2554 (DORA)"
-  },
-  {
-    "id": "acro-13",
-    "category": "acronymes",
-    "theme": "Acronymes : CRA",
-    "question": "Parmi ces acronymes, lesquels sont rattachés au Cyber Resilience Act (CRA) ? Plusieurs réponses possibles.",
-    "options": [
-      "ReCyF",
-      "SBOM",
-      "PSIRT",
-      "TLPT"
-    ],
-    "answers": [
-      1,
-      2
-    ],
-    "explanation": "SBOM (Software Bill of Materials) et PSIRT (Product Security Incident Response Team) relèvent du CRA, qui porte sur la sécurité des produits. ReCyF relève de NIS2 et TLPT de DORA.",
-    "options_explanations": [
-      "Faux : le ReCyF (Référentiel Cyber France) est le référentiel de l'ANSSI pour les objectifs NIS2.",
-      "Juste : la nomenclature logicielle (SBOM) est une notion du CRA.",
-      "Juste : le PSIRT, équipe de réponse aux incidents de sécurité des produits, est rattaché au CRA.",
-      "Faux : les TLPT sont des tests d'intrusion fondés sur la menace prévus par DORA."
-    ],
-    "source": "Règlement (UE) 2024/2847 (CRA)"
-  },
-  {
-    "id": "acro-14",
-    "category": "acronymes",
-    "theme": "Acronymes : UE",
-    "question": "Lesquels de ces acronymes désignent un « Act » européen ? Plusieurs réponses possibles.",
-    "options": [
-      "DGA",
-      "DSP2",
-      "DMA",
-      "DSA"
-    ],
-    "answers": [
-      0,
-      2,
-      3
-    ],
-    "explanation": "DGA (Data Governance Act), DMA (Digital Markets Act) et DSA (Digital Services Act) sont des « Acts » européens. DSP2 est une directive : la Directive sur les Services de Paiement 2.",
-    "options_explanations": [
-      "Juste : DGA signifie Data Governance Act.",
-      "Faux : DSP2 est la Directive sur les Services de Paiement 2, une directive et non un « Act ».",
-      "Juste : DMA signifie Digital Markets Act.",
-      "Juste : DSA signifie Digital Services Act."
-    ],
-    "source": ""
-  },
-  {
-    "id": "acro-15",
-    "category": "acronymes",
-    "theme": "Acronymes : NIS2",
-    "question": "Quel acronyme désigne le réseau européen de liaison pour les crises cyber, prévu par NIS2 ?",
-    "options": [
-      "ENISA",
-      "EU-CyCLONe",
-      "CJUE",
-      "CSIRT"
-    ],
-    "answers": [
-      1
-    ],
-    "explanation": "EU-CyCLONe signifie European Cyber Crises Liaison Organisation Network, le réseau européen de liaison des organisations en charge des crises cyber, rencontré dans NIS2.",
-    "options_explanations": [
-      "Faux : l'ENISA est l'agence de l'Union européenne pour la cybersécurité, pas un réseau de liaison de crise.",
-      "Juste : European Cyber Crises Liaison Organisation Network (NIS2).",
-      "Faux : la CJUE est la Cour de Justice de l'Union Européenne.",
-      "Faux : un CSIRT est une équipe de réponse aux incidents (Computer Security Incident Response Team), pas le réseau européen de gestion de crise."
-    ],
-    "source": "Directive (UE) 2022/2555 (NIS2), art. 16"
-  },
-  {
-    "id": "acro-16",
-    "category": "acronymes",
-    "theme": "Acronymes : NIS2",
-    "question": "Que signifie ReCyF ?",
-    "options": [
-      "Réseau Cyber Français, fédération des CSIRT régionaux",
-      "Recommandations Cyber Fondamentales de l'ENISA",
-      "Référentiel de Cyber-résilience Financière, issu de DORA",
-      "Référentiel Cyber France, publié par l'ANSSI pour les objectifs NIS2"
-    ],
-    "answers": [
-      3
-    ],
-    "explanation": "ReCyF signifie Référentiel Cyber France. Il est publié par l'ANSSI et décline les objectifs de sécurité de NIS2.",
-    "options_explanations": [
-      "Faux : le « Re » renvoie à Référentiel, pas à Réseau.",
-      "Faux : le ReCyF est un référentiel français de l'ANSSI, pas un document de l'ENISA.",
-      "Faux : le ReCyF est lié à NIS2, pas à DORA, et ne concerne pas spécifiquement le secteur financier.",
-      "Juste : Référentiel Cyber France (ANSSI, objectifs NIS2)."
-    ],
-    "source": ""
-  },
-  {
-    "id": "acro-17",
-    "category": "acronymes",
-    "theme": "Acronymes : UE",
-    "question": "Quel acronyme désigne la directive sur la résilience des entités critiques ?",
-    "options": [
-      "CRA",
-      "DORA",
-      "REC",
-      "RTS"
-    ],
-    "answers": [
-      2
-    ],
-    "explanation": "REC désigne la Directive sur la Résilience des Entités Critiques. Le mot « résilience » apparaît aussi dans le CRA (Cyber Resilience Act) et dans DORA (Digital Operational Resilience Act), d'où la confusion fréquente.",
-    "options_explanations": [
-      "Faux : le CRA est le Cyber Resilience Act, qui porte sur la cybersécurité des produits.",
-      "Faux : DORA est le Digital Operational Resilience Act, centré sur la résilience opérationnelle numérique.",
-      "Juste : Directive sur la Résilience des Entités Critiques.",
-      "Faux : les RTS sont les Regulatory Technical Standards de DORA."
-    ],
-    "source": "Directive (UE) 2022/2557 (REC)"
-  },
-  {
-    "id": "acro-18",
-    "category": "acronymes",
-    "theme": "Acronymes : Gouvernance",
-    "question": "Que signifient les lettres de la matrice RACI ?",
-    "options": [
-      "Responsable, Auditeur, Contrôleur, Informé",
-      "Réalisateur (Responsible), Approbateur (Accountable), Consulté, Informé",
-      "Risque, Audit, Conformité, Incident",
-      "Réalisateur, Administrateur, Contributeur, Intervenant"
-    ],
-    "answers": [
-      1
-    ],
-    "explanation": "RACI signifie Réalisateur (Responsible), Approbateur (Accountable), Consulté et Informé. C'est un outil de gouvernance qui précise le rôle de chacun pour une activité donnée.",
-    "options_explanations": [
-      "Faux : le « A » désigne l'approbateur (Accountable), pas un auditeur, et le « C » le consulté.",
-      "Juste : Responsible, Accountable, Consulted, Informed.",
-      "Faux : ces termes évoquent la GRC mais ne correspondent pas aux lettres de RACI.",
-      "Faux : seul le « R » est correct ; le « A » est l'approbateur, le « C » le consulté et le « I » l'informé."
-    ],
-    "source": ""
-  },
-  {
-    "id": "acro-19",
-    "category": "acronymes",
-    "theme": "Acronymes : CRA",
-    "question": "Que désigne l'acronyme BSI, souvent cité à propos du CRA ?",
-    "options": [
-      "Le Bundesamt für Sicherheit in der Informationstechnik, agence cyber allemande",
-      "Le Bureau de Sécurité Informatique, service de l'ANSSI",
-      "La Baseline Security Indicator du NIST",
-      "Le Business Security Index de l'ENISA"
-    ],
-    "answers": [
-      0
-    ],
-    "explanation": "BSI signifie Bundesamt für Sicherheit in der Informationstechnik : c'est l'agence cyber allemande, homologue de l'ANSSI. Elle est régulièrement citée dans le contexte de la mise en œuvre du CRA.",
-    "options_explanations": [
-      "Juste : le BSI est l'agence cyber allemande.",
-      "Faux : le BSI n'est pas un service de l'ANSSI, mais son homologue allemand.",
-      "Faux : le BSI n'est pas un indicateur du NIST, qui est un institut américain.",
-      "Faux : cette signification est inventée ; l'ENISA est l'agence de l'UE, distincte du BSI."
-    ],
-    "source": ""
-  },
-  {
-    "id": "acro-20",
-    "category": "acronymes",
-    "theme": "Acronymes : Référentiels",
-    "question": "Dans quel référentiel rencontre-t-on la notion de SMSI (Système de Management de la Sécurité de l'Information) ?",
-    "options": [
-      "EBIOS RM",
-      "NIST CSF",
-      "COBIT",
-      "ISO 27001"
-    ],
-    "answers": [
-      3
-    ],
-    "explanation": "SMSI signifie Système de Management de la Sécurité de l'Information. C'est la notion centrale de la norme ISO 27001.",
-    "options_explanations": [
-      "Faux : EBIOS RM est une méthode d'analyse de risques (Expression des Besoins et Identification des Objectifs de Sécurité, Risk Manager), pas la norme du SMSI.",
-      "Faux : le CSF (Cybersecurity Framework) est le cadre du NIST, distinct du SMSI.",
-      "Faux : COBIT (Control Objectives for Information and related Technology) est un autre référentiel, distinct du SMSI d'ISO 27001.",
-      "Juste : le SMSI est défini par la norme ISO 27001."
-    ],
-    "source": "ISO/IEC 27001"
-  }
+ {
+  "id": "acro-01",
+  "category": "acronymes",
+  "theme": "Acronymes : LPM",
+  "question": "Que signifie l'acronyme OIV ?",
+  "options": [
+   "Organisme d'Intérêt Vital",
+   "Opérateur d'Infrastructure Vitale",
+   "Opérateur d'Importance Vitale",
+   "Office d'Information Vitale"
+  ],
+  "answers": [
+   2
+  ],
+  "explanation": "OIV signifie Opérateur d'Importance Vitale. C'est une notion française du Code de la défense, dont les obligations cyber ont été renforcées par la LPM (Loi de Programmation Militaire) 2014-2019, à rapprocher des AIV (Activités d'Importance Vitale) et des SIIV (Systèmes d'Information d'Importance Vitale).",
+  "options_explanations": [
+   "Faux : le « O » désigne un opérateur, pas un organisme, et on parle d'importance vitale, pas d'intérêt vital.",
+   "Faux : la formule ressemble mais le « I » signifie Importance, pas Infrastructure.",
+   "Juste : Opérateur d'Importance Vitale, notion du Code de la défense renforcée par la LPM.",
+   "Faux : cette expression ne correspond à aucun acronyme du domaine ; le « O » désigne un opérateur."
+  ],
+  "source": "Code de la défense, art. L1332-1"
+ },
+ {
+  "id": "acro-02",
+  "category": "acronymes",
+  "theme": "Acronymes : NIS",
+  "question": "Que désigne l'acronyme OSE, et de quel texte est-il issu ?",
+  "options": [
+   "Opérateur de Services Essentiels, issu de la directive NIS (NIS1)",
+   "Opérateur de Services Essentiels, catégorie créée par NIS2",
+   "Opérateur de Sécurité Essentielle, issu de la LPM",
+   "Organisme de Supervision Européen, issu de DORA"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "OSE signifie Opérateur de Services Essentiels, une catégorie de la première directive NIS (NIS1). Il ne faut pas le confondre avec l'OIV, qui relève de la LPM, ni avec les EE / EI (Entités Essentielles / Entités Importantes), qui sont les catégories de NIS2.",
+  "options_explanations": [
+   "Juste : l'OSE est la catégorie d'opérateurs définie par NIS1.",
+   "Faux : NIS2 ne parle plus d'OSE mais d'Entités Essentielles et d'Entités Importantes (EE / EI).",
+   "Faux : la signification est déformée, et la LPM utilise la notion d'OIV, pas d'OSE.",
+   "Faux : cette signification n'existe pas ; OSE n'est pas un acronyme de DORA."
+  ],
+  "source": "Directive (UE) 2016/1148 (NIS)"
+ },
+ {
+  "id": "acro-03",
+  "category": "acronymes",
+  "theme": "Acronymes : LPM",
+  "question": "Quel acronyme désigne un prestataire qualifié par l'ANSSI pour la réponse aux incidents de sécurité ?",
+  "options": [
+   "PASSI",
+   "PSIRT",
+   "CSIRT",
+   "PRIS"
+  ],
+  "answers": [
+   3
+  ],
+  "explanation": "PRIS signifie Prestataire de Réponse aux Incidents de Sécurité, qualifié par l'ANSSI. Le PASSI, également qualifié ANSSI, est un Prestataire d'Audit de la Sécurité des Systèmes d'Information : l'un répond aux incidents, l'autre audite.",
+  "options_explanations": [
+   "Faux : le PASSI est un prestataire qualifié ANSSI, mais pour l'audit de la sécurité des SI, pas pour la réponse aux incidents.",
+   "Faux : le PSIRT est une équipe de réponse aux incidents de sécurité des produits (CRA), pas un prestataire qualifié ANSSI.",
+   "Faux : le CSIRT est une équipe de réponse aux incidents de sécurité informatique (NIS2 / CRA), pas un statut de prestataire qualifié.",
+   "Juste : Prestataire de Réponse aux Incidents de Sécurité, qualifié ANSSI."
+  ],
+  "source": ""
+ },
+ {
+  "id": "acro-04",
+  "category": "acronymes",
+  "theme": "Acronymes : CRA",
+  "question": "Quelle proposition distingue correctement CSIRT et PSIRT ?",
+  "options": [
+   "CSIRT : Product Security Incident Response Team ; PSIRT : Computer Security Incident Response Team",
+   "CSIRT : Computer Security Incident Response Team ; PSIRT : Product Security Incident Response Team",
+   "CSIRT : Cyber Security Incident Reporting Tool ; PSIRT : Public Sector Incident Response Team",
+   "CSIRT et PSIRT sont deux noms de la même équipe nationale de réponse aux incidents"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "CSIRT signifie Computer Security Incident Response Team (rencontré dans NIS2 et le CRA). PSIRT signifie Product Security Incident Response Team : c'est l'équipe qui traite les incidents et vulnérabilités des produits, notion rencontrée dans le CRA.",
+  "options_explanations": [
+   "Faux : les deux significations sont inversées ; le « P » de PSIRT renvoie à Product.",
+   "Juste : le « C » renvoie à Computer et le « P » à Product.",
+   "Faux : un CSIRT est une équipe (Team), pas un outil, et le « P » de PSIRT ne signifie pas Public Sector.",
+   "Faux : les deux acronymes ont des significations distinctes, l'un orienté sécurité informatique, l'autre sécurité des produits."
+  ],
+  "source": "Règlement (UE) 2024/2847 (CRA)"
+ },
+ {
+  "id": "acro-05",
+  "category": "acronymes",
+  "theme": "Acronymes : NIS2",
+  "question": "Dans la directive NIS2, que signifient les acronymes EE / EI ?",
+  "options": [
+   "Entité Européenne / Entité Internationale",
+   "Entité Essentielle / Entité d'Importance vitale",
+   "Entité Essentielle / Entité Importante",
+   "Établissement Essentiel / Établissement d'Intérêt"
+  ],
+  "answers": [
+   2
+  ],
+  "explanation": "EE / EI signifie Entité Essentielle / Entité Importante. Ce sont les deux catégories d'entités régulées par NIS2, qui remplacent la logique des OSE et DSP de NIS1.",
+  "options_explanations": [
+   "Faux : la classification NIS2 ne repose pas sur la géographie mais sur la criticité de l'entité.",
+   "Faux : la notion d'importance vitale relève de la LPM (OIV, AIV, SIIV), pas de NIS2.",
+   "Juste : Entité Essentielle / Entité Importante, les deux catégories de NIS2.",
+   "Faux : NIS2 parle d'entités, et le second terme est « Importante », pas « d'Intérêt »."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 3"
+ },
+ {
+  "id": "acro-06",
+  "category": "acronymes",
+  "theme": "Acronymes : NIS",
+  "question": "Que désignent respectivement DSP et DSP2 ?",
+  "options": [
+   "DSP : Directive sur les Services de Paiement ; DSP2 : sa version révisée pour le cloud",
+   "DSP : Digital Service Provider (fournisseur de service numérique, NIS1) ; DSP2 : Directive sur les Services de Paiement 2",
+   "DSP : Digital Service Provider ; DSP2 : Digital Service Provider de NIS2",
+   "DSP : Délégué à la Sécurité des Paiements ; DSP2 : Digital Services Act 2"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "Malgré leur ressemblance, les deux acronymes n'ont rien à voir. DSP signifie Digital Service Provider (fournisseur de service numérique), catégorie de NIS1 aux côtés des OSE. DSP2 désigne la Directive sur les Services de Paiement 2, un texte européen distinct.",
+  "options_explanations": [
+   "Faux : dans le contexte NIS, DSP désigne un fournisseur de service numérique, pas une directive sur les paiements.",
+   "Juste : DSP vient de NIS1, DSP2 est la directive européenne sur les services de paiement.",
+   "Faux : DSP2 n'est pas une déclinaison NIS2 de DSP ; NIS2 utilise les catégories EE / EI.",
+   "Faux : ces significations sont inventées ; le Digital Services Act a pour acronyme DSA."
+  ],
+  "source": "Directive (UE) 2016/1148 (NIS) ; Directive (UE) 2015/2366 (DSP2)"
+ },
+ {
+  "id": "acro-07",
+  "category": "acronymes",
+  "theme": "Acronymes : DORA",
+  "question": "Dans DORA, que signifie RTS ?",
+  "options": [
+   "Risk Tolerance Statement",
+   "Resilience Testing Scheme",
+   "Regulatory Technical Standards (normes techniques de réglementation)",
+   "Reporting of Threats and Security incidents"
+  ],
+  "answers": [
+   2
+  ],
+  "explanation": "RTS signifie Regulatory Technical Standards, c'est-à-dire normes techniques de réglementation. Ce sont les textes de niveau technique qui précisent la mise en œuvre de DORA.",
+  "options_explanations": [
+   "Faux : la tolérance au risque n'est pas ce que recouvre RTS dans DORA.",
+   "Faux : les tests de résilience fondés sur la menace sont désignés par TLPT, pas par RTS.",
+   "Juste : Regulatory Technical Standards, les normes techniques de réglementation associées à DORA.",
+   "Faux : cette signification est inventée ; RTS renvoie à des normes techniques."
+  ],
+  "source": "Règlement (UE) 2022/2554 (DORA)"
+ },
+ {
+  "id": "acro-08",
+  "category": "acronymes",
+  "theme": "Acronymes : DORA",
+  "question": "Quel acronyme DORA désigne les tests d'intrusion fondés sur la menace ?",
+  "options": [
+   "TLPT",
+   "RTS",
+   "APT",
+   "TIC"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "TLPT signifie Threat-Led Penetration Testing, soit tests d'intrusion fondés sur la menace. Ce sont des tests avancés prévus par DORA.",
+  "options_explanations": [
+   "Juste : Threat-Led Penetration Testing, tests d'intrusion fondés sur la menace (DORA).",
+   "Faux : les RTS sont des normes techniques de réglementation (Regulatory Technical Standards), pas des tests.",
+   "Faux : une APT est une Advanced Persistent Threat, c'est-à-dire une menace persistante avancée, pas un test.",
+   "Faux : TIC (ICT) signifie Technologies de l'Information et de la Communication."
+  ],
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 26"
+ },
+ {
+  "id": "acro-09",
+  "category": "acronymes",
+  "theme": "Acronymes : CRA",
+  "question": "Que signifie SBOM, notion rencontrée dans le Cyber Resilience Act ?",
+  "options": [
+   "Security Baseline Of Management",
+   "Software Bill of Materials (nomenclature logicielle)",
+   "System Backup and Operations Manual",
+   "Secure Boot Operating Mode"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "SBOM signifie Software Bill of Materials, c'est-à-dire nomenclature logicielle : l'inventaire des composants d'un logiciel. La notion est rencontrée dans le CRA (Cyber Resilience Act).",
+  "options_explanations": [
+   "Faux : cette signification est inventée ; le « B » renvoie à Bill (nomenclature).",
+   "Juste : Software Bill of Materials, la nomenclature logicielle du CRA.",
+   "Faux : il ne s'agit pas d'un manuel de sauvegarde mais d'un inventaire des composants logiciels.",
+   "Faux : cette signification est inventée et sans rapport avec le CRA."
+  ],
+  "source": "Règlement (UE) 2024/2847 (CRA)"
+ },
+ {
+  "id": "acro-10",
+  "category": "acronymes",
+  "theme": "Acronymes : CRA",
+  "question": "Que désigne l'acronyme CVD dans le CRA ?",
+  "options": [
+   "Common Vulnerability Database",
+   "Critical Vulnerability Detection",
+   "Cyber Vulnerability Directive",
+   "Coordinated Vulnerability Disclosure (divulgation coordonnée des vulnérabilités)"
+  ],
+  "answers": [
+   3
+  ],
+  "explanation": "CVD signifie Coordinated Vulnerability Disclosure, c'est-à-dire divulgation coordonnée des vulnérabilités. Le CRA s'appuie sur ce processus pour la gestion des vulnérabilités des produits.",
+  "options_explanations": [
+   "Faux : il ne s'agit pas d'une base de données mais d'un processus de divulgation.",
+   "Faux : le « D » renvoie à Disclosure (divulgation), pas à la détection.",
+   "Faux : CVD n'est pas une directive ; le texte concerné est le CRA, un « Act ».",
+   "Juste : Coordinated Vulnerability Disclosure, divulgation coordonnée des vulnérabilités."
+  ],
+  "source": "Règlement (UE) 2024/2847 (CRA)"
+ },
+ {
+  "id": "acro-11",
+  "category": "acronymes",
+  "theme": "Acronymes : LPM",
+  "question": "Lequel de ces couples acronyme / signification est faux ?",
+  "options": [
+   "AIV : Activité d'Importance Vitale",
+   "SIIV : Système d'Information d'Importance Vitale",
+   "PSSI : Plan de Sécurité des Systèmes d'Information",
+   "SAIV : Sécurité des Activités d'Importance Vitale"
+  ],
+  "answers": [
+   2
+  ],
+  "explanation": "PSSI signifie Politique de Sécurité des Systèmes d'Information, et non Plan. Les trois autres couples sont exacts et relèvent du dispositif de sécurité des activités d'importance vitale (Code de la défense, LPM).",
+  "options_explanations": [
+   "Couple exact : AIV signifie Activité d'Importance Vitale (LPM), il n'est donc pas la réponse.",
+   "Couple exact : SIIV signifie Système d'Information d'Importance Vitale (LPM).",
+   "Couple faux, donc bonne réponse : le « P » de PSSI signifie Politique.",
+   "Couple exact : SAIV signifie Sécurité des Activités d'Importance Vitale (LPM)."
+  ],
+  "source": ""
+ },
+ {
+  "id": "acro-12",
+  "category": "acronymes",
+  "theme": "Acronymes : DORA",
+  "question": "Parmi ces acronymes, lesquels relèvent de DORA ? Plusieurs réponses possibles.",
+  "options": [
+   "RTS",
+   "SBOM",
+   "TLPT",
+   "CVD"
+  ],
+  "answers": [
+   0,
+   2
+  ],
+  "explanation": "RTS (Regulatory Technical Standards, normes techniques de réglementation) et TLPT (Threat-Led Penetration Testing, tests d'intrusion fondés sur la menace) relèvent de DORA. SBOM (Software Bill of Materials) et CVD (Coordinated Vulnerability Disclosure) relèvent du CRA.",
+  "options_explanations": [
+   "Juste : les RTS sont les normes techniques de réglementation de DORA.",
+   "Faux : la SBOM (Software Bill of Materials) est une notion du CRA, pas de DORA.",
+   "Juste : les TLPT sont les tests d'intrusion fondés sur la menace prévus par DORA.",
+   "Faux : la CVD (Coordinated Vulnerability Disclosure, divulgation coordonnée des vulnérabilités) est une notion du CRA, pas de DORA."
+  ],
+  "source": "Règlement (UE) 2022/2554 (DORA)"
+ },
+ {
+  "id": "acro-13",
+  "category": "acronymes",
+  "theme": "Acronymes : CRA",
+  "question": "Parmi ces acronymes, lesquels sont rattachés au Cyber Resilience Act (CRA) ? Plusieurs réponses possibles.",
+  "options": [
+   "ReCyF",
+   "SBOM",
+   "PSIRT",
+   "TLPT"
+  ],
+  "answers": [
+   1,
+   2
+  ],
+  "explanation": "SBOM (Software Bill of Materials) et PSIRT (Product Security Incident Response Team) relèvent du CRA, qui porte sur la sécurité des produits. ReCyF relève de NIS2 et TLPT de DORA.",
+  "options_explanations": [
+   "Faux : le ReCyF (Référentiel Cyber France) est le référentiel de l'ANSSI pour les objectifs NIS2.",
+   "Juste : la nomenclature logicielle (SBOM) est une notion du CRA.",
+   "Juste : le PSIRT, équipe de réponse aux incidents de sécurité des produits, est rattaché au CRA.",
+   "Faux : les TLPT sont des tests d'intrusion fondés sur la menace prévus par DORA."
+  ],
+  "source": "Règlement (UE) 2024/2847 (CRA)"
+ },
+ {
+  "id": "acro-14",
+  "category": "acronymes",
+  "theme": "Acronymes : UE",
+  "question": "Lesquels de ces acronymes désignent un « Act » européen ? Plusieurs réponses possibles.",
+  "options": [
+   "DGA",
+   "DSP2",
+   "DMA",
+   "DSA"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "DGA (Data Governance Act), DMA (Digital Markets Act) et DSA (Digital Services Act) sont des « Acts » européens. DSP2 est une directive : la Directive sur les Services de Paiement 2.",
+  "options_explanations": [
+   "Juste : DGA signifie Data Governance Act.",
+   "Faux : DSP2 est la Directive sur les Services de Paiement 2, une directive et non un « Act ».",
+   "Juste : DMA signifie Digital Markets Act.",
+   "Juste : DSA signifie Digital Services Act."
+  ],
+  "source": ""
+ },
+ {
+  "id": "acro-15",
+  "category": "acronymes",
+  "theme": "Acronymes : NIS2",
+  "question": "Quel acronyme désigne le réseau européen de liaison pour les crises cyber, prévu par NIS2 ?",
+  "options": [
+   "ENISA",
+   "EU-CyCLONe",
+   "CJUE",
+   "CSIRT"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "EU-CyCLONe signifie European Cyber Crises Liaison Organisation Network, le réseau européen de liaison des organisations en charge des crises cyber, rencontré dans NIS2.",
+  "options_explanations": [
+   "Faux : l'ENISA est l'agence de l'Union européenne pour la cybersécurité, pas un réseau de liaison de crise.",
+   "Juste : European Cyber Crises Liaison Organisation Network (NIS2).",
+   "Faux : la CJUE est la Cour de Justice de l'Union Européenne.",
+   "Faux : un CSIRT est une équipe de réponse aux incidents (Computer Security Incident Response Team), pas le réseau européen de gestion de crise."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 16"
+ },
+ {
+  "id": "acro-16",
+  "category": "acronymes",
+  "theme": "Acronymes : NIS2",
+  "question": "Que signifie ReCyF ?",
+  "options": [
+   "Réseau Cyber Français, fédération des CSIRT régionaux",
+   "Recommandations Cyber Fondamentales de l'ENISA",
+   "Référentiel de Cyber-résilience Financière, issu de DORA",
+   "Référentiel Cyber France, publié par l'ANSSI pour les objectifs NIS2"
+  ],
+  "answers": [
+   3
+  ],
+  "explanation": "ReCyF signifie Référentiel Cyber France. Il est publié par l'ANSSI et décline les objectifs de sécurité de NIS2.",
+  "options_explanations": [
+   "Faux : le « Re » renvoie à Référentiel, pas à Réseau.",
+   "Faux : le ReCyF est un référentiel français de l'ANSSI, pas un document de l'ENISA.",
+   "Faux : le ReCyF est lié à NIS2, pas à DORA, et ne concerne pas spécifiquement le secteur financier.",
+   "Juste : Référentiel Cyber France (ANSSI, objectifs NIS2)."
+  ],
+  "source": ""
+ },
+ {
+  "id": "acro-17",
+  "category": "acronymes",
+  "theme": "Acronymes : UE",
+  "question": "Quel acronyme désigne la directive sur la résilience des entités critiques ?",
+  "options": [
+   "CRA",
+   "DORA",
+   "REC",
+   "RTS"
+  ],
+  "answers": [
+   2
+  ],
+  "explanation": "REC désigne la Directive sur la Résilience des Entités Critiques. Le mot « résilience » apparaît aussi dans le CRA (Cyber Resilience Act) et dans DORA (Digital Operational Resilience Act), d'où la confusion fréquente.",
+  "options_explanations": [
+   "Faux : le CRA est le Cyber Resilience Act, qui porte sur la cybersécurité des produits.",
+   "Faux : DORA est le Digital Operational Resilience Act, centré sur la résilience opérationnelle numérique.",
+   "Juste : Directive sur la Résilience des Entités Critiques.",
+   "Faux : les RTS sont les Regulatory Technical Standards de DORA."
+  ],
+  "source": "Directive (UE) 2022/2557 (REC)"
+ },
+ {
+  "id": "acro-18",
+  "category": "acronymes",
+  "theme": "Acronymes : Gouvernance",
+  "question": "Que signifient les lettres de la matrice RACI ?",
+  "options": [
+   "Responsable, Auditeur, Contrôleur, Informé",
+   "Réalisateur (Responsible), Approbateur (Accountable), Consulté, Informé",
+   "Risque, Audit, Conformité, Incident",
+   "Réalisateur, Administrateur, Contributeur, Intervenant"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "RACI signifie Réalisateur (Responsible), Approbateur (Accountable), Consulté et Informé. C'est un outil de gouvernance qui précise le rôle de chacun pour une activité donnée.",
+  "options_explanations": [
+   "Faux : le « A » désigne l'approbateur (Accountable), pas un auditeur, et le « C » le consulté.",
+   "Juste : Responsible, Accountable, Consulted, Informed.",
+   "Faux : ces termes évoquent la GRC mais ne correspondent pas aux lettres de RACI.",
+   "Faux : seul le « R » est correct ; le « A » est l'approbateur, le « C » le consulté et le « I » l'informé."
+  ],
+  "source": ""
+ },
+ {
+  "id": "acro-19",
+  "category": "acronymes",
+  "theme": "Acronymes : CRA",
+  "question": "Que désigne l'acronyme BSI, souvent cité à propos du CRA ?",
+  "options": [
+   "Le Bundesamt für Sicherheit in der Informationstechnik, agence cyber allemande",
+   "Le Bureau de Sécurité Informatique, service de l'ANSSI",
+   "La Baseline Security Indicator du NIST",
+   "Le Business Security Index de l'ENISA"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "BSI signifie Bundesamt für Sicherheit in der Informationstechnik : c'est l'agence cyber allemande, homologue de l'ANSSI. Elle est régulièrement citée dans le contexte de la mise en œuvre du CRA.",
+  "options_explanations": [
+   "Juste : le BSI est l'agence cyber allemande.",
+   "Faux : le BSI n'est pas un service de l'ANSSI, mais son homologue allemand.",
+   "Faux : le BSI n'est pas un indicateur du NIST, qui est un institut américain.",
+   "Faux : cette signification est inventée ; l'ENISA est l'agence de l'UE, distincte du BSI."
+  ],
+  "source": ""
+ },
+ {
+  "id": "acro-20",
+  "category": "acronymes",
+  "theme": "Acronymes : Référentiels",
+  "question": "Dans quel référentiel rencontre-t-on la notion de SMSI (Système de Management de la Sécurité de l'Information) ?",
+  "options": [
+   "EBIOS RM",
+   "NIST CSF",
+   "COBIT",
+   "ISO 27001"
+  ],
+  "answers": [
+   3
+  ],
+  "explanation": "SMSI signifie Système de Management de la Sécurité de l'Information. C'est la notion centrale de la norme ISO 27001.",
+  "options_explanations": [
+   "Faux : EBIOS RM est une méthode d'analyse de risques (Expression des Besoins et Identification des Objectifs de Sécurité, Risk Manager), pas la norme du SMSI.",
+   "Faux : le CSF (Cybersecurity Framework) est le cadre du NIST, distinct du SMSI.",
+   "Faux : COBIT (Control Objectives for Information and related Technology) est un autre référentiel, distinct du SMSI d'ISO 27001.",
+   "Juste : le SMSI est défini par la norme ISO 27001."
+  ],
+  "source": "ISO/IEC 27001"
+ },
+ {
+  "id": "acro-21",
+  "category": "acronymes",
+  "theme": "Acronymes : Référentiels",
+  "question": "Que signifie l'acronyme COBIT ?",
+  "options": [
+   "Control OBjectives for Information and related Technologies",
+   "Corporate Objectives for Business and Information Technology",
+   "Compliance Of Business Information Technologies",
+   "COntrol Baseline for IT"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "COBIT signifie Control OBjectives for Information and related Technologies. C'est le référentiel de gouvernance et de gestion des systèmes d'information publié par l'ISACA ; sa version actuelle est COBIT 2019.",
+  "options_explanations": [
+   "Juste : Control OBjectives for Information and related Technologies, référentiel de l'ISACA.",
+   "Faux : le « C » vient de Control, pas de Corporate, et COBIT ne parle pas d'objectifs « business ».",
+   "Faux : le sigle ne commence pas par Compliance ; COBIT est un référentiel de gouvernance, pas de conformité seule.",
+   "Faux : il ne s'agit pas d'une « baseline » ; le « OB » vient d'OBjectives."
+  ],
+  "source": "ISACA, COBIT 2019 Framework"
+ },
+ {
+  "id": "acro-22",
+  "category": "acronymes",
+  "theme": "Acronymes : Gouvernance",
+  "question": "Que signifie l'acronyme GRC ?",
+  "options": [
+   "Gestion des Risques Cyber",
+   "Gouvernance, Risques et Conformité",
+   "Groupe de Réponse aux Crises",
+   "Garantie de Résilience Continue"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "GRC signifie Gouvernance, Risques et Conformité (en anglais Governance, Risk and Compliance). Il désigne l'approche intégrée qui relie le pilotage par la direction, la gestion des risques et le respect des exigences légales et normatives. Dans le modèle des trois lignes, les fonctions GRC relèvent de la deuxième ligne.",
+  "options_explanations": [
+   "Faux : le « G » désigne la gouvernance, et le « C » la conformité, pas le cyber.",
+   "Juste : Gouvernance, Risques et Conformité (Governance, Risk and Compliance).",
+   "Faux : cette expression ne correspond pas au sigle GRC ; la réponse aux crises relève plutôt d'un CERT ou d'une cellule de crise.",
+   "Faux : expression inventée ; le « R » désigne les risques et le « C » la conformité."
+  ],
+  "source": "OCEG, GRC Capability Model"
+ },
+ {
+  "id": "acro-23",
+  "category": "acronymes",
+  "theme": "Acronymes : Acteurs",
+  "question": "Que signifie l'acronyme ANSSI ?",
+  "options": [
+   "Autorité Nationale de Sécurité des Systèmes Informatiques",
+   "Agence Nationale de la Sécurité des Systèmes d'Information",
+   "Agence Nationale de Surveillance et de Sécurité Informatique",
+   "Administration Nationale de la Sécurité des Services Internet"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "ANSSI signifie Agence Nationale de la Sécurité des Systèmes d'Information. Créée en 2009, elle est l'autorité nationale en matière de sécurité des systèmes d'information et est rattachée au SGDSN (Secrétariat Général de la Défense et de la Sécurité Nationale).",
+  "options_explanations": [
+   "Faux : le « A » désigne une agence (même si l'ANSSI joue le rôle d'autorité nationale), et le dernier « SI » les systèmes d'information, pas les systèmes informatiques.",
+   "Juste : Agence Nationale de la Sécurité des Systèmes d'Information, créée par le décret du 7 juillet 2009.",
+   "Faux : l'ANSSI n'est pas une agence de surveillance ; le dernier « SI » désigne les systèmes d'information.",
+   "Faux : ni administration ni services internet ; le sigle désigne une agence chargée de la sécurité des systèmes d'information."
+  ],
+  "source": "Décret n° 2009-834 du 7 juillet 2009"
+ },
+ {
+  "id": "acro-24",
+  "category": "acronymes",
+  "theme": "Acronymes : Acteurs",
+  "question": "Que signifie l'acronyme ENISA ?",
+  "options": [
+   "European Network and Information Security Agency",
+   "European National Information Security Authority",
+   "European Network Infrastructure Security Association",
+   "Euro-NATO Information Security Alliance"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "ENISA signifie European Network and Information Security Agency, nom d'origine de l'agence créée en 2004. Depuis le Cybersecurity Act de 2019, elle s'appelle Agence de l'Union européenne pour la cybersécurité, mais garde le sigle ENISA.",
+  "options_explanations": [
+   "Juste : European Network and Information Security Agency ; l'agence a gardé ce sigle en devenant l'Agence de l'Union européenne pour la cybersécurité.",
+   "Faux : le « N » désigne Network, pas National, et c'est une agence, pas une autorité.",
+   "Faux : le « I » désigne Information, pas Infrastructure, et le « A » une agence, pas une association.",
+   "Faux : l'ENISA est une agence de l'Union européenne, sans lien avec l'OTAN."
+  ],
+  "source": "Règlement (CE) n° 460/2004 ; règlement (UE) 2019/881 (Cybersecurity Act)"
+ },
+ {
+  "id": "acro-25",
+  "category": "acronymes",
+  "theme": "Acronymes : NIS2",
+  "question": "Que signifie l'acronyme NIS dans la directive NIS2 ?",
+  "options": [
+   "National Infrastructure Security",
+   "Network and Information Security",
+   "Network Integrity Standard",
+   "New Information Systems"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "NIS signifie Network and Information Security : la directive NIS de 2016 (directive (UE) 2016/1148) portait sur la sécurité des réseaux et des systèmes d'information ; NIS2 (directive (UE) 2022/2555) la remplace et garde ce sigle.",
+  "options_explanations": [
+   "Faux : le « N » désigne Network, pas National, et le « I » Information, pas Infrastructure.",
+   "Juste : Network and Information Security, sécurité des réseaux et des systèmes d'information.",
+   "Faux : il ne s'agit pas d'une norme d'intégrité ; le « S » désigne Security.",
+   "Faux : le « N » ne signifie pas New ; NIS2 est la deuxième version de la directive NIS."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2)"
+ },
+ {
+  "id": "acro-26",
+  "category": "acronymes",
+  "theme": "Acronymes : DORA",
+  "question": "Que signifie l'acronyme DORA ?",
+  "options": [
+   "Data and Operational Risk Assessment",
+   "Digital Operational Resilience Act",
+   "Directive on Operational Risk Assurance",
+   "Digital Oversight and Regulation Act"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "DORA signifie Digital Operational Resilience Act. C'est le règlement (UE) 2022/2554 sur la résilience opérationnelle numérique du secteur financier, applicable depuis le 17 janvier 2025.",
+  "options_explanations": [
+   "Faux : DORA n'est pas une méthode d'évaluation ; le « D » désigne Digital et le « A » Act.",
+   "Juste : Digital Operational Resilience Act, règlement (UE) 2022/2554.",
+   "Faux : DORA est un règlement, pas une directive, et le « R » désigne la résilience.",
+   "Faux : le « R » désigne Resilience, pas Regulation, et le « O » Operational."
+  ],
+  "source": "Règlement (UE) 2022/2554 (DORA)"
+ },
+ {
+  "id": "acro-27",
+  "category": "acronymes",
+  "theme": "Acronymes : Acteurs",
+  "question": "Que signifie l'acronyme RSSI ?",
+  "options": [
+   "Responsable de la Sécurité des Systèmes d'Information",
+   "Référent Sécurité des Services Informatiques",
+   "Responsable des Services et Systèmes Informatiques",
+   "Régulateur de la Sécurité des Systèmes d'Information"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "RSSI signifie Responsable de la Sécurité des Systèmes d'Information. Son équivalent anglais est le CISO (Chief Information Security Officer). Il définit et pilote la politique de sécurité et conseille la direction.",
+  "options_explanations": [
+   "Juste : Responsable de la Sécurité des Systèmes d'Information, équivalent du CISO (Chief Information Security Officer).",
+   "Faux : on parle de responsable, pas de référent, et de systèmes d'information, pas de services informatiques.",
+   "Faux : cette expression décrit plutôt un DSI (Directeur des Systèmes d'Information) ; le premier « S » désigne la sécurité.",
+   "Faux : le RSSI n'est pas un régulateur ; c'est un responsable interne à l'organisation."
+  ],
+  "source": ""
+ },
+ {
+  "id": "acro-28",
+  "category": "acronymes",
+  "theme": "Acronymes : Référentiels",
+  "question": "Que signifie l'acronyme EBIOS, dans la méthode EBIOS RM de l'ANSSI ?",
+  "options": [
+   "Évaluation des Biens, Impacts et Objectifs de Sécurité",
+   "Expression des Besoins et Identification des Objectifs de Sécurité",
+   "Étude des Besoins Informatiques et de l'Organisation de la Sécurité",
+   "Évaluation Basée sur l'Identification des Opérations Sensibles"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "EBIOS signifie Expression des Besoins et Identification des Objectifs de Sécurité. EBIOS RM (Risk Manager), publiée par l'ANSSI en 2018, est la méthode française d'appréciation et de traitement des risques numériques, organisée en 5 ateliers.",
+  "options_explanations": [
+   "Faux : le « E » désigne l'expression des besoins, pas une évaluation des biens.",
+   "Juste : Expression des Besoins et Identification des Objectifs de Sécurité ; RM signifie Risk Manager.",
+   "Faux : le « I » désigne l'identification, pas l'informatique, et le « O » les objectifs.",
+   "Faux : expression inventée ; le « B » désigne les besoins et le « S » la sécurité."
+  ],
+  "source": "ANSSI, guide EBIOS Risk Manager (2018)"
+ },
+ {
+  "id": "acro-29",
+  "category": "acronymes",
+  "theme": "Acronymes : LPM",
+  "question": "Que signifie l'acronyme SIIV ?",
+  "options": [
+   "Service d'Information des Infrastructures Vitales",
+   "Système d'Information d'Importance Vitale",
+   "Sécurité des Installations d'Intérêt Vital",
+   "Système Intégré d'Information Vitale"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "SIIV signifie Système d'Information d'Importance Vitale. Ce sont les systèmes d'information des OIV (Opérateurs d'Importance Vitale) dont l'atteinte affecterait gravement leurs activités vitales ; la LPM (Loi de Programmation Militaire) leur impose des règles de sécurité, une homologation et la déclaration des incidents à l'ANSSI.",
+  "options_explanations": [
+   "Faux : le « S » désigne un système, pas un service, et le deuxième « I » l'importance, pas les infrastructures.",
+   "Juste : Système d'Information d'Importance Vitale, au cœur du volet cyber de la LPM.",
+   "Faux : il ne s'agit pas d'installations ; le sigle désigne un système d'information.",
+   "Faux : le « I » après « Information » désigne l'importance, pas un système intégré."
+  ],
+  "source": "Code de la défense, art. L1332-6-1"
+ },
+ {
+  "id": "acro-30",
+  "category": "acronymes",
+  "theme": "Acronymes : Référentiels",
+  "question": "Que signifie l'acronyme NIST, éditeur du CSF 2.0 ?",
+  "options": [
+   "National Institute of Standards and Technology",
+   "National Information Security Taskforce",
+   "Network and Information Security Team",
+   "National Institute for Security and Trust"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "NIST signifie National Institute of Standards and Technology, l'agence américaine de normalisation rattachée au département du Commerce. Elle publie le CSF (CyberSecurity Framework), dont la version 2.0 date du 26 février 2024 et ajoute la fonction Govern.",
+  "options_explanations": [
+   "Juste : National Institute of Standards and Technology, éditeur du CSF 2.0.",
+   "Faux : le NIST est un institut, pas une task force, et le « S » désigne Standards.",
+   "Faux : expression proche de NIS (Network and Information Security), mais sans rapport avec le NIST.",
+   "Faux : le « S » désigne Standards et le « T » Technology, pas Security et Trust."
+  ],
+  "source": "NIST, Cybersecurity Framework 2.0 (26 février 2024)"
+ }
 ]

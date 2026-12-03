@@ -50,11 +50,12 @@ Code de la défense (art. L.1332-7) : amende de 150 000 € pour les dirigeants,
 | 2014 | Lancement des groupes de travail sectoriels |
 | 2016 | Entrée en vigueur des premières mesures de cybersécurité (arrêtés sectoriels) |
 | 13/07/2018 | LPM (Loi de Programmation Militaire) 2019-2025 |
-| 01/08/2023 | LPM (Loi de Programmation Militaire) 2024-2030, en cours |
+| 01/08/2023 | LPM (Loi de Programmation Militaire) 2024-2030, en vigueur |
+| 16/08/2026 | Loi d'actualisation de la LPM (Loi de Programmation Militaire) 2024-2030 |
 
 ## Les cycles de la LPM
 
-Une LPM (Loi de Programmation Militaire) fixe les orientations et les budgets de la défense pour une période de 6 à 7 ans. Elle peut être actualisée en cours de route. Les cinq derniers cycles sont les suivants.
+Une LPM (Loi de Programmation Militaire) fixe les orientations et les budgets de la défense pour une période de 6 à 7 ans. Elle peut être actualisée à mi-parcours. Les cinq derniers cycles sont les suivants.
 
 | Période | Loi | Remarque |
 | --- | --- | --- |
@@ -62,7 +63,7 @@ Une LPM (Loi de Programmation Militaire) fixe les orientations et les budgets de
 | 2009-2014 | Loi du 29/07/2009 | |
 | 2014-2019 | Loi du 18/12/2013 | Création du volet cyber (art. 22) ; actualisée par la loi du 28/07/2015 |
 | 2019-2025 | Loi du 13/07/2018 | |
-| 2024-2030 | Loi du 01/08/2023 | En cours |
+| 2024-2030 | Loi du 01/08/2023 | En vigueur ; actualisée par la loi du 16/08/2026 |
 
 ## Autorités
 

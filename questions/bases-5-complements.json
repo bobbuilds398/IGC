@@ -1,0 +1,330 @@
+[
+ {
+  "id": "bases-c-01",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Plusieurs réponses possibles. Parmi ces propositions, lesquelles sont des raisons de mettre en place une cybergouvernance ?",
+  "options": [
+   "Aligner les objectifs de l'entreprise et les objectifs de sécurité",
+   "Assurer la transparence et la surveillance de l'équipe dirigeante",
+   "Transférer la responsabilité des risques cyber de la direction vers le prestataire informatique",
+   "Mettre en place des organes de décision clés pour la sécurité"
+  ],
+  "answers": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Une cybergouvernance sert à aligner les objectifs d'entreprise et de sécurité, à assurer la transparence et la surveillance de l'équipe dirigeante, à garantir la bonne prise en compte des mesures de sécurité et à mettre en place des organes de décision clés. Elle ne décharge jamais la direction de sa responsabilité : NIS2 (art. 20) et DORA (art. 5) la placent au contraire au sommet.",
+  "options_explanations": [
+   "Juste : l'alignement des objectifs métiers et sécurité est la raison d'être de la cybergouvernance.",
+   "Juste : la cybergouvernance rend les décisions de la direction visibles et contrôlables.",
+   "Faux : on peut externaliser des tâches, pas la responsabilité. NIS2 (art. 20) rend les organes de direction responsables des manquements.",
+   "Juste : comités de sécurité, comité des risques et instances de pilotage sont des organes de décision clés."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 20"
+ },
+ {
+  "id": "bases-c-02",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Plusieurs réponses possibles. En l'absence de cybergouvernance, quels types d'impacts une organisation risque-t-elle de subir après une cyberattaque ?",
+  "options": [
+   "Des impacts financiers",
+   "Des impacts sur l'image et la réputation",
+   "Des impacts juridiques et réglementaires",
+   "Aucun impact organisationnel, car seule l'informatique est touchée"
+  ],
+  "answers": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "On distingue classiquement cinq types d'impacts : financiers, image et réputation, juridiques et réglementaires, organisationnels, et impacts sur les données. Une cyberattaque ne reste jamais confinée à l'informatique.",
+  "options_explanations": [
+   "Juste : rançon, arrêt d'activité, coûts de remédiation et amendes pèsent sur les finances.",
+   "Juste : une fuite ou une paralysie publique entame la confiance des clients et partenaires.",
+   "Juste : manquements au RGPD, à NIS2 ou à DORA, sanctions et contentieux.",
+   "Faux : les impacts organisationnels (désorganisation, mode dégradé, gestion de crise) font partie des cinq types d'impacts."
+  ],
+  "source": ""
+ },
+ {
+  "id": "bases-c-03",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Dans COBIT 2019, lequel des cinq domaines relève de la gouvernance, et non de la gestion ?",
+  "options": [
+   "Evaluate, Direct and Monitor",
+   "Align, Plan and Organise",
+   "Build, Acquire and Implement",
+   "Monitor, Evaluate and Assess"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "COBIT 2019 compte 40 objectifs répartis en 5 domaines. Seul le domaine Evaluate, Direct and Monitor relève de la gouvernance, portée par le conseil d'administration : évaluer, orienter et surveiller. Les quatre autres (Align, Plan and Organise ; Build, Acquire and Implement ; Deliver, Service and Support ; Monitor, Evaluate and Assess) relèvent de la gestion.",
+  "options_explanations": [
+   "Juste : c'est le seul domaine de gouvernance, qui regroupe les objectifs portés par l'organe de direction.",
+   "Faux : planifier et organiser relève de la gestion, exercée par la direction exécutive.",
+   "Faux : construire, acquérir et mettre en œuvre relève de la gestion.",
+   "Faux : malgré le mot « Monitor », ce domaine de suivi de la performance et de la conformité relève de la gestion."
+  ],
+  "source": "ISACA, COBIT 2019 Framework: Introduction and Methodology"
+ },
+ {
+  "id": "bases-c-04",
+  "category": "bases",
+  "theme": "Définitions et mise en œuvre",
+  "question": "Une entreprise annonce vouloir « se faire certifier COBIT ». Qu'en est-il ?",
+  "options": [
+   "C'est possible, sur le modèle de la certification ISO 27001, après audit par un organisme accrédité",
+   "C'est impossible : COBIT est un cadre de bonnes pratiques, et seules des personnes peuvent obtenir une certification individuelle sur ce référentiel",
+   "C'est obligatoire pour les entités soumises à DORA",
+   "C'est possible uniquement pour les entreprises membres de l'ISACA"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "COBIT, publié par l'ISACA, est un cadre de bonnes pratiques de gouvernance et de gestion de l'information et des technologies. Il n'est pas certifiable pour une organisation, contrairement à ISO 27001. Des personnes peuvent en revanche passer des certifications individuelles (par exemple COBIT Foundation).",
+  "options_explanations": [
+   "Faux : c'est le cas d'ISO 27001, norme certifiable, pas de COBIT.",
+   "Juste : COBIT n'est pas une norme certifiable pour une organisation ; les certifications portent sur des personnes.",
+   "Faux : DORA n'impose aucun référentiel particulier, et encore moins une certification COBIT.",
+   "Faux : l'adhésion à l'ISACA ne permet pas de certifier une entreprise COBIT."
+  ],
+  "source": "ISACA, COBIT 2019"
+ },
+ {
+  "id": "bases-c-05",
+  "category": "bases",
+  "theme": "NIS2",
+  "question": "En principe, à partir de quelle taille une entreprise d'un secteur couvert par NIS2 entre-t-elle dans le champ de la directive ?",
+  "options": [
+   "Dès 250 salariés, ou plus de 50 M€ de chiffre d'affaires",
+   "Dès qu'elle est au moins une entreprise moyenne : 50 salariés ou plus, ou un chiffre d'affaires et un bilan annuels dépassant chacun 10 M€",
+   "Dès 10 salariés",
+   "Quelle que soit sa taille, dès lors qu'elle utilise internet"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "NIS2 s'applique aux entités des secteurs des annexes I et II qui sont au moins des entreprises moyennes au sens de la recommandation 2003/361/CE : 50 salariés ou plus, ou un chiffre d'affaires et un bilan annuels dépassant chacun 10 M€. Il existe des exceptions qui s'appliquent quelle que soit la taille (par exemple les fournisseurs de services DNS, les registres de noms de domaine de premier niveau ou les entités seules à fournir un service essentiel), prévues à l'article 2.",
+  "options_explanations": [
+   "Faux : 250 salariés correspond au seuil de la grande entreprise, qui sert à distinguer les entités essentielles, pas à entrer dans le champ.",
+   "Juste : c'est le seuil de l'entreprise moyenne, qui déclenche l'application de NIS2.",
+   "Faux : les petites et micro-entreprises sont en principe exclues, sauf exceptions de l'article 2.",
+   "Faux : NIS2 vise des secteurs précis et une taille minimale, pas toutes les entreprises connectées."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 2 ; recommandation 2003/361/CE"
+ },
+ {
+  "id": "bases-c-06",
+  "category": "bases",
+  "theme": "NIS2",
+  "question": "Quel est le plafond de l'amende administrative prévu par NIS2 pour une entité importante (EI) ?",
+  "options": [
+   "10 M€ ou 2 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu",
+   "7 M€ ou 1,4 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu",
+   "20 M€ ou 4 % du chiffre d'affaires annuel mondial",
+   "15 M€ ou 2,5 % du chiffre d'affaires annuel mondial"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "L'article 34 de NIS2 fixe pour les entités importantes un plafond d'au moins 7 M€ ou 1,4 % du chiffre d'affaires annuel mondial, le montant le plus élevé étant retenu. Pour les entités essentielles, il est de 10 M€ ou 2 %.",
+  "options_explanations": [
+   "Faux : c'est le plafond applicable aux entités essentielles (EE).",
+   "Juste : 7 M€ ou 1,4 % du chiffre d'affaires annuel mondial pour les EI (art. 34 §5).",
+   "Faux : c'est le plafond maximal du RGPD (art. 83).",
+   "Faux : c'est le plafond du CRA pour les exigences essentielles (art. 64)."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 34"
+ },
+ {
+  "id": "bases-c-07",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Selon DORA et ses normes techniques, dans quel délai une entité financière doit-elle envoyer la notification initiale d'un incident majeur lié aux TIC ?",
+  "options": [
+   "Dans les 4 heures suivant la classification de l'incident comme majeur, et au plus tard 24 heures après en avoir eu connaissance",
+   "Dans les 24 heures suivant la détection, puis une notification complète sous 72 heures, comme pour NIS2",
+   "Dans les 72 heures suivant la détection, comme pour une violation de données personnelles",
+   "Aucun délai n'est fixé : l'entité notifie quand elle a terminé son analyse"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "Pour les incidents majeurs liés aux TIC, DORA (art. 19) renvoie à des normes techniques. Le règlement délégué (UE) 2025/301 (art. 5) fixe la notification initiale dans les 4 heures suivant la classification comme majeur, et au plus tard 24 heures après que l'entité a eu connaissance de l'incident (si la classification intervient après ce délai, la notification est due dans les 4 heures suivant la classification) ; le rapport intermédiaire dans les 72 heures suivant la notification initiale ; le rapport final au plus tard un mois après le dernier rapport intermédiaire.",
+  "options_explanations": [
+   "Juste : 4 heures après la classification comme majeur, et au plus tard 24 heures après la prise de connaissance de l'incident.",
+   "Faux : c'est le schéma de NIS2 (art. 23), avec alerte précoce sous 24 heures et notification sous 72 heures.",
+   "Faux : 72 heures est le délai de notification d'une violation de données au titre du RGPD (art. 33).",
+   "Faux : DORA fixe des délais précis et courts."
+  ],
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 19 ; règlement délégué (UE) 2025/301, art. 5"
+ },
+ {
+  "id": "bases-c-08",
+  "category": "bases",
+  "theme": "DORA",
+  "question": "Quelle mesure DORA permet-elle d'imposer à un prestataire tiers critique de services TIC qui ne se conforme pas aux demandes de son superviseur principal ?",
+  "options": [
+   "Une astreinte journalière pouvant atteindre 1 % du chiffre d'affaires mondial quotidien moyen de l'année d'activité précédente, pendant 6 mois au plus",
+   "Une amende unique de 10 M€",
+   "Une interdiction définitive d'exercer dans l'Union, prononcée par l'ENISA",
+   "Aucune mesure : les prestataires tiers ne sont pas contrôlés par DORA"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "DORA crée un cadre de surveillance des prestataires tiers critiques de services TIC, confié à un superviseur principal (une des autorités européennes de surveillance). Il peut imposer une astreinte journalière d'au plus 1 % du chiffre d'affaires mondial quotidien moyen de l'année d'activité précédente, pendant 6 mois au plus (art. 35).",
+  "options_explanations": [
+   "Juste : astreinte de 1 % du chiffre d'affaires mondial quotidien moyen, pour 6 mois au maximum.",
+   "Faux : DORA ne prévoit pas d'amende forfaitaire de 10 M€ pour les prestataires critiques ; 10 M€ évoque NIS2.",
+   "Faux : l'ENISA n'est pas superviseur au titre de DORA ; ce rôle revient aux autorités européennes de surveillance : l'Autorité bancaire européenne, l'Autorité européenne des marchés financiers ou l'Autorité européenne des assurances et des pensions professionnelles.",
+   "Faux : la surveillance des prestataires tiers critiques est l'une des nouveautés de DORA (art. 31 à 44)."
+  ],
+  "source": "Règlement (UE) 2022/2554 (DORA), art. 35"
+ },
+ {
+  "id": "bases-c-09",
+  "category": "bases",
+  "theme": "LPM",
+  "question": "Quelles sanctions le Code de la défense prévoit-il lorsqu'un OIV ne respecte pas ses obligations de sécurité de ses systèmes d'information ?",
+  "options": [
+   "Une amende de 150 000 € pour les dirigeants, portée jusqu'à 750 000 € pour la personne morale",
+   "10 M€ ou 2 % du chiffre d'affaires annuel mondial",
+   "Une amende de 45 000 € et 3 ans d'emprisonnement pour le RSSI",
+   "Aucune sanction : les règles de la LPM ne sont que des recommandations"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "L'article L.1332-7 du Code de la défense punit d'une amende de 150 000 € les dirigeants d'un OIV qui ne satisfont pas aux obligations de sécurité. Pour une personne morale, l'amende est quintuplée, soit jusqu'à 750 000 €.",
+  "options_explanations": [
+   "Juste : 150 000 € pour les dirigeants, 750 000 € pour la personne morale (quintuple).",
+   "Faux : c'est le plafond NIS2 pour une entité essentielle.",
+   "Faux : la sanction vise les dirigeants de l'opérateur, pas le RSSI, et ne prévoit pas ces montants.",
+   "Faux : les règles de sécurité des OIV sont obligatoires et sanctionnées."
+  ],
+  "source": "Code de la défense, art. L.1332-7 ; Code pénal, art. 131-38"
+ },
+ {
+  "id": "bases-c-10",
+  "category": "bases",
+  "theme": "LPM",
+  "question": "Pour quelle durée les lois de programmation militaire (LPM) récentes fixent-elles les orientations et les budgets de la défense ?",
+  "options": [
+   "1 an, comme une loi de finances",
+   "3 ans",
+   "6 à 7 ans",
+   "15 ans"
+  ],
+  "answers": [
+   2
+  ],
+  "explanation": "Les dernières LPM couvrent 6 à 7 ans : 2003-2008, 2009-2014 et 2014-2019 (6 ans), puis 2019-2025 et 2024-2030 (7 ans). Une LPM peut être actualisée à mi-parcours, comme celle de 2014-2019 en 2015 ou celle de 2024-2030 par la loi n° 2026-791 du 16 août 2026, et une nouvelle peut remplacer la précédente avant son terme, comme la LPM 2024-2030.",
+  "options_explanations": [
+   "Faux : c'est la loi de finances qui est annuelle ; la LPM programme sur plusieurs années.",
+   "Faux : 3 ans est trop court pour des programmes d'armement.",
+   "Juste : 6 ans pour les cycles 2003-2008 à 2014-2019, 7 ans pour 2019-2025 et 2024-2030.",
+   "Faux : aucune LPM récente ne couvre 15 ans."
+  ],
+  "source": "Loi n° 2023-703 du 1er août 2023 ; loi n° 2026-791 du 16 août 2026 ; loi n° 2018-607 du 13 juillet 2018 ; loi n° 2013-1168 du 18 décembre 2013"
+ },
+ {
+  "id": "bases-c-11",
+  "category": "bases",
+  "theme": "LPM",
+  "question": "Plusieurs réponses possibles. Quelles associations entre une LPM et la date de sa loi sont exactes ?",
+  "options": [
+   "LPM 2014-2019 : loi du 18 décembre 2013",
+   "LPM 2019-2025 : loi du 13 juillet 2018",
+   "LPM 2024-2030 : loi du 1er août 2023",
+   "LPM 2009-2014 : loi du 27 janvier 2003"
+  ],
+  "answers": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Les cinq derniers cycles sont : 2003-2008 (loi du 27 janvier 2003), 2009-2014 (loi du 29 juillet 2009), 2014-2019 (loi du 18 décembre 2013, qui crée le volet cyber des OIV à l'article 22, actualisée en 2015), 2019-2025 (loi du 13 juillet 2018) et 2024-2030 (loi du 1er août 2023, en vigueur, actualisée par la loi n° 2026-791 du 16 août 2026).",
+  "options_explanations": [
+   "Juste : loi n° 2013-1168 du 18 décembre 2013, qui crée le volet cyber des OIV.",
+   "Juste : loi n° 2018-607 du 13 juillet 2018.",
+   "Juste : loi n° 2023-703 du 1er août 2023, en vigueur et actualisée en 2026.",
+   "Faux : la loi du 27 janvier 2003 porte la LPM 2003-2008 ; la LPM 2009-2014 date du 29 juillet 2009."
+  ],
+  "source": "Lois n° 2003-73, 2009-928, 2013-1168, 2018-607 et 2023-703"
+ },
+ {
+  "id": "bases-c-12",
+  "category": "bases",
+  "theme": "Cybergouvernance de groupe",
+  "question": "Un groupe de plusieurs entités veut bâtir une cybergouvernance commune. Par quelle étape commence la démarche ?",
+  "options": [
+   "Rédiger immédiatement une politique de sécurité de groupe et l'imposer aux entités",
+   "Recenser l'existant (« As-Is ») : stratégies, risques et organisations de sécurité de chaque entité, complétés par un audit interne",
+   "Définir les KPI de suivi",
+   "Choisir un outil de GRC unique pour tout le groupe"
+  ],
+  "answers": [
+   1
+  ],
+  "explanation": "La méthode part toujours de l'existant avant de définir la cible. Les huit étapes sont : recenser l'existant, analyser l'As-Is, analyser le contexte, analyser les écarts, identifier et consolider les risques, définir l'organisation globale, décliner en règles et mesures, contrôler l'efficacité.",
+  "options_explanations": [
+   "Faux : la politique de groupe vient après l'analyse de l'existant, du contexte et des écarts (étape 6).",
+   "Juste : c'est la première étape, sans laquelle on ne peut mesurer aucun écart.",
+   "Faux : le contrôle par les KPI est la dernière étape.",
+   "Faux : l'outil est un moyen, pas un point de départ ; il suppose une organisation définie."
+  ],
+  "source": ""
+ },
+ {
+  "id": "bases-c-13",
+  "category": "bases",
+  "theme": "Cybergouvernance de groupe",
+  "question": "Lors de l'analyse des écarts entre l'existant et la cible, quelle question faut-il toujours se poser ?",
+  "options": [
+   "« Par rapport à quoi ? » : le référentiel de comparaison (réglementation, ISO 27001, NIST CSF, politique du groupe) doit être précisé",
+   "« Combien cela coûte-t-il ? », car seul le budget compte",
+   "« Qui est coupable ? », pour identifier les entités fautives",
+   "Aucune : l'écart se mesure de façon intuitive"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "Un écart n'a de sens que par rapport à une référence. Il faut donc toujours préciser le référentiel de comparaison : une réglementation (NIS2, DORA, LPM, CRA), une norme (ISO 27001), un cadre (NIST CSF) ou la politique du groupe.",
+  "options_explanations": [
+   "Juste : sans référentiel explicite, l'analyse des écarts n'est ni reproductible ni défendable.",
+   "Faux : le coût intervient dans la priorisation du plan d'actions, pas dans la mesure de l'écart.",
+   "Faux : l'analyse des écarts n'est pas une recherche de responsables.",
+   "Faux : une analyse des écarts doit être objectivée par un référentiel."
+  ],
+  "source": ""
+ },
+ {
+  "id": "bases-c-14",
+  "category": "bases",
+  "theme": "Cybergouvernance de groupe",
+  "question": "Dans un groupe, la direction est censée piloter les risques cyber, mais chaque entité les gère encore seule. Que faut-il mettre en place en priorité pour résoudre ce problème de gouvernance ?",
+  "options": [
+   "Une matrice RACI et une politique de groupe, avec un seul approbateur (A) par activité",
+   "Un nouveau pare-feu commun",
+   "Une décentralisation complète, chaque entité restant libre de ses choix",
+   "Une externalisation de la sécurité à un prestataire, qui en devient responsable"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "L'écart entre l'organisation officielle et la réalité est le problème de gouvernance le plus fréquent dans un groupe, car il rend les rôles flous. Une matrice RACI, avec un seul approbateur (A) par activité, et une politique de groupe clarifient qui décide et qui fait. Selon l'article 20 de NIS2, la direction reste responsable.",
+  "options_explanations": [
+   "Juste : le RACI clarifie les rôles et la politique de groupe fixe le cadre commun.",
+   "Faux : un outil technique ne règle pas un problème de rôles et de responsabilités.",
+   "Faux : c'est la situation actuelle, celle qui pose problème.",
+   "Faux : la responsabilité ne s'externalise pas ; NIS2 la place sur les organes de direction."
+  ],
+  "source": "Directive (UE) 2022/2555 (NIS2), art. 20"
+ }
+]

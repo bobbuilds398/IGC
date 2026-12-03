@@ -1,6 +1,6 @@
 # Rapport de vérification
 
-Chaque lot de questions a été rédigé par un agent, puis contrôlé question par question par un agent vérificateur indépendant : exactitude et complétude des bonnes réponses, distracteurs réellement faux, explications justes et alignées sur chaque proposition, référence citée. Bilan : 116 questions, 101 validées telles quelles, 15 corrigées, aucune supprimée.
+Chaque lot de questions a été rédigé par un agent, puis contrôlé question par question par un agent vérificateur indépendant : exactitude et complétude des bonnes réponses, distracteurs réellement faux, explications justes et alignées sur chaque proposition, référence citée. Bilan : 155 questions, 131 validées telles quelles, 24 corrigées, aucune supprimée.
 
 ## questions/bases-1-contexte-menace.json
 
@@ -138,3 +138,48 @@ Chaque lot de questions a été rédigé par un agent, puis contrôlé question 
 - acro-18 : ok
 - acro-19 : ok
 - acro-20 : ok
+- acro-21 : ok
+- acro-22 : ok
+- acro-23 : corrigée (options_explanations[0] "c'est une agence, pas une autorité" -> "le « A » désigne une agence (même si l'ANSSI joue le rôle d'autorité nationale)...", raison : contradiction avec l'explication qui présente l'ANSSI comme autorité nationale)
+- acro-24 : ok
+- acro-25 : corrigée (explanation "NIS2 est la deuxième directive sur la sécurité des réseaux et des SI" -> "la directive NIS de 2016 (2016/1148) portait sur la sécurité des réseaux et des SI ; NIS2 (2022/2555) la remplace et garde ce sigle", raison : l'intitulé officiel de NIS2 porte sur un niveau élevé commun de cybersécurité, pas sur la sécurité des réseaux et SI)
+- acro-26 : ok
+- acro-27 : ok
+- acro-28 : ok
+- acro-29 : ok
+- acro-30 : ok
+
+## questions/bases-5-complements.json
+
+- bases-c-01 : ok
+- bases-c-02 : ok
+- bases-c-03 : ok
+- bases-c-04 : ok
+- bases-c-05 : ok
+- bases-c-06 : ok
+- bases-c-07 : corrigée (option 0 "24 heures après sa détection" -> "24 heures après en avoir eu connaissance" ; explication complétée par le cas de la classification tardive, art. 5 §2 du règlement délégué (UE) 2025/301, texte : "aware of")
+- bases-c-08 : ok
+- bases-c-09 : ok
+- bases-c-10 : corrigée (explication : "en cours de route" -> "à mi-parcours", mot "cours" interdit ; ajout de l'actualisation de la LPM 2024-2030 par la loi n° 2026-791 du 16 août 2026, ajoutée aussi à la source)
+- bases-c-11 : corrigée (explication et option 2 : "en cours" -> "en vigueur, actualisée par la loi n° 2026-791 du 16 août 2026")
+- bases-c-12 : ok
+- bases-c-13 : ok
+- bases-c-14 : ok
+
+## questions/aller-plus-loin-3-cybercriminalite.json
+
+- apl-c-01 : corrigée (explication : "il en conclut que la pression cyber est durable et structurelle" était rattaché aux 453 200 atteintes -> rattaché à la hausse de 27 % des revendications COMCYBER-MI, source exacte du constat p. 12 du rapport). Chiffres 453 200, +87 %, ~242 000 (2020), 17 600, -19 % confirmés p. 8-9.
+- apl-c-02 : ok (+36 %, 177 revendications, 365 vs 449 saisines, exfiltration, Qilin/Brain Cypher 55,6 % confirmés)
+- apl-c-03 : ok (89,2 % vs 64 %, 78 % Ukraine, 11 % Moyen-Orient, 4,4 %, défigurations 152 -> 19 confirmés)
+- apl-c-04 : ok (parcs éoliens, micro-centrales, eau ; Z-ALLIANCE ; espionnage nucléaire confirmés)
+- apl-c-05 : corrigée (explication : "du support" -> "un support technique", pour éviter l'ambiguïté ; commission 20 à 30 % confirmée au lexique)
+- apl-c-06 : ok (forums fermés, effet paradoxal, Monero confirmés)
+- apl-c-07 : ok (Bybit 21/02/2025, 1,5 Md USD, plus gros vol)
+- apl-c-08 : ok (DaaS, signatures piégées, comptes certifiés, airdrops)
+- apl-c-09 : ok (C. assur. art. L.12-10-1 créé par loi 2023-22 LOPMI, plainte sous 72 h, activité professionnelle ; vérifié web)
+- apl-c-10 : corrigée (explication : précision "90e jour suivant le dépôt du quarantième instrument", conforme à la convention ; Hanoï 25-26 octobre 2025 vérifié)
+- apl-c-11 : ok (SOCTA quadriennal, OAP, OA, 3 priorités cyber pilotées par OFAC, UNCyber, OFMIN)
+- apl-c-12 : ok (3 scénarios, 2030-2035, ANSSI 2027)
+- apl-c-13 : ok (détection mi-septembre 2025 conforme à l'annonce réelle d'Anthropic ; le rapport dit "en septembre 2025, Anthropic a révélé")
+- apl-c-14 : ok (Citizen Lab 2019, VSS/violence conjugale, pas de faille vs Pegasus, bannis depuis 2020, contrôle parental)
+- apl-c-15 : corrigée (explication : ajout que les titres III et IV s'appliquent dès le 30 juin 2024, art. 149 ; bonne réponse inchangée car "pleinement applicable" le 30/12/2024). Note : le rapport écrit à tort "entré en vigueur le 30 décembre 2024" ; la question suit le texte du règlement (entrée en vigueur 29/06/2023).
