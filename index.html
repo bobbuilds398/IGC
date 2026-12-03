@@ -4,20 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#5b3fd1">
-  <title>Quiz gouvernance cyber</title>
+  <title>Révision gouvernance cyber</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="top">
     <button id="btn-home" class="icon-btn" aria-label="Accueil" hidden>&#8592;</button>
-    <h1>Quiz gouvernance cyber</h1>
+    <h1>Gouvernance cyber</h1>
     <span id="progress-label" class="progress-label"></span>
   </header>
   <div class="progress"><div id="progress-bar"></div></div>
 
   <main id="app">
-    <!-- Accueil -->
-    <section id="screen-home" class="screen">
+    <nav id="mode-tabs" class="tabs" role="tablist">
+      <button id="tab-revise" class="tab" role="tab">Réviser</button>
+      <button id="tab-test" class="tab" role="tab">Se tester</button>
+    </nav>
+
+    <!-- Réviser : liste des fiches -->
+    <section id="screen-revise" class="screen" hidden>
+      <p class="intro">Les fiches de révision, à lire avant de te tester.</p>
+      <div id="fiche-list"></div>
+    </section>
+
+    <!-- Réviser : une fiche -->
+    <section id="screen-fiche" class="screen" hidden>
+      <p id="f-section" class="theme"></p>
+      <article id="f-body" class="fiche"></article>
+      <div class="actions two">
+        <button id="btn-fiche-prev" class="secondary">&#8592; Précédente</button>
+        <button id="btn-fiche-next" class="secondary">Suivante &#8594;</button>
+      </div>
+    </section>
+
+    <!-- Se tester : accueil -->
+    <section id="screen-home" class="screen" hidden>
+      <div class="completion">
+        <div class="completion-head">
+          <h2>Complétion</h2>
+          <button id="btn-reset" class="link-btn">Remettre à zéro</button>
+        </div>
+        <p id="c-score" class="score small"></p>
+        <div class="meter"><div id="c-bar"></div></div>
+        <ul id="c-detail" class="c-detail"></ul>
+        <p class="muted">Une question est acquise quand ta dernière réponse du premier coup est juste.</p>
+      </div>
       <p class="intro">Choisis une ou plusieurs catégories, le nombre de questions, puis lance le quiz. Certaines questions ont plusieurs bonnes réponses : coche tout ce qui est juste, puis valide. Une question ratée revient quelques questions plus tard, jusqu'à ce que tu la réussisses, et elle repassera en priorité lors des sessions suivantes.</p>
       <h2>Catégories</h2>
       <div id="category-list" class="cards"></div>
@@ -63,6 +94,7 @@
   <script src="data/categories.js"></script>
   <script src="data/glossaire.js"></script>
   <script src="data/questions.js"></script>
+  <script src="data/fiches.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

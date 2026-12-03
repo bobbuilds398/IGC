@@ -4,6 +4,13 @@ Petit site de révision en mode quiz, pensé pour le téléphone. 116 questions 
 
 **Site :** https://bobbuilds398.github.io/IGC/
 
+## Deux modes
+
+- **Réviser** : 26 fiches de révision (12 « Bases de la gouvernance », 13 « Aller plus loin », 1 liste des acronymes), avec fiche précédente et suivante.
+- **Se tester** : le quiz, avec un score de complétion calculé sur toutes les questions (une question est acquise quand sa dernière réponse du premier coup est juste), détaillé par catégorie et remis à zéro par le bouton « Remettre à zéro ».
+
+Les fiches sont dans `fiches/<catégorie>--<NN>-<nom>.md` ; `tools/build.py` les convertit en HTML (module Python `markdown`).
+
 ## Catégories
 
 | Catégorie | Contenu | Questions |

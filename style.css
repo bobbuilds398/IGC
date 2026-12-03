@@ -1,3 +1,4 @@
+[hidden] { display: none !important; }
 :root {
   --bg: #f6f5fb;
   --surface: #ffffff;
@@ -132,3 +133,32 @@ button.secondary { background: var(--surface); color: var(--text); border: 2px s
 .acr { color: var(--muted); font-size: .92em; }
 .option.correct .acr, .option.wrong .acr, .option.missed .acr { color: inherit; opacity: .8; }
 .again { margin: 10px 0 0; font-weight: 600; color: var(--miss); }
+
+.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 4px; margin-bottom: 8px; }
+.tab { border: 0; background: none; color: var(--muted); font-size: 1rem; font-weight: 600; padding: 10px; border-radius: 9px; cursor: pointer; }
+.tab.active { background: var(--accent); color: var(--accent-text); }
+.actions.two { grid-template-columns: 1fr 1fr; }
+.link-btn { border: 0; background: none; color: var(--ko); font-size: .9rem; font-weight: 600; cursor: pointer; padding: 6px 0; }
+.completion { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin: 8px 0 8px; }
+.completion-head { display: flex; justify-content: space-between; align-items: center; }
+.completion-head h2 { margin: 0; }
+.score.small { font-size: 1.5rem; margin: 6px 0; }
+.meter { height: 10px; background: var(--border); border-radius: 99px; overflow: hidden; }
+#c-bar { height: 100%; width: 0; background: var(--ok); transition: width .3s; }
+.c-detail { list-style: none; padding: 0; margin: 10px 0 0; font-size: .92rem; }
+.c-detail li { display: flex; justify-content: space-between; padding: 3px 0; }
+.fiche-group h2 { margin-top: 20px; }
+.fiche-link { display: block; width: 100%; text-align: left; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; font-size: 1rem; cursor: pointer; }
+.fiche-link small { display: block; color: var(--muted); }
+.fiche { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 4px 16px 12px; overflow-wrap: anywhere; }
+.fiche h1 { font-size: 1.3rem; }
+.fiche h2 { font-size: 1.1rem; margin-top: 22px; }
+.fiche h3 { font-size: 1rem; }
+.fiche ul, .fiche ol { padding-left: 20px; }
+.fiche li { margin-bottom: 4px; }
+.fiche blockquote { margin: 12px 0; padding: 8px 12px; border-left: 4px solid var(--accent); background: var(--bg); border-radius: 6px; }
+.fiche .table-wrap { overflow-x: auto; margin: 12px 0; }
+.fiche table { border-collapse: collapse; font-size: .9rem; min-width: 100%; }
+.fiche th, .fiche td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; vertical-align: top; }
+.fiche th { background: var(--bg); }
+.fiche a { color: var(--accent); }

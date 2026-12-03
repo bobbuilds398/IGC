@@ -586,7 +586,7 @@ window.QUIZ_QUESTIONS = [
   "question": "Plusieurs réponses possibles. Que dit le rapport CERT-FR du 9 novembre 2026 sur les acteurs iraniens liés au CGRI ciblant la France ?",
   "options": [
    "L'attribution a été faite par le C4, qui réunit notamment l'ANSSI, le COMCYBER, la DGSE et la DGSI.",
-   "Les attaquants revendiquent sous des noms comme CyberAveng3rs ou Soldiers of Solomon, une façade hacktiviste qui masque l'origine étatique.",
+   "Les attaquants revendiquent sous des noms comme CyberAv3ngers ou Soldiers of Solomon, une façade hacktiviste qui masque l'origine étatique.",
    "Ils recherchent massivement des automates industriels exposés sur Internet via le protocole Modbus.",
    "Le rapport se conclut par une liste détaillée de recommandations pour les exploitants de supermarchés."
   ],

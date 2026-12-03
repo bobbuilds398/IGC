@@ -131,13 +131,118 @@
     return a;
   }
 
+  var FICHES = window.QUIZ_FICHES || [];
+  var currentFiche = 0;
+
   function show(name) {
-    ["home", "quiz", "result"].forEach(function (s) {
+    ["revise", "fiche", "home", "quiz", "result"].forEach(function (s) {
       $("screen-" + s).hidden = s !== name;
     });
-    $("btn-home").hidden = name === "home";
-    if (name === "home") { $("progress-label").textContent = ""; setBar(0); }
+    var isMenu = name === "home" || name === "revise";
+    $("mode-tabs").hidden = !isMenu;
+    $("btn-home").hidden = isMenu;
+    $("tab-revise").classList.toggle("active", name === "revise");
+    $("tab-test").classList.toggle("active", name === "home");
+    if (isMenu) {
+      $("progress-label").textContent = "";
+      setBar(0);
+      store("igc-mode", name);
+    }
+    if (name === "home") renderCompletion();
     window.scrollTo(0, 0);
+  }
+
+  // ---------- Réviser ----------
+  function sectionTitle(id) {
+    var c = CATS.filter(function (c) { return c.id === id; })[0];
+    return c ? c.title : id;
+  }
+  function renderFicheList() {
+    var box = $("fiche-list");
+    box.innerHTML = "";
+    var sections = [];
+    FICHES.forEach(function (f) { if (sections.indexOf(f.section) === -1) sections.push(f.section); });
+    var rank = function (id) { var i = CATS.map(function (c) { return c.id; }).indexOf(id); return i === -1 ? 99 : i; };
+    sections.sort(function (x, y) { return rank(x) - rank(y); });
+    FICHES.sort(function (x, y) { return rank(x.section) - rank(y.section) || (x.id < y.id ? -1 : 1); });
+    sections.forEach(function (sec) {
+      var g = document.createElement("div");
+      g.className = "fiche-group";
+      var h = document.createElement("h2");
+      h.textContent = sectionTitle(sec);
+      g.appendChild(h);
+      FICHES.forEach(function (f, i) {
+        if (f.section !== sec) return;
+        var b = document.createElement("button");
+        b.className = "fiche-link";
+        b.textContent = f.title;
+        if (f.summary) {
+          var sm = document.createElement("small");
+          sm.textContent = f.summary;
+          b.appendChild(sm);
+        }
+        b.addEventListener("click", function () { openFiche(i); });
+        g.appendChild(b);
+      });
+      box.appendChild(g);
+    });
+    if (!FICHES.length) box.textContent = "Aucune fiche pour l'instant.";
+  }
+  function openFiche(i) {
+    currentFiche = i;
+    var f = FICHES[i];
+    $("f-section").textContent = sectionTitle(f.section);
+    $("f-body").innerHTML = f.html; // HTML généré par tools/build.py à partir des fichiers fiches/*.md
+    Array.prototype.forEach.call($("f-body").querySelectorAll("table"), function (t) {
+      var w = document.createElement("div");
+      w.className = "table-wrap";
+      t.parentNode.insertBefore(w, t);
+      w.appendChild(t);
+    });
+    Array.prototype.forEach.call($("f-body").querySelectorAll("a[href^='http']"), function (a) {
+      a.target = "_blank"; a.rel = "noopener";
+    });
+    $("btn-fiche-prev").disabled = i === 0;
+    $("btn-fiche-next").disabled = i === FICHES.length - 1;
+    show("fiche");
+    $("progress-label").textContent = (i + 1) + " / " + FICHES.length;
+    setBar((i + 1) / FICHES.length);
+  }
+
+  // ---------- Score de complétion ----------
+  function renderCompletion() {
+    var stats = loadStats();
+    var acquired = function (q) { return stats[q.id] && stats[q.id].box > 0; };
+    var n = ALL.filter(acquired).length;
+    $("c-score").textContent = n + " / " + ALL.length + " questions acquises (" + Math.round(n / ALL.length * 100) + " %)";
+    $("c-bar").style.width = (n / ALL.length * 100) + "%";
+    var ul = $("c-detail");
+    ul.innerHTML = "";
+    CATS.forEach(function (c) {
+      var qs = ALL.filter(function (q) { return q.category === c.id; });
+      if (!qs.length) return;
+      var li = document.createElement("li");
+      var a = document.createElement("span");
+      a.textContent = c.title;
+      var b = document.createElement("span");
+      b.textContent = qs.filter(acquired).length + " / " + qs.length;
+      li.appendChild(a); li.appendChild(b);
+      ul.appendChild(li);
+    });
+  }
+  var resetTimer = null;
+  function resetCompletion() {
+    var btn = $("btn-reset");
+    if (!resetTimer) {
+      btn.textContent = "Confirmer la remise à zéro";
+      resetTimer = setTimeout(function () { btn.textContent = "Remettre à zéro"; resetTimer = null; }, 4000);
+      return;
+    }
+    clearTimeout(resetTimer); resetTimer = null;
+    btn.textContent = "Remettre à zéro";
+    try { localStorage.removeItem("igc-srs"); localStorage.removeItem("igc-best"); } catch (e) {}
+    renderCompletion();
+    updateStart();
   }
 
   function setBar(ratio) { $("progress-bar").style.width = Math.round(ratio * 100) + "%"; }
@@ -387,12 +492,21 @@
   $("btn-start").addEventListener("click", function () { start(); });
   $("btn-validate").addEventListener("click", validate);
   $("btn-next").addEventListener("click", next);
-  $("btn-home").addEventListener("click", function () { renderHome(); show("home"); });
+  $("btn-home").addEventListener("click", function () {
+    if (!$("screen-fiche").hidden) { show("revise"); return; }
+    renderHome(); show("home");
+  });
+  $("tab-revise").addEventListener("click", function () { show("revise"); });
+  $("tab-test").addEventListener("click", function () { renderHome(); show("home"); });
+  $("btn-fiche-prev").addEventListener("click", function () { if (currentFiche > 0) openFiche(currentFiche - 1); });
+  $("btn-fiche-next").addEventListener("click", function () { if (currentFiche < FICHES.length - 1) openFiche(currentFiche + 1); });
+  $("btn-reset").addEventListener("click", resetCompletion);
   $("btn-restart").addEventListener("click", function () { renderHome(); show("home"); });
   $("btn-retry-wrong").addEventListener("click", function () {
     start(state.results.filter(function (r) { return !r.ok; }).map(function (r) { return r.q; }));
   });
 
   renderHome();
-  show("home");
+  renderFicheList();
+  show(store("igc-mode") === "home" ? "home" : "revise");
 })();
