@@ -604,7 +604,7 @@ window.QUIZ_QUESTIONS = [
   ],
   "source": "CERT-FR, rapport du 9 novembre 2026 sur les acteurs iraniens liés au CGRI",
   "glossary": {
-   "DGA": "Direction générale de l'armement"
+   "DGA": "Direction Générale de l'Armement"
   }
  },
  {

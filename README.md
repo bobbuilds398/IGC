@@ -12,7 +12,7 @@ Petit site de révision en mode quiz, pensé pour le téléphone. 116 questions 
 | Aller plus loin | Panoramas de la menace (ANSSI, ENISA, WEF), NIST CSF 2.0, modèle des trois lignes, EBIOS RM, détails de la LPM, de NIS2, du ReCyF et du CRA | 36 |
 | Acronymes | Les sigles de la cybergouvernance | 20 |
 
-Chaque acronyme est suivi de son sens entre parenthèses, sauf dans l'énoncé et les propositions quand ce sens serait la réponse. Les sens sont définis dans `data/glossaire.js`.
+Chaque acronyme est suivi de son développé dans sa langue d'origine, entre parenthèses (par exemple « NIS2 (Network and Information Security 2) »), sauf dans l'énoncé et les propositions quand ce développé serait la réponse. Les développés sont définis dans `data/glossaire.js`.
 
 À l'accueil, on choisit une ou plusieurs catégories et le nombre de questions.
 
