@@ -52,4 +52,4 @@ En Europe, d'après le rapport Threat Landscape 2026 de l'ENISA (European Networ
 
 - **Télétravail** depuis la crise sanitaire : réseaux non sécurisés, accès non autorisés.
 - **IA (Intelligence Artificielle) générative** : hameçonnage hyper-personnalisé, deepfakes, logiciels malveillants générés. Elle sert aussi la défense : détection d'anomalies, réponse automatisée.
-- **Géopolitique** : 86 % des dirigeants interrogés par le WEF (World Economic Forum) estiment que l'instabilité géopolitique pourrait provoquer un cyberévénement catastrophique dans les deux ans.
+- **Géopolitique** : 86 % des dirigeants interrogés par le WEF (World Economic Forum) pour son Global Cybersecurity Outlook 2023 estiment que l'instabilité géopolitique pourrait provoquer un cyberévénement catastrophique dans les deux ans.

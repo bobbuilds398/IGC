@@ -52,7 +52,17 @@ Code de la défense (art. L.1332-7) : amende de 150 000 € pour les dirigeants,
 | 13/07/2018 | LPM (Loi de Programmation Militaire) 2019-2025 |
 | 01/08/2023 | LPM (Loi de Programmation Militaire) 2024-2030, en cours |
 
-Une LPM (Loi de Programmation Militaire) fixe les orientations et les budgets de la défense sur plusieurs années et est révisée périodiquement.
+## Les cycles de la LPM
+
+Une LPM (Loi de Programmation Militaire) fixe les orientations et les budgets de la défense pour une période de 6 à 7 ans. Elle peut être actualisée en cours de route. Les cinq derniers cycles sont les suivants.
+
+| Période | Loi | Remarque |
+| --- | --- | --- |
+| 2003-2008 | Loi du 27/01/2003 | |
+| 2009-2014 | Loi du 29/07/2009 | |
+| 2014-2019 | Loi du 18/12/2013 | Création du volet cyber (art. 22) ; actualisée par la loi du 28/07/2015 |
+| 2019-2025 | Loi du 13/07/2018 | |
+| 2024-2030 | Loi du 01/08/2023 | En cours |
 
 ## Autorités
 

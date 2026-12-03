@@ -6,7 +6,7 @@ Petit site de révision en mode quiz, pensé pour le téléphone. 116 questions 
 
 ## Deux modes
 
-- **Réviser** : 26 fiches de révision (12 « Bases de la gouvernance », 13 « Aller plus loin », 1 liste des acronymes), avec fiche précédente et suivante.
+- **Réviser** : 34 fiches de révision (12 « Bases de la gouvernance », 21 « Aller plus loin », 1 liste des acronymes), avec fiche précédente et suivante.
 - **Se tester** : le quiz, avec un score de complétion calculé sur toutes les questions (une question est acquise quand sa dernière réponse du premier coup est juste), détaillé par catégorie et remis à zéro par le bouton « Remettre à zéro ».
 
 Les fiches sont dans `fiches/<catégorie>--<NN>-<nom>.md` ; `tools/build.py` les convertit en HTML (module Python `markdown`).
@@ -16,7 +16,7 @@ Les fiches sont dans `fiches/<catégorie>--<NN>-<nom>.md` ; `tools/build.py` les
 | Catégorie | Contenu | Questions |
 | --- | --- | --- |
 | Bases de la gouvernance | Menace cyber, définitions, acteurs, référentiels, LPM, NIS2, CRA, DORA | 60 |
-| Aller plus loin | Panoramas de la menace (ANSSI, ENISA, WEF), NIST CSF 2.0, modèle des trois lignes, EBIOS RM, détails de la LPM, de NIS2, du ReCyF et du CRA | 36 |
+| Aller plus loin | Panoramas de la menace (ANSSI, ENISA, WEF), NIST CSF 2.0, modèle des trois lignes, EBIOS RM, détails de la LPM, de NIS2, du ReCyF et du CRA ; cybercriminalité en 2025 (rapport du ministère de l'Intérieur) | 36 |
 | Acronymes | Les sigles de la cybergouvernance | 20 |
 
 Chaque acronyme est suivi de son développé dans sa langue d'origine, entre parenthèses (par exemple « NIS2 (Network and Information Security 2) »), sauf dans l'énoncé et les propositions quand ce développé serait la réponse. Les développés sont définis dans `data/glossaire.js`.

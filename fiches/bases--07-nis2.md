@@ -42,7 +42,7 @@ NIS2 (Network and Information Security 2) fixe une liste minimale harmonisée de
 | 15/10/2024 | Dépôt au Sénat du projet de loi français « relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité », qui transpose NIS2 (Network and Information Security 2), la directive REC (Résilience des Entités Critiques) et la directive liée à DORA (Digital Operational Resilience Act) |
 | 17/10/2024 | Date limite de transposition pour tous les États membres |
 | 12/03/2025 | Adoption du projet de loi par le Sénat |
-| Mars 2026 | Mise en ligne du ReCyF (Référentiel Cyber France) par l'ANSSI (Agence Nationale de la Sécurité des Systèmes d'Information), en version de travail |
+| Mars 2026 | Mise en ligne du ReCyF (Référentiel Cyber France) par l'ANSSI (Agence Nationale de la Sécurité des Systèmes d'Information), en version de travail (v2.5 du 17/03/2026) |
 | Juillet 2026 | La Commission européenne saisit la CJUE (Cour de Justice de l'Union Européenne) contre la France pour défaut de transposition |
 | 17/11/2026 | Adoption du projet de loi par l'Assemblée nationale en vote solennel |
 

@@ -1,34 +1,29 @@
-# Mettre en place une cybergouvernance de groupe : l'exemple d'un groupe ferroviaire
+# Mettre en place une cybergouvernance de groupe
 
-**Cet exemple mobilise l'ensemble des notions : réglementations applicables, organisation et démarche du RSSI (Responsable de la Sécurité des Systèmes d'Information).**
+**Dans un groupe de plusieurs entités, la cybergouvernance consiste à passer de pratiques dispersées à une stratégie cyber commune, portée par la direction du groupe et déclinée dans chaque entité.** La méthode part toujours de l'existant avant de définir la cible.
 
-## La situation
+## Les difficultés typiques d'un groupe
 
-- Un groupe ferroviaire privé, RailTransport, est né en 2020 du regroupement de 3 entreprises sous une holding.
-- CA (Chiffre d'Affaires) 2025 : 850 M€ ; 800 employés.
-- Trois filiales : Railway 1 (fret ferroviaire), Railway 2 (transport combiné, camions sur trains) et Railway 3 (voyageurs en France et en Europe).
-- La holding porte les fonctions support (RH (Ressources Humaines), finance, services généraux, communication). Les SI (Systèmes d'Information) sont mutualisés dans une seule DSI (Direction des Systèmes d'Information) depuis 2024.
-- Officiellement, la holding porte la stratégie et la gestion des risques du groupe. Dans les faits, chaque filiale gère encore ses risques par l'intermédiaire de sa propre direction générale.
-- Une RSSI (Responsable de la Sécurité des Systèmes d'Information) vient d'être nommée à la holding pour définir et piloter la stratégie cyber du groupe.
+- **Écart entre l'organisation officielle et la réalité** : le groupe est censé piloter les risques, mais chaque entité les gère encore seule. C'est le problème de gouvernance le plus fréquent, car il rend les rôles flous ; une matrice RACI (Responsible, Accountable, Consulted, Informed) et une politique de groupe y répondent.
+- **Hétérogénéité** : niveaux de maturité, outils, politiques et cultures différents selon les entités.
+- **Rôles flous** entre le groupe, les directions des entités, la DSI (Direction des Systèmes d'Information) et les métiers.
+- **Cumul des réglementations** : chaque entité peut relever de textes différents selon son activité.
 
-## Les réglementations applicables
+## La méthode en 8 étapes
 
-- **NIS2 (Network and Information Security 2)** : le transport ferroviaire figure dans l'annexe I et le groupe est une grande entreprise (plus de 250 salariés), il s'agit donc très probablement d'une EE (Entité Essentielle).
-- **LPM (Loi de Programmation Militaire)** : seulement si une filiale a été désignée OIV (Opérateur d'Importance Vitale) du secteur des transports. L'entreprise le sait, mais la liste des OIV (Opérateurs d'Importance Vitale) n'est pas publique.
-- **DORA (Digital Operational Resilience Act)** : non, le groupe n'est pas une entité financière.
-- **CRA (Cyber Resilience Act)** : seulement si le groupe met sur le marché des produits comportant des éléments numériques sous sa propre marque.
+1. **Recenser l'existant (« As-Is »)** : stratégies, risques et organisations de sécurité de chaque entité, complétés par un audit interne.
+2. **Analyser l'As-Is** : synthétiser la stratégie cyber actuelle et la comparer à la stratégie du groupe.
+3. **Analyser le contexte** : activités, enjeux métiers et réglementations applicables (NIS2 (Network and Information Security 2), LPM (Loi de Programmation Militaire), DORA (Digital Operational Resilience Act), CRA (Cyber Resilience Act), RGPD (Règlement Général sur la Protection des Données)).
+4. **Analyser les écarts** entre l'existant et la cible, en se demandant toujours « par rapport à quoi ? » : le référentiel de comparaison doit être précisé (réglementation, ISO (International Organization for Standardization) 27001, NIST (National Institute of Standards and Technology) CSF (CyberSecurity Framework), politique du groupe).
+5. **Identifier et consolider les risques** au niveau du groupe.
+6. **Définir l'organisation globale** selon l'approche choisie avec la direction (conformité, risques ou collaborative) : équipe, parties prenantes, rôles et responsabilités (RACI (Responsible, Accountable, Consulted, Informed)), politique de sécurité, SMSI (Système de Management de la Sécurité de l'Information).
+7. **Décliner l'organisation en règles et en mesures** applicables dans chaque entité.
+8. **Contrôler l'efficacité** avec des KPI (Key Performance Indicator) suivis dans le temps, et améliorer en continu.
 
-## Le problème de gouvernance
+## Les points d'attention
 
-Le principal problème est l'écart entre l'organisation officielle (la holding responsable des risques) et la réalité (des risques gérés par chaque filiale). Les rôles sont flous : il faut une matrice RACI (Responsible, Accountable, Consulted, Informed) et une politique de groupe, d'autant que l'article 20 de NIS2 (Network and Information Security 2) rend la direction responsable.
-
-## La démarche de la RSSI, étape par étape
-
-1. Recenser les stratégies, les risques et les organisations de sécurité des filiales, et réaliser un audit interne : c'est la situation actuelle (« As-Is »).
-2. Analyser cette situation : synthèse de la stratégie cyber actuelle, comparée à la stratégie du groupe.
-3. Analyser le contexte de l'entreprise et les réglementations applicables.
-4. Analyser les écarts, en précisant toujours le référentiel de comparaison.
-5. Identifier et consolider les risques à l'échelle du groupe.
-6. Définir l'organisation globale selon l'approche choisie avec la direction : équipe, parties prenantes, rôles et responsabilités (RACI (Responsible, Accountable, Consulted, Informed), politique de sécurité, SMSI (Système de Management de la Sécurité de l'Information)).
-7. Décliner l'organisation en règles et en mesures.
-8. Contrôler l'efficacité avec des KPI (Key Performance Indicators).
+- **Le rôle de la direction** : selon l'article 20 de NIS2 (Network and Information Security 2), les organes de direction approuvent les mesures de gestion des risques cyber, supervisent leur mise en œuvre et peuvent être tenus responsables des manquements ; leurs membres doivent suivre une formation.
+- **Un seul approbateur (A) par activité** dans le RACI (Responsible, Accountable, Consulted, Informed), pour éviter les zones grises entre le groupe et les entités.
+- **Les trois lignes** : opérations dans les entités (première ligne), GRC (Gouvernance, Risques et Conformité) au niveau du groupe (deuxième ligne), audit interne indépendant (troisième ligne).
+- **Le RSSI (Responsable de la Sécurité des Systèmes d'Information) du groupe** pilote la stratégie et s'appuie sur des relais dans chaque entité.
+- **Les réglementations par entité** : vérifier pour chacune son statut, par exemple EE (Entité Essentielle) ou EI (Entité Importante) pour NIS2 (Network and Information Security 2), OIV (Opérateur d'Importance Vitale) pour la LPM (Loi de Programmation Militaire), entité financière pour DORA (Digital Operational Resilience Act), fabricant pour le CRA (Cyber Resilience Act).
