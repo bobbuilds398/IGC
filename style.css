@@ -131,3 +131,4 @@ button.secondary { background: var(--surface); color: var(--text); border: 2px s
 
 .acr { color: var(--muted); font-size: .92em; }
 .option.correct .acr, .option.wrong .acr, .option.missed .acr { color: inherit; opacity: .8; }
+.again { margin: 10px 0 0; font-weight: 600; color: var(--miss); }

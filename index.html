@@ -18,7 +18,7 @@
   <main id="app">
     <!-- Accueil -->
     <section id="screen-home" class="screen">
-      <p class="intro">Choisis une ou plusieurs catégories, le nombre de questions, puis lance le quiz. Certaines questions ont plusieurs bonnes réponses : coche tout ce qui est juste, puis valide.</p>
+      <p class="intro">Choisis une ou plusieurs catégories, le nombre de questions, puis lance le quiz. Certaines questions ont plusieurs bonnes réponses : coche tout ce qui est juste, puis valide. Une question ratée revient quelques questions plus tard, jusqu'à ce que tu la réussisses, et elle repassera en priorité lors des sessions suivantes.</p>
       <h2>Catégories</h2>
       <div id="category-list" class="cards"></div>
       <h2>Nombre de questions</h2>
@@ -38,6 +38,7 @@
         <p id="q-verdict" class="verdict"></p>
         <p id="q-explanation"></p>
         <p id="q-source" class="muted"></p>
+        <p id="q-again" class="again" hidden></p>
       </div>
       <div class="actions">
         <button id="btn-validate" class="primary" disabled>Valider</button>
@@ -54,7 +55,7 @@
         <button id="btn-retry-wrong" class="primary">Revoir mes erreurs</button>
         <button id="btn-restart" class="secondary">Nouveau quiz</button>
       </div>
-      <h3 id="r-wrong-title">Questions ratées</h3>
+      <h3 id="r-wrong-title">Ratées du premier coup</h3>
       <ol id="r-wrong" class="wrong-list"></ol>
     </section>
   </main>

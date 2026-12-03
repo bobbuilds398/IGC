@@ -14,7 +14,13 @@ Petit site de révision en mode quiz, pensé pour le téléphone. 116 questions 
 
 Chaque acronyme est suivi de son sens entre parenthèses, sauf dans l'énoncé et les propositions quand ce sens serait la réponse. Les sens sont définis dans `data/glossaire.js`.
 
-À l'accueil, on choisit une ou plusieurs catégories et le nombre de questions. À la fin, le bouton « Revoir mes erreurs » relance uniquement les questions ratées.
+À l'accueil, on choisit une ou plusieurs catégories et le nombre de questions.
+
+## Répétition des questions ratées (façon Anki)
+
+- **Pendant une session**, une question ratée revient 3 à 5 questions plus tard, avec ses propositions remélangées, jusqu'à ce qu'elle soit réussie. La barre de progression compte les questions acquises.
+- **D'une session à l'autre**, chaque question a une boîte (Leitner), gardée dans le navigateur. Réussie du premier coup, elle monte d'une boîte et revient après 1, 3, 7, 14 puis 30 jours. Ratée, elle retombe dans la première boîte. Au lancement, les questions ratées ou arrivées à échéance passent en premier, puis les nouvelles.
+- Le score final compte les réussites du premier coup. Le bouton « Revoir mes erreurs » relance les questions ratées du premier coup.
 
 ## Fiabilité
 
