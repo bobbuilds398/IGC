@@ -12,6 +12,7 @@ En 2025, l'hacktivisme reflète directement les tensions géopolitiques : 89,2 %
 
 - **Motivations des DDoS (Distributed Denial of Service) revendiqués** : 78 % liées au conflit en Ukraine, 11 % au Moyen-Orient, le reste à des causes diverses, dont la mouvance Anonymous.
 - **Cibles** : surtout symboliques (portails institutionnels, médias, entreprises emblématiques), parfois des infrastructures critiques.
+- **Les hacktivistes ne sont plus les seuls** : ils restent les principaux auteurs de DDoS (Distributed Denial of Service), mais l'ANSSI (Agence Nationale de la Sécurité des Systèmes d'Information) note que les cybercriminels y recourent de plus en plus. Ces attaques sont d'ailleurs parfois proposées sous forme de DDoS-as-a-Service (Distributed Denial of Service as a Service), c'est-à-dire louées à la demande.
 - **Telegram** sert à la fois à coordonner, à diffuser l'idéologie et à mettre en scène les attaques.
 
 ## L'hacktivisme pro-russe

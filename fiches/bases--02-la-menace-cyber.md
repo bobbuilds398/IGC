@@ -28,6 +28,8 @@ En 2025, les 1 366 incidents représentent donc environ 38 % des 3 586 événeme
 
 En Europe, d'après le rapport Threat Landscape 2026 de l'ENISA (European Network and Information Security Agency), qui couvre l'année 2025, le secteur le plus touché est l'**administration publique** (31,8 % des incidents recensés). Le type d'incident le plus fréquent est l'**attaque par DDoS (Distributed Denial of Service)** (51,3 % des incidents, souvent le fait d'hacktivistes), tandis que le **rançongiciel** reste la menace la plus perturbatrice.
 
+**Qui mène les DDoS (Distributed Denial of Service) ?** Les hacktivistes en restent les principaux auteurs : en 2025, 89,2 % de leurs revendications sont des attaques DDoS (Distributed Denial of Service), d'après le rapport annuel sur la cybercriminalité 2026 du ministère de l'Intérieur. L'ANSSI (Agence Nationale de la Sécurité des Systèmes d'Information) note toutefois que les cybercriminels y recourent de plus en plus, et le rapport du ministère relève que ces attaques sont parfois proposées sous forme de DDoS-as-a-Service (Distributed Denial of Service as a Service), c'est-à-dire louées à la demande.
+
 ## Principales attaques
 
 | Attaque | Principe |

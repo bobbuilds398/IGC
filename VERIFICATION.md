@@ -6,7 +6,7 @@ Chaque lot de questions a été rédigé par un agent, puis contrôlé question 
 
 - m1-01 : corrigée (chiffre présenté comme estimation couramment avancée, mention de l'estimation Commission ~160 000 ; source vidée car la directive ne donne pas ce chiffre)
 - m1-02 : corrigée (réponse NIS 2018 confirmée, RGPD 2016 = adoption, application 25/05/2018 ; dates précisées, phrase invérifiable « plus de 4 réglementations en deux ans » retirée)
-- m1-03 : ok
+- m1-03 : ok Précisée le 04/12/2026 : les hacktivistes restent les principaux auteurs de DDoS (89,2 % de leurs revendications, rapport cybercriminalité 2026), les cybercriminels y recourent de plus en plus (ANSSI).
 - m1-04 : ok
 - m1-05 : ok
 - m1-06 : ok

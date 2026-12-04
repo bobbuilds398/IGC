@@ -1936,7 +1936,7 @@ window.QUIZ_QUESTIONS = [
   "theme": "Contexte et menace cyber",
   "question": "D'après les observations de l'ANSSI pour 2025, quelle affirmation sur les attaques DDoS est correcte ?",
   "options": [
-   "Elles restent l'action malveillante la plus fréquente à des fins de déstabilisation, et sont de plus en plus menées par des cybercriminels.",
+   "Elles restent l'action malveillante la plus fréquente à des fins de déstabilisation ; surtout menées par des hacktivistes, elles sont aussi de plus en plus utilisées par des cybercriminels.",
    "Elles ont fortement augmenté en 2025 par rapport à 2024 et restent l'apanage exclusif des hacktivistes.",
    "Elles consistent à chiffrer les données d'une victime pour exiger une rançon.",
    "Elles se déroulent désormais sur des temps longs, ce qui facilite leur qualification et leur limitation."
@@ -1944,14 +1944,14 @@ window.QUIZ_QUESTIONS = [
   "answers": [
    0
   ],
-  "explanation": "L'ANSSI décrit le DDoS comme l'action malveillante la plus fréquente à des fins de déstabilisation en 2025, malgré une baisse notable par rapport à 2024. Traditionnellement le fait d'hacktivistes, ces attaques sont de plus en plus menées par des cybercriminels. Elles sont d'envergure croissante et réalisées sur des temps courts, ce qui complique leur qualification.",
+  "explanation": "L'ANSSI décrit le DDoS comme l'action malveillante la plus fréquente à des fins de déstabilisation en 2025, malgré une baisse notable par rapport à 2024. Les hacktivistes en restent les principaux auteurs : d'après le rapport sur la cybercriminalité 2026 du ministère de l'Intérieur, 89,2 % de leurs revendications en 2025 sont des attaques DDoS. L'ANSSI note toutefois que les cybercriminels y recourent de plus en plus, et le rapport du ministère relève que ces attaques sont parfois proposées en location, sous forme de service à la demande. Ces attaques sont d'envergure croissante et réalisées sur des temps courts, ce qui complique leur qualification.",
   "options_explanations": [
-   "Juste : c'est exactement le constat de l'ANSSI, qui cite l'exemple de NoName057 contre des sites danois en novembre 2025.",
-   "Faux : l'ANSSI relève une baisse notable par rapport à 2024, et précise qu'elles ne sont plus le seul fait des hacktivistes.",
+   "Juste : c'est le constat de l'ANSSI. Les hacktivistes restent les principaux auteurs (par exemple NoName057(16) contre des sites danois en novembre 2025), mais les cybercriminels s'y mettent de plus en plus.",
+   "Faux : l'ANSSI relève une baisse notable par rapport à 2024 ; et si les hacktivistes en restent les principaux auteurs, ils n'en ont plus l'exclusivité.",
    "Faux : cette définition est celle du rançongiciel ; le DDoS vise à saturer les machines de requêtes superflues.",
    "Faux : c'est l'inverse, les attaques sont réalisées sur des temps courts, ce qui rend complexes leur qualification et leur limitation."
   ],
-  "source": "ANSSI, Panorama de la cybermenace 2025"
+  "source": "ANSSI, Panorama de la cybermenace 2025 ; ministère de l'Intérieur, rapport annuel sur la cybercriminalité 2026"
  },
  {
   "id": "m1-04",
