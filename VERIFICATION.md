@@ -17,7 +17,7 @@ Chaque lot de questions a été rédigé par un agent, puis contrôlé question 
 - m1-11 : ok
 - m1-12 : ok
 - m1-13 : ok
-- m1-14 : corrigée (GRR 2025 confirmé pour « conflits armés entre États n° 1 en 2025 » ; 86 % attribué au WEF Global Cybersecurity Outlook 2023 ; 107 Md$ attribué à Reuters 2023 ; source complétée)
+- m1-14 : réécrite le 04/12/2026 (propositions toutes liées à la cyber, chiffres vérifiés dans les sources citées, relue et validée par Bob)
 - m1-15 : ok
 
 ## questions/bases-2-definitions.json

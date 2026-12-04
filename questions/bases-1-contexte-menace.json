@@ -304,26 +304,25 @@
   "id": "m1-14",
   "category": "bases",
   "theme": "Contexte et menace cyber",
-  "question": "Parmi ces chiffres illustrant le risque cyber géopolitique, lesquels sont exacts ? Plusieurs réponses possibles.",
+  "question": "Parmi ces chiffres sur la dimension géopolitique de la menace cyber, lesquels sont exacts ? Plusieurs réponses possibles.",
   "options": [
-   "86 % des dirigeants d'entreprise estiment que l'instabilité géostratégique provoquera probablement un cyberévénement catastrophique dans les deux prochaines années.",
-   "Un conflit Chine/Taïwan aurait un impact d'environ 1,3 % sur le PIB mondial.",
-   "Les pertes des entreprises étrangères ayant quitté la Russie après les sanctions sont estimées à 107 Md$.",
-   "Le Forum économique mondial identifie les conflits armés entre États comme le risque mondial n° 1 en 2025."
+   "86 % des dirigeants interrogés par le WEF estiment que l'instabilité géopolitique pourrait provoquer un cyberévénement catastrophique dans les deux ans.",
+   "En 2025, 78 % des attaques revendiquées par des hacktivistes et détectées par le ministère de l'Intérieur font référence au conflit en Ukraine.",
+   "89,2 % des incidents traités par l'ANSSI en 2025 sont des attaques DDoS.",
+   "Selon l'ENISA, le rançongiciel représente plus de la moitié des incidents recensés en Europe en 2025."
   ],
   "answers": [
    0,
-   2,
-   3
+   1
   ],
-  "explanation": "Selon le Global Cybersecurity Outlook 2023 du Forum économique mondial, 86 % des dirigeants d'entreprise anticipent un cyberévénement catastrophique dans les deux ans. Les entreprises étrangères ayant quitté la Russie ont subi au moins 107 Md$ de pertes (analyse Reuters, 2023), et le Global Risks Report 2025 du Forum économique mondial classe les conflits armés entre États comme risque n° 1 pour 2025. L'impact d'un conflit Chine/Taïwan est estimé à 6 à 9 % du PIB mondial ; 1,3 % est l'ordre de grandeur de l'impact du conflit Russie/Ukraine.",
+  "explanation": "La géopolitique pèse sur la menace cyber : les dirigeants la redoutent, et l'hacktivisme suit l'actualité des conflits. Pour lire ces chiffres, il faut savoir qui mesure quoi : des revendications pour le ministère de l'Intérieur, des incidents pour l'ANSSI et l'ENISA.",
   "options_explanations": [
-   "Juste : 86 % des dirigeants d'entreprise partagent cette crainte (WEF, Global Cybersecurity Outlook 2023).",
-   "Faux : l'impact d'un conflit Chine/Taïwan est estimé à 6 à 9 % du PIB mondial ; 1,3 % correspond au conflit Russie/Ukraine.",
-   "Juste : pertes estimées à au moins 107 Md$ à la suite des sanctions consécutives à l'invasion de l'Ukraine en février 2022.",
-   "Juste : dans son Global Risks Report 2025 (janvier 2025), le Forum économique mondial place les conflits armés entre États au rang de risque mondial n° 1 pour 2025 (dans l'édition 2026, c'est la confrontation géoéconomique qui arrive en tête)."
+   "Juste : c'est le résultat du Global Cybersecurity Outlook 2023 du WEF.",
+   "Juste : d'après le rapport annuel sur la cybercriminalité 2026, 78 % de ces revendications font référence au conflit en Ukraine et 11 % au Moyen-Orient.",
+   "Faux : le chiffre est réel mais mal attribué. 89,2 % est la part des DDoS dans les revendications hacktivistes, selon le ministère de l'Intérieur. L'ANSSI a traité 1 366 incidents en 2025, de natures variées.",
+   "Faux : c'est le DDoS qui représente 51,3 % des incidents, souvent le fait d'hacktivistes. Le rançongiciel reste la menace la plus perturbatrice, mais pas la plus fréquente (ENISA, Threat Landscape 2026)."
   ],
-  "source": "Forum économique mondial (WEF), Global Risks Report 2025 ; WEF, Global Cybersecurity Outlook 2023 ; Reuters, août 2023"
+  "source": "WEF, Global Cybersecurity Outlook 2023 ; ministère de l'Intérieur, rapport annuel sur la cybercriminalité 2026 ; ANSSI, Panorama de la cybermenace 2025 ; ENISA, Threat Landscape 2026"
  },
  {
   "id": "m1-15",
