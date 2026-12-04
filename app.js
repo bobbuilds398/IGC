@@ -150,7 +150,92 @@
     }
     if (name === "home") renderCompletion();
     window.scrollTo(0, 0);
+    currentScreen = name;
+    saveSession();
   }
+
+  // ---------- Reprise après rechargement ----------
+  // Le navigateur d'un téléphone peut recharger la page quand on revient dessus :
+  // on garde l'écran, la fiche ouverte, la position de lecture et la session de quiz.
+  var currentScreen = "revise";
+  var restoring = false;
+  function saveSession() {
+    if (restoring) return;
+    var s = { screen: currentScreen, scroll: window.scrollY || 0 };
+    if (currentScreen === "fiche" && FICHES[currentFiche]) s.fiche = FICHES[currentFiche].id;
+    if ((currentScreen === "quiz" || currentScreen === "result") && state.queue.length) {
+      s.quiz = {
+        queue: state.queue.map(function (it) { return { id: it.q.id, order: it.order, attempt: it.attempt }; }),
+        index: state.index,
+        picked: state.picked,
+        answered: state.answered,
+        lastOk: state.lastOk,
+        comeBack: state.comeBack,
+        results: state.results.map(function (r) { return { id: r.q.id, ok: r.ok, tries: r.tries }; }),
+        total: state.total,
+        mastered: state.mastered,
+        doShuffle: state.doShuffle
+      };
+    }
+    store("igc-session", s);
+  }
+  function restoreSession() {
+    var s = store("igc-session");
+    if (!s || !s.screen) return false;
+    var byId = {};
+    ALL.forEach(function (q) { byId[q.id] = q; });
+    try {
+      restoring = true;
+      if (s.screen === "fiche") {
+        var i = FICHES.map(function (f) { return f.id; }).indexOf(s.fiche);
+        if (i === -1) return false;
+        openFiche(i);
+      } else if ((s.screen === "quiz" || s.screen === "result") && s.quiz) {
+        var z = s.quiz;
+        var ok = z.queue.every(function (it) { return byId[it.id]; }) &&
+          z.results.every(function (r) { return byId[r.id]; });
+        if (!ok || !z.queue.length) return false;
+        state.queue = z.queue.map(function (it) { return { q: byId[it.id], order: it.order, attempt: it.attempt }; });
+        state.index = Math.min(z.index, state.queue.length - 1);
+        state.results = z.results.map(function (r) { return { q: byId[r.id], ok: r.ok, tries: r.tries }; });
+        state.byId = {};
+        state.results.forEach(function (r) { state.byId[r.q.id] = r; });
+        state.total = z.total;
+        state.mastered = z.mastered;
+        state.doShuffle = z.doShuffle;
+        if (s.screen === "result") { renderResult(); }
+        else {
+          show("quiz");
+          renderQuestion();
+          (z.picked || []).forEach(function (orig) { togglePick(orig); });
+          if (z.answered) {
+            state.answered = true;
+            state.lastOk = z.lastOk;
+            state.comeBack = z.comeBack;
+            renderFeedback();
+          }
+        }
+      } else if (s.screen === "home") {
+        show("home");
+      } else {
+        show("revise");
+      }
+    } finally {
+      restoring = false;
+    }
+    currentScreen = s.screen;
+    var y = s.scroll || 0;
+    window.scrollTo(0, y);
+    requestAnimationFrame(function () { window.scrollTo(0, y); saveSession(); });
+    return true;
+  }
+  var scrollTimer = null;
+  window.addEventListener("scroll", function () {
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(saveSession, 200);
+  }, { passive: true });
+  window.addEventListener("pagehide", saveSession);
+  document.addEventListener("visibilitychange", function () { if (document.hidden) saveSession(); });
 
   // ---------- Réviser ----------
   function sectionTitle(id) {
@@ -347,6 +432,8 @@
     var q = item.q;
     state.picked = [];
     state.answered = false;
+    state.lastOk = null;
+    state.comeBack = "";
     updateProgress();
     $("q-theme").textContent = (item.attempt > 1 ? "À revoir · " : "") + (q.theme || "");
     fill($("q-text"), q.question, q, stemSkip(q));
@@ -362,13 +449,7 @@
       li.innerHTML = '<span class="num"></span><span class="body"><span class="label"></span></span>';
       li.querySelector(".num").textContent = LETTERS[pos];
       fill(li.querySelector(".label"), q.options[orig], q, stemSkip(q));
-      var toggle = function () {
-        if (state.answered) return;
-        var k = state.picked.indexOf(orig);
-        if (k === -1) state.picked.push(orig); else state.picked.splice(k, 1);
-        li.classList.toggle("picked", k === -1);
-        $("btn-validate").disabled = state.picked.length === 0;
-      };
+      var toggle = function () { togglePick(orig); };
       li.addEventListener("click", toggle);
       li.addEventListener("keydown", function (e) {
         if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
@@ -380,6 +461,18 @@
     $("btn-validate").disabled = true;
     $("btn-next").hidden = true;
     window.scrollTo(0, 0);
+    saveSession();
+  }
+
+  function togglePick(orig) {
+    if (state.answered) return;
+    var li = $("q-options").querySelector('[data-orig="' + orig + '"]');
+    if (!li) return;
+    var k = state.picked.indexOf(orig);
+    if (k === -1) state.picked.push(orig); else state.picked.splice(k, 1);
+    li.classList.toggle("picked", k === -1);
+    $("btn-validate").disabled = state.picked.length === 0;
+    saveSession();
   }
 
   function validate() {
@@ -409,7 +502,16 @@
         ? "Cette question reviendra dans " + after + (after > 1 ? " questions." : " question.")
         : "Cette question va revenir tout de suite.";
     }
+    state.lastOk = ok;
+    state.comeBack = comeBack;
+    renderFeedback();
+    saveSession();
+  }
 
+  // Affiche la correction de la question courante (après validation ou après une reprise).
+  function renderFeedback() {
+    var q = state.queue[state.index].q;
+    var ok = state.lastOk, comeBack = state.comeBack || "";
     Array.prototype.forEach.call($("q-options").children, function (li) {
       var orig = Number(li.dataset.orig);
       var isAns = q.answers.indexOf(orig) !== -1;
@@ -462,7 +564,7 @@
     var total = state.results.length;
     $("r-score").textContent = good + " / " + total;
     $("r-detail").textContent = Math.round((good / total) * 100) + " % de réussite du premier coup. Toutes les questions ratées ont été reposées jusqu'à être réussies.";
-    store("igc-best", { score: good, total: total, date: new Date().toLocaleDateString("fr-FR") });
+    if (!restoring) store("igc-best", { score: good, total: total, date: new Date().toLocaleDateString("fr-FR") });
     var wrong = state.results.filter(function (r) { return !r.ok; });
     var ol = $("r-wrong");
     ol.innerHTML = "";
@@ -508,5 +610,5 @@
 
   renderHome();
   renderFicheList();
-  show(store("igc-mode") === "home" ? "home" : "revise");
+  if (!restoreSession()) show(store("igc-mode") === "home" ? "home" : "revise");
 })();
