@@ -91,6 +91,7 @@ window.QUIZ_GLOSSARY = {
   "ISO/IEC": "International Organization for Standardization / International Electrotechnical Commission",
   "IT": "Information Technology",
   "JO": "Jeux Olympiques",
+  "JOP": "Jeux Olympiques et Paralympiques",
   "JOUE": "Journal Officiel de l'Union Européenne",
   "JUNALCO": "JUridiction NAtionale de Lutte contre la Criminalité Organisée",
   "KPI": "Key Performance Indicator",

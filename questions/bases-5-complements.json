@@ -421,5 +421,28 @@
    "Faux : DORA laisse aux États membres le soin de fixer les sanctions des entités financières ; ce plafond est celui de NIS2 pour une EE."
   ],
   "source": "RGPD art. 83 ; règlement (UE) 2024/2847 (CRA) art. 64 ; directive (UE) 2022/2555 (NIS2) art. 34 ; règlement (UE) 2022/2554 (DORA) art. 35 et 50"
+ },
+ {
+  "id": "bases-c-19",
+  "category": "bases",
+  "theme": "Menace cyber",
+  "question": "Dans les chiffres annuels de l'ANSSI, quelle est la différence entre un événement de sécurité et un incident ?",
+  "options": [
+   "Un événement de sécurité regroupe les signalements et les incidents ; un incident suppose qu'un acteur malveillant a réellement agi sur le SI de la victime",
+   "Un incident est une alerte remontée par un outil de détection ; un événement de sécurité est une compromission confirmée",
+   "Les deux termes sont synonymes : l'ANSSI compte 3 586 incidents en 2025",
+   "Un événement de sécurité ne concerne que les OIV, un incident concerne toutes les entités"
+  ],
+  "answers": [
+   0
+  ],
+  "explanation": "L'ANSSI compte comme événements de sécurité tout ce qu'elle traite : les signalements (activité suspecte sans compromission prouvée, comme un scan, une vulnérabilité exposée ou une tentative bloquée) et les incidents (un acteur malveillant a réellement agi sur le SI de la victime). En 2025, elle a traité 3 586 événements de sécurité, en baisse de 18 % après une année 2024 gonflée par les signalements liés aux JOP, dont 1 366 incidents (1 361 en 2024), soit environ 38 %.",
+  "options_explanations": [
+   "Juste : l'événement de sécurité est la catégorie large (signalements et incidents), l'incident suppose une action malveillante réelle sur le SI.",
+   "Faux : c'est l'inverse ; une alerte sans compromission prouvée est un signalement, et l'incident suppose une action réelle de l'attaquant.",
+   "Faux : 3 586 est le nombre d'événements de sécurité ; les incidents sont 1 366 en 2025.",
+   "Faux : la distinction ne dépend pas du statut de la victime ; l'ANSSI traite des événements concernant tous types d'entités."
+  ],
+  "source": "ANSSI, Panorama de la cybermenace 2025 (CERTFR-2026-CTI-002, mars 2026)"
  }
 ]

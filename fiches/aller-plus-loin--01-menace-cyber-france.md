@@ -6,12 +6,19 @@
 
 | Indicateur | Valeur |
 | --- | --- |
-| Événements de sécurité traités | 3 586 (−18 % par rapport à 2024, année des JO (Jeux olympiques)) |
-| Incidents confirmés | 1 366 (1 361 en 2024, 1 112 en 2023, 831 en 2022) |
+| Événements de sécurité traités (signalements et incidents) | 3 586 (−18 % par rapport à 2024, année des JO (Jeux olympiques)) |
+| Incidents (compromission réelle) | 1 366 (1 361 en 2024, 1 112 en 2023, 831 en 2022) |
 | Secteurs les plus touchés | Éducation et recherche 34 %, ministères et collectivités 24 %, santé 10 %, télécoms 9 % |
 | Rançongiciels | 128 compromissions (légère baisse) |
 | Souches de rançongiciel | Qilin 21 %, Akira 9 %, LockBit 3.0 5 % |
 | Exfiltrations de données | 196 incidents (130 en 2024) |
+
+**Événement, signalement ou incident ?** Dans les chiffres de l'ANSSI (Agence nationale de la sécurité des systèmes d'information), un **événement de sécurité** désigne tout ce que l'agence traite. Il regroupe deux catégories :
+
+- les **signalements**, souvent appelés alertes : une activité suspecte sans compromission prouvée, comme un scan, une vulnérabilité exposée ou une tentative bloquée ;
+- les **incidents** : un acteur malveillant a réellement agi sur le SI (système d'information) de la victime.
+
+En 2025, les 1 366 incidents représentent donc environ 38 % des 3 586 événements de sécurité. La baisse de 18 % des événements s'explique surtout par 2024, gonflée par les signalements liés aux JOP (Jeux olympiques et paralympiques), alors que le nombre d'incidents est resté stable (1 361 en 2024).
 
 ## Les tendances à retenir
 

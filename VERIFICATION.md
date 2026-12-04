@@ -1,6 +1,6 @@
 # Rapport de vérification
 
-Chaque lot de questions a été rédigé par un agent, puis contrôlé question par question par un agent vérificateur indépendant : exactitude et complétude des bonnes réponses, distracteurs réellement faux, explications justes et alignées sur chaque proposition, référence citée. Bilan : 159 questions, 133 validées telles quelles, 26 corrigées, aucune supprimée.
+Chaque lot de questions a été rédigé par un agent, puis contrôlé question par question par un agent vérificateur indépendant : exactitude et complétude des bonnes réponses, distracteurs réellement faux, explications justes et alignées sur chaque proposition, référence citée. Bilan : 160 questions, 134 validées telles quelles, 26 corrigées, aucune supprimée.
 
 ## questions/bases-1-contexte-menace.json
 
@@ -169,6 +169,7 @@ Chaque lot de questions a été rédigé par un agent, puis contrôlé question 
 - bases-c-16 : ok (DORA art. 5 §2 a) "bear the ultimate responsibility for managing the financial entity's ICT risk", art. 5 §4 formation régulière, art. 28 §1 a) entité pleinement responsable en cas d'externalisation, confirmés.)
 - bases-c-17 : ok (bonnes pratiques de communication à la direction, réponses [0,1] défendables, distracteurs clairement faux, pas de source requise.)
 - bases-c-18 : corrigée (explication : "art. 50 et 51" -> "art. 50" et astreinte des prestataires tiers critiques précisée "jusqu'à 1 % du chiffre d'affaires quotidien moyen mondial, art. 35" ; source : DORA "art. 50" -> "art. 35 et 50". Réponses [0,1,2] confirmées : RGPD art. 83 §5 20 M€/4 % ; CRA art. 64 §2 15 M€/2,5 % (annexe I et art. 13-14) ; NIS2 art. 34 §4 EE au moins 10 M€/2 %, §5 EI 7 M€/1,4 % ; DORA art. 50 sans plafond chiffré, fixé par les États membres.)
+- bases-c-19 : ok (chiffres et définitions du Panorama de la cybermenace 2025 de l'ANSSI, cyber.gouv.fr)
 
 ## questions/aller-plus-loin-3-cybercriminalite.json
 

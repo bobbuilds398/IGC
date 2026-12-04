@@ -9,13 +9,20 @@ Source : Panorama de la cybermenace 2025 de l'ANSSI (Agence Nationale de la Séc
 | Indicateur | Valeur |
 | --- | --- |
 | Incidents traités par l'ANSSI (Agence Nationale de la Sécurité des Systèmes d'Information) | 1 366 (1 361 en 2024) |
-| Événements de sécurité traités | 3 586 (−18 % par rapport à 2024, année des JOP (Jeux Olympiques et Paralympiques)) |
+| Événements de sécurité traités (signalements et incidents) | 3 586 (−18 % par rapport à 2024, année des JOP (Jeux Olympiques et Paralympiques)) |
 | Compromissions par rançongiciel | 128 |
 | Principales souches de rançongiciel | Qilin 21 %, Akira 9 %, LockBit 3.0 5 % |
 | Part des victimes de rançongiciel qui sont des PME (Petites et Moyennes Entreprises), TPE (Très Petites Entreprises) ou ETI (Entreprises de Taille Intermédiaire) | 48 % (37 % en 2024) |
 | Part des incidents touchant l'éducation et la recherche | 34 % |
 | Vulnérabilités exploitées le jour même ou avant leur publication | 29 % |
 | Hausse annuelle des vulnérabilités publiées depuis 2020 | +18 % par an, dont 6 % seulement sont exploitées |
+
+**Événement, signalement ou incident ?** Dans les chiffres de l'ANSSI (Agence Nationale de la Sécurité des Systèmes d'Information), un **événement de sécurité** désigne tout ce que l'agence traite. Il regroupe deux catégories :
+
+- les **signalements**, souvent appelés alertes : une activité suspecte sans compromission prouvée, comme un scan, une vulnérabilité exposée ou une tentative bloquée ;
+- les **incidents** : un acteur malveillant a réellement agi sur le SI (Système d'Information) de la victime.
+
+En 2025, les 1 366 incidents représentent donc environ 38 % des 3 586 événements de sécurité. La baisse de 18 % des événements s'explique surtout par 2024, gonflée par les signalements liés aux JOP (Jeux Olympiques et Paralympiques), alors que le nombre d'incidents est resté stable (1 361 en 2024).
 
 76 % des incidents se concentrent sur 4 secteurs : éducation et recherche (34 %), ministères et collectivités (24 %), santé (10 %), télécommunications (9 %).
 
